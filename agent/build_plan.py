@@ -23,13 +23,14 @@ CACHE = Path(__file__).resolve().parent / "cache"
 
 # ----------------------------------------------------------------- helpers
 def clean_html(h):
-    h = re.sub(r"(?is)<(script|style).*?</\1>", "", h or "")
+    h = "" if h is None else str(h)   # Excel cells can hold numbers
+    h = re.sub(r"(?is)<(script|style).*?</\1>", "", h)
     h = re.sub(r"(?i)<br\s*/?>|</(p|div|li|h\d|tr)>", "\n", h)
     h = re.sub(r"<[^>]+>", "", h)
     return re.sub(r"\n\s*\n+", "\n", html.unescape(h)).strip()
 
 def short(s, n=250):
-    s = re.sub(r"\s+", " ", s or "").strip()
+    s = re.sub(r"\s+", " ", "" if s is None else str(s)).strip()
     return s if len(s) <= n else s[: n - 1] + "…"
 
 def to_date(v):
