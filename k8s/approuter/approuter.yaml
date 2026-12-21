@@ -69,11 +69,12 @@ spec:
           ports: [{ containerPort: 5000 }]
           env:
             - { name: PORT, value: "5000" }
+            - { name: SERVICE_BINDING_ROOT, value: /bindings }
             - { name: destinations, valueFrom: { configMapKeyRef: { name: agent-approuter-config, key: destinations } } }
           volumeMounts:
             - { name: config, mountPath: /app/xs-app.json, subPath: xs-app.json, readOnly: true }
-            # XSUAA credentials: the approuter finds bindings under /etc/secrets/sapbtp/<service>/<instance>
-            - { name: xsuaa, mountPath: /etc/secrets/sapbtp/xsuaa/agent-platform-xsuaa, readOnly: true }
+            # XSUAA credentials: one sub-folder per binding under SERVICE_BINDING_ROOT
+            - { name: xsuaa, mountPath: /bindings/agent-platform-xsuaa, readOnly: true }
           readinessProbe: { tcpSocket: { port: 5000 }, initialDelaySeconds: 5 }
           resources: { requests: { cpu: 100m, memory: 256Mi }, limits: { cpu: 500m, memory: 512Mi } }
       volumes:
