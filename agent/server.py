@@ -7,6 +7,7 @@ machine; nothing is shared between users.
 """
 import datetime as dt
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -19,14 +20,15 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 ROOT = HERE.parent
-WORK = HERE / "workspace"
+DATA = Path(os.environ["DATA_DIR"]) if os.environ.get("DATA_DIR") else None   # set in Kyma: one mounted volume
+WORK = DATA / "workspace" if DATA else HERE / "workspace"
 FILES = WORK / "files"
-OUT = ROOT / "Output"
-CACHE = HERE / "cache"
+OUT = DATA / "Output" if DATA else ROOT / "Output"
+CACHE = DATA / "cache" if DATA else HERE / "cache"
 REF = HERE / "reference"
 UI_DIST = HERE / "ui" / "dist"
 for d in (WORK, FILES, OUT, CACHE):
-    d.mkdir(exist_ok=True)
+    d.mkdir(parents=True, exist_ok=True)
 
 import uvicorn
 from fastapi import FastAPI, File, HTTPException, UploadFile
@@ -164,6 +166,11 @@ def extract_status():
     return dict(status=st, meta=read_json(CACHE / "extract_meta.json"), running=running)
 
 
+@app.get("/healthz")
+def healthz():
+    return {"ok": True}
+
+
 @app.get("/api/state")
 def state():
     cfg = config()
@@ -259,6 +266,8 @@ def get_extract_status():
 
 @app.post("/api/extract/refresh")
 def refresh():
+    if os.environ.get("DISABLE_EXTRACT"):
+        raise HTTPException(501, "Process Navigator refresh needs an interactive SAP sign-in and is disabled on this server. Use the cached extract.")
     p = EXTRACT_PROC["p"]
     if p and p.poll() is None:
         raise HTTPException(409, "An extract is already running.")
@@ -353,7 +362,7 @@ def reset_workspace():
 
 if __name__ == "__main__":
     reset_workspace()
-    import os
     port = int(sys.argv[1]) if len(sys.argv) > 1 else int(os.environ.get("PORT", 8000))
-    print(f"User Story Agent running at http://127.0.0.1:{port}  (Ctrl+C to stop)")
-    uvicorn.run(app, host="127.0.0.1", port=port, log_level="warning")
+    host = os.environ.get("HOST", "127.0.0.1")
+    print(f"User Story Agent running at http://{host}:{port}  (Ctrl+C to stop)")
+    uvicorn.run(app, host=host, port=port, log_level="warning")

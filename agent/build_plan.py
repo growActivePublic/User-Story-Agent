@@ -19,7 +19,8 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))   # so `import llm` works under python -I
-CACHE = Path(__file__).resolve().parent / "cache"
+import os
+CACHE = Path(os.environ["DATA_DIR"]) / "cache" if os.environ.get("DATA_DIR") else Path(__file__).resolve().parent / "cache"
 
 # ----------------------------------------------------------------- helpers
 def clean_html(h):

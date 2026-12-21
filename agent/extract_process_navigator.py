@@ -15,13 +15,14 @@ import argparse
 import datetime as dt
 import html
 import json
+import os
 import re
 import sys
 import time
 import traceback
 from pathlib import Path
 
-CACHE = Path(__file__).resolve().parent / "cache"
+CACHE = Path(os.environ["DATA_DIR"]) / "cache" if os.environ.get("DATA_DIR") else Path(__file__).resolve().parent / "cache"
 SCOPE_DIR = CACHE / "scope_items"
 TEST_DIR = CACHE / "test_scripts"
 STATUS = CACHE / "extract_status.json"

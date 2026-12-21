@@ -5,5 +5,5 @@ openpyxl
 python-docx
 python-pptx
 pypdf
-playwright
+# playwright  (only needed for the interactive Process Navigator refresh; not installed in the container)
 claude-agent-sdk

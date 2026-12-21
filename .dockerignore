@@ -1,0 +1,12 @@
+.git
+.claude
+**/node_modules
+agent/ui/dist
+agent/workspace
+agent/cache
+agent/profiles
+Output
+Demo
+*.bat
+*.xlsx
+!SAP_S4HANA_Public_Cloud_L4_Plan_and_User_Stories_Sample.xlsx

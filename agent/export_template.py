@@ -16,7 +16,8 @@ from pathlib import Path
 import openpyxl
 from openpyxl.utils import column_index_from_string, get_column_letter
 
-PROFILES = Path(__file__).resolve().parent / "profiles"
+import os
+PROFILES = (Path(os.environ["DATA_DIR"]) if os.environ.get("DATA_DIR") else Path(__file__).resolve().parent) / "profiles"
 
 # neutral field -> key in our row dicts
 FIELDS = {
@@ -201,7 +202,7 @@ def _check_mapping(m, summary):
 
 
 def get_mapping(template, use_llm, model, log, say=None, force=False):
-    PROFILES.mkdir(exist_ok=True)
+    PROFILES.mkdir(parents=True, exist_ok=True)
     pf = PROFILES / f"{file_hash(template)}.json"
     summary = analyze(template)
     if pf.exists() and not force:

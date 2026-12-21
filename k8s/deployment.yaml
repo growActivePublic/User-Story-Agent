@@ -1,0 +1,60 @@
+# Deploy:  kubectl -n <ns> create secret generic user-story-agent --from-literal=ANTHROPIC_API_KEY=sk-ant-...
+#          kubectl -n <ns> apply -f k8s/
+# Replace <registry>/user-story-agent:latest and a0967b4.kyma.ondemand.com first.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: { namespace: s4pc, name: user-story-agent-data }
+spec:
+  accessModes: [ReadWriteOnce]
+  resources: { requests: { storage: 2Gi } }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { namespace: s4pc, name: user-story-agent, labels: { app: user-story-agent } }
+spec:
+  replicas: 1            # state (uploads, job status) is in-process and on one volume - do not scale out
+  strategy: { type: Recreate }
+  selector: { matchLabels: { app: user-story-agent } }
+  template:
+    metadata: { labels: { app: user-story-agent } }
+    spec:
+      securityContext: { runAsNonRoot: true, runAsUser: 1000, fsGroup: 1000 }
+      containers:
+        - name: app
+          image: <registry>/user-story-agent:latest
+          ports: [{ containerPort: 8000 }]
+          envFrom: [{ secretRef: { name: user-story-agent } }]
+          volumeMounts: [{ name: data, mountPath: /data }]
+          readinessProbe: { httpGet: { path: /healthz, port: 8000 }, initialDelaySeconds: 5 }
+          livenessProbe: { httpGet: { path: /healthz, port: 8000 }, initialDelaySeconds: 15, periodSeconds: 20 }
+          resources:
+            requests: { cpu: 250m, memory: 512Mi }
+            limits: { cpu: "1", memory: 2Gi }
+      volumes: [{ name: data, persistentVolumeClaim: { claimName: user-story-agent-data } }]
+---
+apiVersion: v1
+kind: Service
+metadata: { namespace: s4pc, name: user-story-agent }
+spec:
+  selector: { app: user-story-agent }
+  ports: [{ port: 8000, targetPort: 8000 }]
+---
+# Kyma API Gateway. Uses OAuth2/JWT-protected access in production; "noAuth" is for a first smoke test only.
+apiVersion: gateway.kyma-project.io/v2
+kind: APIRule
+metadata: { namespace: s4pc, name: user-story-agent }
+spec:
+  hosts: ["user-story-agent.a0967b4.kyma.ondemand.com"]
+  gateway: kyma-system/kyma-gateway
+  service: { name: user-story-agent, port: 8000 }
+  timeout: 900          # generation requests/long LLM calls
+  rules:
+    - path: /{**}
+      methods: ["GET", "POST", "DELETE"]
+      noAuth: true
+---
+# Secret for SAP AI Core (values come from the AI Core service key). Use instead of ANTHROPIC_API_KEY:
+#   kubectl create secret generic user-story-agent \
+#     --from-literal=AICORE_AUTH_URL=<service key "url">  --from-literal=AICORE_CLIENT_ID=<clientid> \
+#     --from-literal=AICORE_CLIENT_SECRET=<clientsecret>  --from-literal=AICORE_BASE_URL=<serviceurls.AI_API_URL> \
+#     --from-literal=AICORE_RESOURCE_GROUP=default  [--from-literal=AICORE_DEPLOYMENT_ID=<claude deployment id>]
