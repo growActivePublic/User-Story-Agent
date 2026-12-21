@@ -21,16 +21,24 @@ spec:
       securityContext: { runAsNonRoot: true, runAsUser: 1000, fsGroup: 1000 }
       containers:
         - name: app
-          image: <registry>/user-story-agent:latest
+          image: ghcr.io/pritam-accenture/user-story-agent:latest
           ports: [{ containerPort: 8000 }]
-          envFrom: [{ secretRef: { name: user-story-agent } }]
-          volumeMounts: [{ name: data, mountPath: /data }]
+          env:
+            # AI Core service key comes from the existing "aicore-key" secret, mounted below (no new secret needed).
+            - { name: AICORE_KEY_FILE, value: /etc/aicore/key.json }
+            - { name: AICORE_DEPLOYMENT_ID, value: d25841aedd9ac881 }
+            - { name: AICORE_RESOURCE_GROUP, value: default }
+          volumeMounts:
+            - { name: data, mountPath: /data }
+            - { name: aicore-key, mountPath: /etc/aicore, readOnly: true }
           readinessProbe: { httpGet: { path: /healthz, port: 8000 }, initialDelaySeconds: 5 }
           livenessProbe: { httpGet: { path: /healthz, port: 8000 }, initialDelaySeconds: 15, periodSeconds: 20 }
           resources:
             requests: { cpu: 250m, memory: 512Mi }
             limits: { cpu: "1", memory: 2Gi }
-      volumes: [{ name: data, persistentVolumeClaim: { claimName: user-story-agent-data } }]
+      volumes:
+        - { name: data, persistentVolumeClaim: { claimName: user-story-agent-data } }
+        - { name: aicore-key, secret: { secretName: aicore-key, defaultMode: 288 } }   # 288 = 0440, readable via fsGroup
 ---
 apiVersion: v1
 kind: Service

@@ -25,6 +25,20 @@ NOFLAGS = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
 
 # ---- SAP AI Core / Generative AI Hub (Claude deployed in AI Core). Enabled when the service-key values are set.
+def _load_key_file() -> None:
+    """Kyma: the existing `aicore-key` secret is mounted as a file (AICORE_KEY_FILE) holding the AI Core service key JSON."""
+    f = os.environ.get("AICORE_KEY_FILE")
+    if not f or not Path(f).is_file():
+        return
+    k = json.loads(Path(f).read_text(encoding="utf-8"))
+    for env, val in (("AICORE_AUTH_URL", k.get("url")), ("AICORE_CLIENT_ID", k.get("clientid")),
+                     ("AICORE_CLIENT_SECRET", k.get("clientsecret")),
+                     ("AICORE_BASE_URL", (k.get("serviceurls") or {}).get("AI_API_URL"))):
+        if val:
+            os.environ.setdefault(env, val)
+
+
+_load_key_file()
 AICORE = bool(os.environ.get("AICORE_CLIENT_ID") and os.environ.get("AICORE_BASE_URL"))
 _tok = {"v": None, "exp": 0.0}
 SYSTEM = "You are a precise SAP S/4HANA implementation assistant. Output only what is asked, with no preamble."
