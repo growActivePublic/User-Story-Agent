@@ -42,7 +42,8 @@ spec:
 
 try {
   kubectl -n $Namespace wait --for=condition=Ready pod/$pod --timeout=180s
-  kubectl -n $Namespace cp $tar "${pod}:/workspace/ctx.tar"
+  Push-Location (Split-Path $tar)   # kubectl cp mistakes "C:" for a pod name, so use a relative path
+  try { kubectl -n $Namespace cp (Split-Path $tar -Leaf) "${pod}:/workspace/ctx.tar" } finally { Pop-Location }
   kubectl -n $Namespace exec $pod -- /busybox/sh -c "cd /workspace && tar -xf ctx.tar && rm ctx.tar"
   kubectl -n $Namespace exec $pod -- /kaniko/executor --context=dir:///workspace --dockerfile=Dockerfile `
     --destination=dockerregistry.docker-registry.svc.cluster.local:5000/${Name}:latest --insecure --skip-tls-verify
