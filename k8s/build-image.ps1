@@ -13,7 +13,7 @@ param(
   [string]$Tree = "HEAD",
   [string]$Namespace = "s4pc"
 )
-$ErrorActionPreference = "Stop"
+$ErrorActionPreference = "Continue"   # kaniko writes progress to stderr; real failures are caught via exit codes below
 $pod = "build-$Name"
 $tar = Join-Path $env:TEMP "$pod.tar"
 
@@ -42,6 +42,7 @@ spec:
 
 try {
   kubectl -n $Namespace wait --for=condition=Ready pod/$pod --timeout=180s
+  if ($LASTEXITCODE) { throw "build pod did not start" }
   Push-Location (Split-Path $tar)   # kubectl cp mistakes "C:" for a pod name, so use a relative path
   try { kubectl -n $Namespace cp (Split-Path $tar -Leaf) "${pod}:/workspace/ctx.tar" } finally { Pop-Location }
   kubectl -n $Namespace exec $pod -- /busybox/sh -c "cd /workspace && tar -xf ctx.tar && rm ctx.tar"
