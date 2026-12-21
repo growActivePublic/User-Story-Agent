@@ -5,7 +5,7 @@ import {
 } from '@ui5/webcomponents-react';
 
 const api = async (path, opts) => {
-  const r = await fetch('/api' + path, opts);
+  const r = await fetch('api' + path, opts);
   const body = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error(body.detail || r.statusText);
   return body;
@@ -30,7 +30,7 @@ function Slot({ slot, info, accept, onChange, setError, hint }) {
     try {
       for (const f of e.target.files) {
         const fd = new FormData(); fd.append('file', f);
-        const r = await fetch(`/api/files/${slot}`, { method: 'POST', body: fd });
+        const r = await fetch(`api/files/${slot}`, { method: 'POST', body: fd });
         if (!r.ok) throw new Error((await r.json()).detail || 'Upload failed');
       }
       onChange();
@@ -209,7 +209,7 @@ export default function App() {
           <FlexBox direction="Column" style={{ gap: '0.25rem' }}>
             <RadioButton name="out" text="Sample output format (L4 Activity › User Story › Task › Sub-task)" checked={config.output_mode === 'default'}
               onChange={() => post('/config', { output_mode: 'default' }).then(load)} />
-            <Text style={{ ...grey, marginLeft: '2rem' }}><a href="/api/template/sample">Download the sample</a></Text>
+            <Text style={{ ...grey, marginLeft: '2rem' }}><a href="api/template/sample">Download the sample</a></Text>
             <RadioButton name="out" text="Based on my own template (Cloud ALM, ADM tool, ADO, Jira, anything in Excel)" checked={config.output_mode === 'template'}
               onChange={() => post('/config', { output_mode: 'template' }).then(load)} />
           </FlexBox>
@@ -235,7 +235,7 @@ export default function App() {
                 {job.result.mode === 'template' ? ' – written into your template' : ''}
               </MessageStrip>
               <div style={{ margin: '0.75rem 0' }}>
-                <Button icon="download" design="Emphasized" onClick={() => (window.location.href = `/api/download/${job.result.file}`)}>Download {job.result.file}</Button>
+                <Button icon="download" design="Emphasized" onClick={() => (window.location.href = `api/download/${job.result.file}`)}>Download {job.result.file}</Button>
               </div>
               {job.result.log?.length > 0 && (
                 <details><summary>{job.result.log.length} run notes</summary>

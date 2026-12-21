@@ -1,0 +1,102 @@
+# ONE shared approuter (login front door) for every agent in this namespace.
+#   https://agents.a0967b4.kyma.ondemand.com/<agent-name>/   ->  http://<agent-name>.s4pc.svc.cluster.local:<port>/
+#
+# ADD A NEW AGENT:  1) add a route to "xs-app.json" below     2) add a destination to "destinations"
+#                   3) kubectl -n s4pc apply -f k8s/approuter/approuter.yaml
+#                   4) kubectl -n s4pc rollout restart deploy/agent-approuter
+# The agent itself needs only a Service - no APIRule and no login code of its own.
+apiVersion: v1
+kind: ConfigMap
+metadata: { namespace: s4pc, name: agent-approuter-config }
+data:
+  xs-app.json: |
+    {
+      "authenticationMethod": "route",
+      "sessionTimeout": 60,
+      "routes": [
+        { "source": "^/user-story-agent/(.*)$", "target": "$1", "destination": "user-story-agent",
+          "authenticationType": "xsuaa", "scope": "$XSAPPNAME.User", "csrfProtection": false }
+      ]
+    }
+  destinations: |
+    [
+      { "name": "user-story-agent", "url": "http://user-story-agent.s4pc.svc.cluster.local:8000", "timeout": 900000 }
+    ]
+---
+# One XSUAA instance for the whole approuter. Same pattern as ricefw-builder-xsuaa / platform-admin-xsuaa.
+apiVersion: services.cloud.sap.com/v1
+kind: ServiceInstance
+metadata: { namespace: s4pc, name: agent-platform-xsuaa }
+spec:
+  serviceOfferingName: xsuaa
+  servicePlanName: application
+  externalName: agent-platform-xsuaa
+  parameters:
+    xsappname: agent-platform
+    tenant-mode: dedicated
+    scopes:
+      - { name: "$XSAPPNAME.User", description: "Use the AI agents behind the shared approuter" }
+    role-templates:
+      - { name: AgentUser, description: "Agent platform user", scope-references: ["$XSAPPNAME.User"] }
+    role-collections:
+      - { name: "Agent Platform User", description: "Access to the AI agents on Kyma", role-template-references: ["$XSAPPNAME.AgentUser"] }
+    oauth2-configuration:
+      credential-types: [binding-secret]
+      token-validity: 3600
+      redirect-uris: ["https://agents.a0967b4.kyma.ondemand.com/**"]
+---
+apiVersion: services.cloud.sap.com/v1
+kind: ServiceBinding
+metadata: { namespace: s4pc, name: agent-platform-xsuaa }
+spec:
+  serviceInstanceName: agent-platform-xsuaa
+  secretName: agent-platform-xsuaa
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { namespace: s4pc, name: agent-approuter, labels: { app: agent-approuter } }
+spec:
+  replicas: 1            # sessions are kept in memory
+  selector: { matchLabels: { app: agent-approuter } }
+  template:
+    metadata: { labels: { app: agent-approuter } }
+    spec:
+      imagePullSecrets: [{ name: dockerregistry-config }]
+      securityContext: { runAsNonRoot: true, runAsUser: 1000, fsGroup: 1000, seccompProfile: { type: RuntimeDefault } }
+      containers:
+        - name: approuter
+          image: localhost:32137/agent-approuter:latest
+          ports: [{ containerPort: 5000 }]
+          env:
+            - { name: PORT, value: "5000" }
+            - { name: destinations, valueFrom: { configMapKeyRef: { name: agent-approuter-config, key: destinations } } }
+          volumeMounts:
+            - { name: config, mountPath: /app/xs-app.json, subPath: xs-app.json, readOnly: true }
+            # XSUAA credentials: the approuter finds bindings under /etc/secrets/sapbtp/<service>/<instance>
+            - { name: xsuaa, mountPath: /etc/secrets/sapbtp/xsuaa/agent-platform-xsuaa, readOnly: true }
+          readinessProbe: { tcpSocket: { port: 5000 }, initialDelaySeconds: 5 }
+          resources: { requests: { cpu: 100m, memory: 256Mi }, limits: { cpu: 500m, memory: 512Mi } }
+      volumes:
+        - { name: config, configMap: { name: agent-approuter-config } }
+        - { name: xsuaa, secret: { secretName: agent-platform-xsuaa } }
+---
+apiVersion: v1
+kind: Service
+metadata: { namespace: s4pc, name: agent-approuter }
+spec:
+  selector: { app: agent-approuter }
+  ports: [{ port: 5000, targetPort: 5000 }]
+---
+# Public entry. noAuth here is correct: the approuter itself does the XSUAA login.
+apiVersion: gateway.kyma-project.io/v2
+kind: APIRule
+metadata: { namespace: s4pc, name: agent-approuter }
+spec:
+  hosts: ["agents.a0967b4.kyma.ondemand.com"]
+  gateway: kyma-system/kyma-gateway
+  service: { name: agent-approuter, port: 5000 }
+  timeout: 900
+  rules:
+    - path: /{**}
+      methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "HEAD", "OPTIONS"]
+      noAuth: true
