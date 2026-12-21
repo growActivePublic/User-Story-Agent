@@ -48,3 +48,14 @@ metadata: { namespace: s4pc, name: user-story-agent }
 spec:
   selector: { app: user-story-agent }
   ports: [{ port: 8000, targetPort: 8000 }]
+---
+# Default-deny namespace: only the shared approuter may reach this app (so nobody can bypass the login).
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata: { namespace: s4pc, name: user-story-agent-ingress }
+spec:
+  podSelector: { matchLabels: { app: user-story-agent } }
+  policyTypes: [Ingress]
+  ingress:
+    - from: [{ podSelector: { matchLabels: { app: agent-approuter } } }]
+      ports: [{ port: 8000, protocol: TCP }]

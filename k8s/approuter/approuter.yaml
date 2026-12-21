@@ -101,3 +101,16 @@ spec:
     - path: /{**}
       methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "HEAD", "OPTIONS"]
       noAuth: true
+---
+# The namespace denies all ingress by default (default-deny-ingress); allow only the Kyma gateway to reach the approuter.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata: { namespace: s4pc, name: agent-approuter-ingress }
+spec:
+  podSelector: { matchLabels: { app: agent-approuter } }
+  policyTypes: [Ingress]
+  ingress:
+    - from:
+        - namespaceSelector: { matchLabels: { kubernetes.io/metadata.name: istio-system } }
+          podSelector: { matchLabels: { app: istio-ingressgateway } }
+      ports: [{ port: 5000, protocol: TCP }]
