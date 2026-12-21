@@ -1,0 +1,1968 @@
+{
+ "scopeItemId": "BKK",
+ "found": true,
+ "name": "Sales Order Fulfillment Monitoring and Operations (BKK)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "0b76307a-2a34-4f22-a475-29e2643da804",
+ "countries": "UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, HU, TW, PL, JP, TR, AE, RU, KZ, BG, IT, FR, GB, CH, BE, ES, AT, NL, US, DE, DK, TH, CA, HK, SA, NO, SG, MX, RO, NZ, CN, ID, AU, KR, MY, LU, SE, IN, PH, SK, CZ, ZA, IE, FI",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_AE.xlsx",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_AR.xlsx",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_AT.xlsx",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_AU.xlsx",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_BE.xlsx",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_BG.xlsx",
+   "countryName": "Bulgaria",
+   "country_ID": "BG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_BR.xlsx",
+   "countryName": "Brazil",
+   "country_ID": "BR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_CA.xlsx",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_CH.xlsx",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_CL.xlsx",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_CN.xlsx",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_CO.xlsx",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_CZ.xlsx",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_DE.xlsx",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_DK.xlsx",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_EG.xlsx",
+   "countryName": "Egypt",
+   "country_ID": "EG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_ES.xlsx",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_FI.xlsx",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_FR.xlsx",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_GB.xlsx",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_GR.xlsx",
+   "countryName": "Greece",
+   "country_ID": "GR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_HK.xlsx",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_HR.xlsx",
+   "countryName": "Croatia",
+   "country_ID": "HR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_HU.xlsx",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_ID.xlsx",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_IE.xlsx",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_IL.xlsx",
+   "countryName": "Israel",
+   "country_ID": "IL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_IN.xlsx",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_IT.xlsx",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_JP.xlsx",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_KR.xlsx",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_KW.xlsx",
+   "countryName": "Kuwait",
+   "country_ID": "KW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_KZ.xlsx",
+   "countryName": "Kazakhstan",
+   "country_ID": "KZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_LU.xlsx",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_MX.xlsx",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_MY.xlsx",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_NL.xlsx",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_NO.xlsx",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_NZ.xlsx",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_OM.xlsx",
+   "countryName": "Oman",
+   "country_ID": "OM",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_PE.xlsx",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_PH.xlsx",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_PL.xlsx",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_PT.xlsx",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_QA.xlsx",
+   "countryName": "Qatar",
+   "country_ID": "QA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_RO.xlsx",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_RS.xlsx",
+   "countryName": "Serbia",
+   "country_ID": "RS",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_RU.xlsx",
+   "countryName": "Russian speaking countries",
+   "country_ID": "RU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_SA.xlsx",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_SE.xlsx",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_SG.xlsx",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_SI.xlsx",
+   "countryName": "Slovenia",
+   "country_ID": "SI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_SK.xlsx",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_TH.xlsx",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_TR.xlsx",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_TW.xlsx",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_UA.xlsx",
+   "countryName": "Ukraine",
+   "country_ID": "UA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_US.xlsx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_VN.xlsx",
+   "countryName": "Vietnam",
+   "country_ID": "VN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_ZA.xlsx",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-AE",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-AR",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-AT",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-AU",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-BE",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-BG",
+   "countryName": "Bulgaria",
+   "country_ID": "BG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-BR",
+   "countryName": "Brazil",
+   "country_ID": "BR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-CA",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-CH",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-CL",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-CN",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-CO",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-CZ",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-DE",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-DK",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-EG",
+   "countryName": "Egypt",
+   "country_ID": "EG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-ES",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-FI",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-FR",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-GB",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-GR",
+   "countryName": "Greece",
+   "country_ID": "GR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-HK",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-HR",
+   "countryName": "Croatia",
+   "country_ID": "HR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-HU",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-ID",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-IE",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-IL",
+   "countryName": "Israel",
+   "country_ID": "IL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-IN",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-IT",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-JP",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-KR",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-KW",
+   "countryName": "Kuwait",
+   "country_ID": "KW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-KZ",
+   "countryName": "Kazakhstan",
+   "country_ID": "KZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-LU",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-MX",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-MY",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-NL",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-NO",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-NZ",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-OM",
+   "countryName": "Oman",
+   "country_ID": "OM",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-PE",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-PH",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-PL",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-PT",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-QA",
+   "countryName": "Qatar",
+   "country_ID": "QA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-RO",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-RS",
+   "countryName": "Serbia",
+   "country_ID": "RS",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-RU",
+   "countryName": "Russian speaking countries",
+   "country_ID": "RU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-SA",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-SE",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-SG",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-SI",
+   "countryName": "Slovenia",
+   "country_ID": "SI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-SK",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-TH",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-TR",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-TW",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-UA",
+   "countryName": "Ukraine",
+   "country_ID": "UA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-US",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-VN",
+   "countryName": "Vietnam",
+   "country_ID": "VN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-fulfillment-monitoring-and-operations-bkk-ZA",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_AE.docx",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_AR.docx",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_AT.docx",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_AU.docx",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_BE.docx",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_BG.docx",
+   "countryName": "Bulgaria",
+   "country_ID": "BG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_BR.docx",
+   "countryName": "Brazil",
+   "country_ID": "BR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_CA.docx",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_CH.docx",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_CL.docx",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_CN.docx",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_CO.docx",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_CZ.docx",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_DE.docx",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_DK.docx",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_EG.docx",
+   "countryName": "Egypt",
+   "country_ID": "EG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_ES.docx",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_FI.docx",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_FR.docx",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_GB.docx",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_GR.docx",
+   "countryName": "Greece",
+   "country_ID": "GR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_HK.docx",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_HR.docx",
+   "countryName": "Croatia",
+   "country_ID": "HR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_HU.docx",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_ID.docx",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_IE.docx",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_IL.docx",
+   "countryName": "Israel",
+   "country_ID": "IL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_IN.docx",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_IT.docx",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_JP.docx",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_KR.docx",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_KW.docx",
+   "countryName": "Kuwait",
+   "country_ID": "KW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_KZ.docx",
+   "countryName": "Kazakhstan",
+   "country_ID": "KZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_LU.docx",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_MX.docx",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_MY.docx",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_NL.docx",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_NO.docx",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_NZ.docx",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_OM.docx",
+   "countryName": "Oman",
+   "country_ID": "OM",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_PE.docx",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_PH.docx",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_PL.docx",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_PT.docx",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_QA.docx",
+   "countryName": "Qatar",
+   "country_ID": "QA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_RO.docx",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_RS.docx",
+   "countryName": "Serbia",
+   "country_ID": "RS",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_RU.docx",
+   "countryName": "Russian speaking countries",
+   "country_ID": "RU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_SA.docx",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_SE.docx",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_SG.docx",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_SI.docx",
+   "countryName": "Slovenia",
+   "country_ID": "SI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_SK.docx",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_TH.docx",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_TR.docx",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_TW.docx",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_UA.docx",
+   "countryName": "Ukraine",
+   "country_ID": "UA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_US.docx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_VN.docx",
+   "countryName": "Vietnam",
+   "country_ID": "VN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BKK_S4CLD2608_BPD_EN_ZA.docx",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "37520ebd-e364-4f18-a3e9-158e3f556b72",
+   "name": "BKK - Sales Order Fulfillment Monitoring and Operations",
+   "activities": [
+    {
+     "name": "Review Schedule Billing Release for Accounting",
+     "application": "Schedule Billing Release",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Track Sales Order",
+     "application": "Track Sales Orders",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Incomplete Sales Orders",
+     "application": "Manage Duplicate Sales Documents",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Sales Documents Blocked for Billing",
+     "application": "Manage Duplicate Sales Documents",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Sales Orders Due for Delivery",
+     "application": "My Sales Order Items - Due for Delivery",
+     "appRole": "Shipping Specialist",
+     "businessRole": "Shipping Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Log of Collective Invoice Creation",
+     "application": "Schedule Billing Creation",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Duplicate Sales Documents",
+     "application": "Manage Duplicate Sales Documents",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Log of Delivery Creation",
+     "application": "Analyze Delivery Logs",
+     "appRole": "Shipping Specialist",
+     "businessRole": "Shipping Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Sales Documents Blocked for Delivery",
+     "application": "Manage Duplicate Sales Documents",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Sales Order Fulfillment Issues",
+     "application": "Manage Duplicate Sales Documents",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Billing Due List",
+     "application": "Create Billing Documents",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Sales Documents Blocked for Credit",
+     "application": "Manage Duplicate Sales Documents",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review List of Blocked Billing Documents (for Accounting)",
+     "application": "Manage Billing Documents",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "List Incomplete Sales Contracts",
+     "application": "List Incomplete Sales Documents",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "List Incomplete Sales Documents",
+     "application": "List Incomplete Sales Documents",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Outbound Deliveries for Goods Issue",
+     "application": "Outbound Deliveries for Picking",
+     "appRole": "Shipping Specialist",
+     "businessRole": "Shipping Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "List Incomplete Sales Quotations",
+     "application": "List Incomplete Sales Documents",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "List Incomplete Sales Inquiries",
+     "application": "List Incomplete Sales Documents",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Sales Order Fulfillment Monitoring and Operations (BKK)\n       Overview\n        As an internal sales representative, you use the Sales Order Fulfillment Monitor to address problems that occur during the sales order fulfillment process. You can then directly execute follow-up steps from the monitor to resolve these issues. Examples of issues are missing documents, missing or unconfirmed information, and various types of blocks as well as product and trade compliance issues. You can use the application to search for specific sales orders. You can also filter the list of issues according to the stage at which they occur (such as in order, supply, delivery, invoice, or accounting).\n        As an internal sales representative you use the Sales Order Cockpit to manage mass changes of different types of sales documents on the header and item levels. Flexible filter capabilities help to prepare the list of documents and items to be changed. The change jobs can be scheduled for background processing and monitoring.\n        Further productivity enhancements are provided for managing duplicate sales orders. The Manage Duplicate Sales Document app can be used to analyze and clear your system of duplicate sales documents. After identifying duplicates, the internal sales representative can reject them to avoid the redundant processing of duplicate sales documents.\n       Key Process Flow\n        Monitor, resolve and collaborate:\n         Incomplete data\n         Unconfirmed quantities\n         Credit blocks\n         Issues in supply, in purchase orders and manufacturing orders\n         Delivery blocks in sales orders and other delivery issues\n         Shipping blocks in deliveries and other shipping issues\n         Billing blocks, invoice issues, and accounting issues for invoices\n         Product compliance (product marketability status, dangerous goods status, safety data sheet status) and trade compliance issues\n        Support the following types of sales documents for mass changes:\n         Sales contracts\n         Sales scheduling agreements\n         Sales orders\n         Debit and credit memo requests\n         Customer returns\n        Support the following types of documents when analyzing and clearing your system of duplicates:\n         Sales quotations\n         Sales contracts\n         Sales orders\n         Customer returns\n       Business Benefits\n         Increase productivity in sales order processing\n         Provide a quick overview of the sales order processing status: all issues in the context of the various business objects can be displayed\n         Get a quick glance to see if products are partially delivered and not invoiced and reasons why this might be the case\n         Execute follow-up steps directly from the monitor to resolve these issues\n         Increase efficiency in making mass changes at a header and item level of sales documents through user-friendly capabilities to filter and prepare them\n         Process jobs transparently, and get efficient post processing\n         Lower your costs by reducing the number of redundant documents avoiding unnecessary handling time, shipping costs and return fees"
+}

@@ -1,0 +1,354 @@
+{
+ "scopeItemId": "4MT",
+ "found": true,
+ "name": "Advanced Payment Management (4MT)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "87b46132-35da-4704-a131-a247df48fa37",
+ "countries": "CH, CA, BR, BG, BE, AU, AT, AR, AE, ZA, VN, US, UA, TW, KW, KR, JP, IT, IN, IL, IE, ID, HU, HR, HK, GR, GB, FR, FI, ES, EG, DK, DE, CZ, CO, CN, CL, TR, TH, SK, SI, SG, SE, SA, RU, RS, RO, QA, PT, PL, PH, PE, OM, NZ, NO, NL, MY, MX, LU, KZ",
+ "integration": "<ul><li>Integration - SAP to SAP</li></ul>",
+ "setUpInstructions": "Yes",
+ "license": "Yes",
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-payment-management-4mt",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/4MT_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/97316a8bd3ed147a234d8bba800b0763",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/4MT_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "f3855924-2bf7-4290-ad6b-d1da61c460e1",
+   "name": "4MT - Advanced Payment Management Forwarding of Bank Statement",
+   "activities": [
+    {
+     "name": "Check Bank Statement",
+     "application": "Manage Bank Statements",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Bank Messages",
+     "application": "Manage Bank Messages",
+     "appRole": "Business Integration Specialist - Bank Integration",
+     "businessRole": "Business Integration Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Cash Update",
+     "application": "Check Cash Flow Items",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Import Electronic Bank Statement",
+     "application": "Manage Incoming Payment Files",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Upload Results",
+     "application": "Manage Incoming Payment Files",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "31b67653-0a3b-4068-be74-f80970685369",
+   "name": "4MT - Advanced Payment Management for SAP System",
+   "activities": [
+    {
+     "name": "Rejected Payments",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Notification",
+     "application": "Monitor Situations",
+     "appRole": "Payment Specialist",
+     "businessRole": "Payment Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Accepted Payments",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update of Cash Management",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update of Cash Management",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Process payment",
+     "application": "Repair Payments",
+     "appRole": "Payment Specialist",
+     "businessRole": "Payment Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Define Situation Type",
+     "application": "Manage Situation Types",
+     "appRole": "Configuration Expert - Accounts Payable and Receivable (FI-CA)",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Payment Format Management Outbound",
+     "application": null,
+     "appRole": "Payment Specialist",
+     "businessRole": "Payment Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update Payment Management Monitor",
+     "application": null,
+     "appRole": "Payment Specialist",
+     "businessRole": "Payment Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Import Electronic Bank Statement",
+     "application": "Manage Bank Statements",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Payments",
+     "application": "Manage Payments",
+     "appRole": "Accounts Payable and Receivable Accountant (FI-CA)",
+     "businessRole": "Accounts Payable and Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Monitor Batch and Payment",
+     "application": "Manage Payments",
+     "appRole": "Payment Specialist",
+     "businessRole": "Payment Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Monitor Batch and Payment",
+     "application": "Manage Payments",
+     "appRole": "Payment Specialist",
+     "businessRole": "Payment Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "(Partial) Approval / Reject by Approver",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "c9c69d0b-57b4-4b35-b5c7-c71ba303973f",
+   "name": "4MT - Advanced Payment Management for Non-SAP System",
+   "activities": [
+    {
+     "name": "Rejected Payments",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Upload Payment File",
+     "application": null,
+     "appRole": "Payment Specialist",
+     "businessRole": "Payment Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Accepted Payments",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update of Cash Management",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update of Cash Management",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update of Cash Management",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Define Situation Type",
+     "application": "Manage Situation Types",
+     "appRole": "Configuration Expert - Accounts Payable and Receivable (FI-CA)",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Payment Format Management Outbound",
+     "application": null,
+     "appRole": "Payment Specialist",
+     "businessRole": "Payment Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update Payment Management Monitor",
+     "application": null,
+     "appRole": "Payment Specialist",
+     "businessRole": "Payment Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Import Electronic Bank Statement",
+     "application": "Manage Bank Statements",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Monitor Batch and Payment",
+     "application": "Manage Payments",
+     "appRole": "Payment Specialist",
+     "businessRole": "Payment Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "(Partial) Approval / Reject by Approver",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "47353b8d-c6b2-426f-9a7e-f68f9e864c5a",
+   "name": "4MT - Advanced Payment Management Watch List Screening",
+   "activities": [
+    {
+     "name": "Monitor Payments (status after WLS)",
+     "application": "Manage Payments",
+     "appRole": "Payment Specialist",
+     "businessRole": "Payment Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Payment",
+     "application": "Create Payments",
+     "appRole": "Payment Specialist",
+     "businessRole": "Payment Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Monitor Payments (Status before WLS)",
+     "application": "Manage Payments",
+     "appRole": "Payment Specialist",
+     "businessRole": "Payment Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Advanced Payment Management (4MT)\n       Overview\n        Advanced Payment Management supports the monitoring and approval of payments for both SAP systems and non-SAP systems. In the overall process, there’s a seamless integration with cash management. The conversion of various payment formats is also supported (for example, converting CSV or TXT files to XML).\n       Key Process Flow\n         Approve payment batch file\n         Approve payment batch\n         Process payment batch\n       Business Benefits\n         Provide a single source of truth for payment approval and monitoring for SAP and non-SAP systems\n         Increase the level of automation along the entire end-to-end process\n         Increase transactional throughput of payments in an environment where payment volumes are significantly increasing\n         Handle formats centrally\n       This scope item is excluded from the default activation.\n       This scope item requires licenses for Advanced Payment Management and Advanced Cash Management.\n       As a prerequisite for this scope item, you must execute the Advanced Bank Account Management (J77) and Advanced Cash Operations (J78) scope items. SAP Multi-Bank Connectivity (16R) is not mandatory but strongly recommended."
+}

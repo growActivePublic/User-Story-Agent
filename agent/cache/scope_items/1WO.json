@@ -1,0 +1,1927 @@
+{
+ "scopeItemId": "1WO",
+ "found": true,
+ "name": "Extended Intercompany Processes for Sales (1WO)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "840b99b2-ee4b-40e5-9260-bdba7551a743",
+ "countries": "VN, HR, CO, CL, PT, HU, TW, PL, JP, TR, AE, DK, TH, CA, NO, HK, SA, SG, MX, RO, NZ, CN, ID, AU, MY, KR, LU, SE, IN, RU, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, PE, GR, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, BE, CH, ES, AT, NL, US, DE",
+ "integration": null,
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-AE",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-AR",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-AT",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-AU",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-BE",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-BG",
+   "countryName": "Bulgaria",
+   "country_ID": "BG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-CA",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-CH",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-CL",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-CN",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-CO",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-CZ",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-DE",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-DK",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-EG",
+   "countryName": "Egypt",
+   "country_ID": "EG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-ES",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-FI",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-FR",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-GB",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-GR",
+   "countryName": "Greece",
+   "country_ID": "GR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-HK",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-HR",
+   "countryName": "Croatia",
+   "country_ID": "HR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-HU",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-ID",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-IE",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-IL",
+   "countryName": "Israel",
+   "country_ID": "IL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-IN",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-IT",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-JP",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-KR",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-KW",
+   "countryName": "Kuwait",
+   "country_ID": "KW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-KZ",
+   "countryName": "Kazakhstan",
+   "country_ID": "KZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-LU",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-MX",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-MY",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-NL",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-NO",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-NZ",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-OM",
+   "countryName": "Oman",
+   "country_ID": "OM",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-PE",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-PH",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-PL",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-PT",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-QA",
+   "countryName": "Qatar",
+   "country_ID": "QA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-RO",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-RS",
+   "countryName": "Serbia",
+   "country_ID": "RS",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-RU",
+   "countryName": "Russian speaking countries",
+   "country_ID": "RU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-SA",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-SE",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-SG",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-SI",
+   "countryName": "Slovenia",
+   "country_ID": "SI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-SK",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-TH",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-TR",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-TW",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-UA",
+   "countryName": "Ukraine",
+   "country_ID": "UA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-US",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-VN",
+   "countryName": "Vietnam",
+   "country_ID": "VN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/extended-intercompany-processes-for-sales-1wo-ZA",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/50d91d660c12d10efbc535309712aec7",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_AE.docx",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_AR.docx",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_AT.docx",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_AU.docx",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_BE.docx",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_BG.docx",
+   "countryName": "Bulgaria",
+   "country_ID": "BG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_CA.docx",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_CH.docx",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_CL.docx",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_CN.docx",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_CO.docx",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_CZ.docx",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_DE.docx",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_DK.docx",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_EG.docx",
+   "countryName": "Egypt",
+   "country_ID": "EG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_ES.docx",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_FI.docx",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_FR.docx",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_GB.docx",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_GR.docx",
+   "countryName": "Greece",
+   "country_ID": "GR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_HK.docx",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_HR.docx",
+   "countryName": "Croatia",
+   "country_ID": "HR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_HU.docx",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_ID.docx",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_IE.docx",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_IL.docx",
+   "countryName": "Israel",
+   "country_ID": "IL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_IN.docx",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_IT.docx",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_JP.docx",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_KR.docx",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_KW.docx",
+   "countryName": "Kuwait",
+   "country_ID": "KW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_KZ.docx",
+   "countryName": "Kazakhstan",
+   "country_ID": "KZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_LU.docx",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_MX.docx",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_MY.docx",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_NL.docx",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_NO.docx",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_NZ.docx",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_OM.docx",
+   "countryName": "Oman",
+   "country_ID": "OM",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_PE.docx",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_PH.docx",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_PL.docx",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_PT.docx",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_QA.docx",
+   "countryName": "Qatar",
+   "country_ID": "QA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_RO.docx",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_RS.docx",
+   "countryName": "Serbia",
+   "country_ID": "RS",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_RU.docx",
+   "countryName": "Russian speaking countries",
+   "country_ID": "RU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_SA.docx",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_SE.docx",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_SG.docx",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_SI.docx",
+   "countryName": "Slovenia",
+   "country_ID": "SI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_SK.docx",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_TH.docx",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_TR.docx",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_TW.docx",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_UA.docx",
+   "countryName": "Ukraine",
+   "country_ID": "UA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_US.docx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_VN.docx",
+   "countryName": "Vietnam",
+   "country_ID": "VN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_ZA.docx",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_AE.xlsx",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_AR.xlsx",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_AT.xlsx",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_AU.xlsx",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_BE.xlsx",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_BG.xlsx",
+   "countryName": "Bulgaria",
+   "country_ID": "BG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_CA.xlsx",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_CH.xlsx",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_CL.xlsx",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_CN.xlsx",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_CO.xlsx",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_CZ.xlsx",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_DE.xlsx",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_DK.xlsx",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_EG.xlsx",
+   "countryName": "Egypt",
+   "country_ID": "EG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_ES.xlsx",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_FI.xlsx",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_FR.xlsx",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_GB.xlsx",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_GR.xlsx",
+   "countryName": "Greece",
+   "country_ID": "GR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_HK.xlsx",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_HR.xlsx",
+   "countryName": "Croatia",
+   "country_ID": "HR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_HU.xlsx",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_ID.xlsx",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_IE.xlsx",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_IL.xlsx",
+   "countryName": "Israel",
+   "country_ID": "IL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_IN.xlsx",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_IT.xlsx",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_JP.xlsx",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_KR.xlsx",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_KW.xlsx",
+   "countryName": "Kuwait",
+   "country_ID": "KW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_KZ.xlsx",
+   "countryName": "Kazakhstan",
+   "country_ID": "KZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_LU.xlsx",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_MX.xlsx",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_MY.xlsx",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_NL.xlsx",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_NO.xlsx",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_NZ.xlsx",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_OM.xlsx",
+   "countryName": "Oman",
+   "country_ID": "OM",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_PE.xlsx",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_PH.xlsx",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_PL.xlsx",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_PT.xlsx",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_QA.xlsx",
+   "countryName": "Qatar",
+   "country_ID": "QA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_RO.xlsx",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_RS.xlsx",
+   "countryName": "Serbia",
+   "country_ID": "RS",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_RU.xlsx",
+   "countryName": "Russian speaking countries",
+   "country_ID": "RU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_SA.xlsx",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_SE.xlsx",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_SG.xlsx",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_SI.xlsx",
+   "countryName": "Slovenia",
+   "country_ID": "SI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_SK.xlsx",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_TH.xlsx",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_TR.xlsx",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_TW.xlsx",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_UA.xlsx",
+   "countryName": "Ukraine",
+   "country_ID": "UA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_US.xlsx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_VN.xlsx",
+   "countryName": "Vietnam",
+   "country_ID": "VN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1WO_S4CLD2608_BPD_EN_ZA.xlsx",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "8fb489fc-1c01-4114-8c4b-340865718eed",
+   "name": "1WO - 00 - Extended Intercompany Process for Sales",
+   "activities": []
+  },
+  {
+   "diagramId": "85dfb04b-91ef-4a86-bc02-c8c630687bfa",
+   "name": "1WO - 02 - Intercompany for CreditDebit Memo Process",
+   "activities": [
+    {
+     "name": "Send IC Credit / Debit Memo via IDOC to Ordering Company",
+     "application": "Manage Journal Entries (Deprecated)",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create IC documents for Accounts Receivable / General Ledger / Profitability Segment",
+     "application": "Manage Journal Entries (Deprecated)",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Incoming IDOC creates IC documents for Accounts Payable / General Ledger / Profitability Segment in Ordering Company",
+     "application": "Manage Journal Entries (Deprecated)",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany Debit Memo",
+     "application": "Create Billing Documents - VF01",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "74e232da-b721-456f-85dc-755a91e89e46",
+   "name": "1WO - 01 - Intercompany Process for Free of Charge Delivery",
+   "activities": [
+    {
+     "name": "Post Goods Issue",
+     "application": null,
+     "appRole": "Shipping Specialist",
+     "businessRole": "Shipping Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Delivery",
+     "application": "Create Outbound Deliveries - From Sales Orders",
+     "appRole": "Shipping Specialist",
+     "businessRole": "Shipping Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany IV Invoice",
+     "application": "Create Billing Documents - VF01",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Picking",
+     "application": "Manage Outbound Deliveries - VL06O",
+     "appRole": "Shipping Specialist",
+     "businessRole": "Shipping Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Incoming IDOC creates IC Documents for Accounts Payable / General Ledger / Profit Segment in Ordering Company",
+     "application": "Create Billing Documents - VF01",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create IC Documents for Accounts Receivable / General Ledger / Profit Segment",
+     "application": "Create Billing Documents - VF01",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Documents for Accounts Receivable / General Ledger / Profit Segment",
+     "application": "Create Billing Documents - VF01",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Sales Order",
+     "application": "Manage Sales Orders without Charge",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Customer Invoice",
+     "application": "Create Billing Documents - VF01",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send IC Invoice via IDOC to Ordering Company",
+     "application": "Create Billing Documents - VF01",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Extended Intercompany Processes for Sales (1WO)\n       Overview\n        This scope item provides the intercompany settings for the Credit Memo, Debit Memo, and Free of Charge Delivery scope items.\n        Free-of-charge delivery is a sales order from one business unit in a group company created and confirmed based on the availability of goods. A delivery from another affiliate business unit is created and the goods are picked and delivered to the end customer. A customer invoice (net value = 0) is generated. The internal invoice based on delivery from the delivering business unit to the selling business unit is handled as a full charged internal pricing.\n        For credit memo and debit memo, a credit memo or debit memo is created by the delivering business unit and sent to the selling affiliate business unit. The journal entries are posted automatically.\n       Key Process Flow\n        Free-of-Charge Sales Order\n         Create sales order with free-of-charge items\n         Create delivery from the affiliated company\n         Execute picking\n         Post goods issue\n         Create customer invoice\n         Create intercompany invoice\n        Credit Memo Process\n         Create intercompany credit memo\n         Create journal entries for cross company automatically (accounts receivable and accounts payable)\n        Debit Memo Process\n         Create intercompany debit memo\n         Create journal entries for cross company automatically (accounts receivable and accounts payable)\n       Business Benefits\n         Get system-integrated free-of-charge sales order processing for intercompany\n         Allow the intercompany invoice with full charged prices with free-of-charge sales order processing\n         Reduce effort for Credit Memo and Debit Memo between business units in a group company by automation\n       This scope item is excluded from the default activation.\n       This is an intercompany relevant scope item and requires additional manual setup steps. If you requested this scope item, you should check the set-up instructions in the SAP Signavio Process Navigator."
+}

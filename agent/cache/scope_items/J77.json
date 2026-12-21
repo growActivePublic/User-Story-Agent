@@ -1,0 +1,2624 @@
+{
+ "scopeItemId": "J77",
+ "found": true,
+ "name": "Advanced Bank Account Management (J77)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "7e27b525-2cce-4fa4-b783-0d8d7b2ceb81",
+ "countries": "RU, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, ID, AU, KR, MY, LU, IN, SE, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, CH, BE, ES, AT, NL, US, DE, PE, GR, VN, HR, CO, CL, PT, TW, HU, PL, JP, AE, TR, DK, TH, CA, HK, SA, NO, SG, MX, RO, NZ, CN",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": "Yes",
+ "changeCategory": "Update",
+ "documents": [
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_AE.docx",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_AR.docx",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_AT.docx",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_AU.docx",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_BE.docx",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_BG.docx",
+   "countryName": "Bulgaria",
+   "country_ID": "BG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_BR.docx",
+   "countryName": "Brazil",
+   "country_ID": "BR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_CA.docx",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_CH.docx",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_CL.docx",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_CN.docx",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_CO.docx",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_CZ.docx",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_DE.docx",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_DK.docx",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_EG.docx",
+   "countryName": "Egypt",
+   "country_ID": "EG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_ES.docx",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_FI.docx",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_FR.docx",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_GB.docx",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_GR.docx",
+   "countryName": "Greece",
+   "country_ID": "GR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_HK.docx",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_HR.docx",
+   "countryName": "Croatia",
+   "country_ID": "HR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_HU.docx",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_ID.docx",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_IE.docx",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_IL.docx",
+   "countryName": "Israel",
+   "country_ID": "IL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_IN.docx",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_IT.docx",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_JP.docx",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_KR.docx",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_KW.docx",
+   "countryName": "Kuwait",
+   "country_ID": "KW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_KZ.docx",
+   "countryName": "Kazakhstan",
+   "country_ID": "KZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_LU.docx",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_MX.docx",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_MY.docx",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_NL.docx",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_NO.docx",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_NZ.docx",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_OM.docx",
+   "countryName": "Oman",
+   "country_ID": "OM",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_PE.docx",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_PH.docx",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_PL.docx",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_PT.docx",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_QA.docx",
+   "countryName": "Qatar",
+   "country_ID": "QA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_RO.docx",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_RS.docx",
+   "countryName": "Serbia",
+   "country_ID": "RS",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_RU.docx",
+   "countryName": "Russian speaking countries",
+   "country_ID": "RU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_SA.docx",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_SE.docx",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_SG.docx",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_SI.docx",
+   "countryName": "Slovenia",
+   "country_ID": "SI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_SK.docx",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_TH.docx",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_TR.docx",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_TW.docx",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_UA.docx",
+   "countryName": "Ukraine",
+   "country_ID": "UA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_US.docx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_VN.docx",
+   "countryName": "Vietnam",
+   "country_ID": "VN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_ZA.docx",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_AE.xlsx",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_AR.xlsx",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_AT.xlsx",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_AU.xlsx",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_BE.xlsx",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_BG.xlsx",
+   "countryName": "Bulgaria",
+   "country_ID": "BG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_BR.xlsx",
+   "countryName": "Brazil",
+   "country_ID": "BR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_CA.xlsx",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_CH.xlsx",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_CL.xlsx",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_CN.xlsx",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_CO.xlsx",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_CZ.xlsx",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_DE.xlsx",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_DK.xlsx",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_EG.xlsx",
+   "countryName": "Egypt",
+   "country_ID": "EG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_ES.xlsx",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_FI.xlsx",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_FR.xlsx",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_GB.xlsx",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_GR.xlsx",
+   "countryName": "Greece",
+   "country_ID": "GR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_HK.xlsx",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_HR.xlsx",
+   "countryName": "Croatia",
+   "country_ID": "HR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_HU.xlsx",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_ID.xlsx",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_IE.xlsx",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_IL.xlsx",
+   "countryName": "Israel",
+   "country_ID": "IL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_IN.xlsx",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_IT.xlsx",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_JP.xlsx",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_KR.xlsx",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_KW.xlsx",
+   "countryName": "Kuwait",
+   "country_ID": "KW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_KZ.xlsx",
+   "countryName": "Kazakhstan",
+   "country_ID": "KZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_LU.xlsx",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_MX.xlsx",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_MY.xlsx",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_NL.xlsx",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_NO.xlsx",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_NZ.xlsx",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_OM.xlsx",
+   "countryName": "Oman",
+   "country_ID": "OM",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_PE.xlsx",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_PH.xlsx",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_PL.xlsx",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_PT.xlsx",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_QA.xlsx",
+   "countryName": "Qatar",
+   "country_ID": "QA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_RO.xlsx",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_RS.xlsx",
+   "countryName": "Serbia",
+   "country_ID": "RS",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_RU.xlsx",
+   "countryName": "Russian speaking countries",
+   "country_ID": "RU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_SA.xlsx",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_SE.xlsx",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_SG.xlsx",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_SI.xlsx",
+   "countryName": "Slovenia",
+   "country_ID": "SI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_SK.xlsx",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_TH.xlsx",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_TR.xlsx",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_TW.xlsx",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_UA.xlsx",
+   "countryName": "Ukraine",
+   "country_ID": "UA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_US.xlsx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_VN.xlsx",
+   "countryName": "Vietnam",
+   "country_ID": "VN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J77_S4CLD2608_BPD_EN_ZA.xlsx",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-AE",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-AR",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-AT",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-AU",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-BE",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-BG",
+   "countryName": "Bulgaria",
+   "country_ID": "BG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-BR",
+   "countryName": "Brazil",
+   "country_ID": "BR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-CA",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-CH",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-CL",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-CN",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-CO",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-CZ",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-DE",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-DK",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-EG",
+   "countryName": "Egypt",
+   "country_ID": "EG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-ES",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-FI",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-FR",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-GB",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-GR",
+   "countryName": "Greece",
+   "country_ID": "GR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-HK",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-HR",
+   "countryName": "Croatia",
+   "country_ID": "HR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-HU",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-ID",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-IE",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-IL",
+   "countryName": "Israel",
+   "country_ID": "IL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-IN",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-IT",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-JP",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-KR",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-KW",
+   "countryName": "Kuwait",
+   "country_ID": "KW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-KZ",
+   "countryName": "Kazakhstan",
+   "country_ID": "KZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-LU",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-MX",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-MY",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-NL",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-NO",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-NZ",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-OM",
+   "countryName": "Oman",
+   "country_ID": "OM",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-PE",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-PH",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-PL",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-PT",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-QA",
+   "countryName": "Qatar",
+   "country_ID": "QA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-RO",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-RS",
+   "countryName": "Serbia",
+   "country_ID": "RS",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-RU",
+   "countryName": "Russian speaking countries",
+   "country_ID": "RU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-SA",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-SE",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-SG",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-SI",
+   "countryName": "Slovenia",
+   "country_ID": "SI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-SK",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-TH",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-TR",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-TW",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-UA",
+   "countryName": "Ukraine",
+   "country_ID": "UA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-US",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-VN",
+   "countryName": "Vietnam",
+   "country_ID": "VN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/advanced-bank-account-management-j77-ZA",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "b6c105b2-bac6-4011-8ece-97bb9105111f",
+   "name": "J77 - 12 - Bank Account Master Data Processing with Full Cash Management and Workflow Revision Activate - Create Bank Account",
+   "activities": [
+    {
+     "name": "Create Bank Account Request",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Open Bank Account",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Change Bank Account during Workflow (Optional)",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage House Banks",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approve Bank Account Request",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "My Sent Requests",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Import Bank Accounts",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Banks",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Export Bank Accounts",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Bank G/L Account",
+     "application": "Manage G/L Account Master Data (Version 2)",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "7000b0db-342c-42bd-a328-a54de65a1c54",
+   "name": "J77 - 20 - Bank Account Report and Fact Sheet",
+   "activities": [
+    {
+     "name": "Bank (Fact Sheet)",
+     "application": null,
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "House Bank (Fact Sheet)",
+     "application": null,
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "House Bank Account (Fact Sheet)",
+     "application": null,
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "0e1b6d69-ba06-4282-b717-f40894a42ab8",
+   "name": "J77 - 02 - Bank Account Master Data Processing with Full Cash Management and Direct Revision Activate - Create Bank Account",
+   "activities": [
+    {
+     "name": "Open Bank Account",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage House Banks",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Import Bank Accounts",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Banks",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Export Bank Accounts",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Bank Account",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Bank G/L Account",
+     "application": "Manage G/L Account Master Data (Version 2)",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "c12a34f3-5b17-47cb-b10c-585e06dec0af",
+   "name": "J77 - 01 - Bank Account Master Data Processing with Full Cash Management - New Bank Account Application",
+   "activities": [
+    {
+     "name": "Approve Bank Account Application",
+     "application": "Approve Bank Account Applications",
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Submit Bank Account Applications",
+     "application": "Submit Bank Account Applications",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Withdraw Bank Account Application (Optional)",
+     "application": "Submit Bank Account Applications",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Confirm Bank Account Application Withdrawal",
+     "application": "Approve Bank Account Applications",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Bank Account for New Bank Account Application",
+     "application": "Bank Account Applications",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "41797f49-d93a-4893-bfd3-0f9371cf7c10",
+   "name": "J77 - 10 - Bank Account Master Data Processing with Full Cash Management and Dual Control Revision Activate - Binding Cash Pool with Bank Account",
+   "activities": [
+    {
+     "name": "Assign the account as the Participant Account of Cash Pool A",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Activate Cash Pool Binding Request",
+     "application": null,
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain the Payment Method",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain the Payment Method",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain the \"Target Bal.\" & \"Min. Transfer Amt.\"",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Assign the account as the Leading Account of Cash Pool A",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "965b4665-a8ab-46ab-a1a0-066e2a9e261e",
+   "name": "J77 - 17 - Bank Account Master Data Processing with Full Cash Management and Workflow Revision Activate - Cancel Bank Accounts Requests",
+   "activities": [
+    {
+     "name": "Cancel sent request in \"My Sent Requests - For Bank Accounts (F1371A) \"",
+     "application": "My Sent Requests (Version 2)",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "bf4fe1f2-f9c0-4f48-ae7b-c1456cfb140b",
+   "name": "J77 - 19 - Review Bank Account Yearly",
+   "activities": [
+    {
+     "name": "Review Bank Account",
+     "application": "Review Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Initiate Review Process",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "c1979b84-d7c1-46f0-99d7-9fa77614f9c8",
+   "name": "J77 - 07 - Bank Account Master Data Processing with Full Cash Management and Dual Control Revision Activate – Change Bank Account",
+   "activities": [
+    {
+     "name": "Approve Bank Account Change Request",
+     "application": null,
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update Bank G/L Account",
+     "application": "Manage G/L Account Master Data (Version 2)",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Notify Bank to Change",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Import Bank Accounts (Optional)",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Export Bank Accounts",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Change Bank Account",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "641571e7-2d2f-491b-9e95-5d566775b072",
+   "name": "J77 - 04 - Bank Account Master Data Processing with Full Cash Management and Direct Revision Activate - Close Bank Account and Cancel Closing",
+   "activities": [
+    {
+     "name": "Reopen Bank Account (Optional)",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Close Bank Account",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Notify Bank to Close Account",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "2ca6ad72-e248-4dfd-9e34-6aa587ee6b25",
+   "name": "J77 - 18 - Manage Global Accounting Hierarchies",
+   "activities": [
+    {
+     "name": "Manage Global Accounting Hierarchies (Finance)",
+     "application": "Manage Bank Account Hierarchies",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Global Accounting Hierarchies (Finance)",
+     "application": "Manage Bank Account Hierarchies",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Global Accounting Hierarchies (Finance)",
+     "application": "Manage Bank Account Hierarchies",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Global Accounting Hierarchies (Finance)",
+     "application": "Manage Bank Account Hierarchies",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "6848ad9c-7e28-4967-891f-8fa38b70424d",
+   "name": "J77 - 14 - Bank Account Master Data Processing with Full Cash Management and Workflow Revision Activate - Close Bank Account",
+   "activities": [
+    {
+     "name": "Approve Bank Account Closing Request",
+     "application": null,
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Change Bank Account during Workflow (Optional)",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correspondence Sent",
+     "application": null,
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "My Sent Requests",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Bank Account Closing Request",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check the Bank Correspondence Log (Optional)",
+     "application": null,
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Notify Bank to Close Account",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "054089ac-0600-4e1b-af3a-584cf0a48f2a",
+   "name": "J77 - 06 - Bank Account Master Data Processing with Full Cash Management and Dual Control Revision Activate – Create Bank Account",
+   "activities": [
+    {
+     "name": "Open Bank Account",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage House Banks",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Activate Bank Account Request",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Import Bank Accounts",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Banks",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Export Bank Accounts",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Bank Account",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Bank G/L Account",
+     "application": "Manage G/L Account Master Data (Version 2)",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "1baba532-62dc-448d-96b4-cf560849c491",
+   "name": "J77 - 11 - Bank Account Master Data Processing with Full Cash Management and Dual Control Revision Activate - Situation Handling in Dual Control",
+   "activities": [
+    {
+     "name": "Monitor Situations",
+     "application": "Monitor Situations",
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Notification by Recipients",
+     "application": null,
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Situation Types",
+     "application": "Manage Situation Types",
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create a team for situation monitoring",
+     "application": null,
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "dd048b70-b14d-4b53-bd92-a567eea1b280",
+   "name": "J77 - 16 - Bank Account Master Data Processing with Full Cash Management and Workflow Revision Activate - Binding Cash Pool with Bank Account",
+   "activities": [
+    {
+     "name": "Assign the account as the Participant Account of Cash Pool A",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Activate Cash Pool Binding Request",
+     "application": null,
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain the Payment Method",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain the Payment Method",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain the \"Target Bal.\" & \"Min. Transfer Amt.\"",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Assign the account as the Leading Account of Cash Pool A",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "e36eb01c-4654-44bf-8093-d4416fc918d9",
+   "name": "J77 - 03 - Bank Account Master Data Processing with Full Cash Management and Direct Revision Activate - Change Bank Account",
+   "activities": [
+    {
+     "name": "Update Bank G/L Account",
+     "application": "Manage G/L Account Master Data (Version 2)",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Import Bank Accounts",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Notify Bank to Change",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Export Bank Accounts",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Change Bank Account",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "d14491fb-ceaa-4221-a617-13b07a937bb1",
+   "name": "J77 - 08 - Bank Account Master Data Processing with Full Cash Management and Dual Control Revision Activate – Close Bank Account and Cancel Closing",
+   "activities": [
+    {
+     "name": "Reopen Bank Account (Optional)",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approve Bank Account Request",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Close Bank Account",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Notify Bank to Close Account",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "40acb9ce-eb12-4e02-888b-df70eb513718",
+   "name": "J77 - 13 - Bank Account Master Data Processing with Full Cash Management and Workflow Revision Activate - Change Bank Account",
+   "activities": [
+    {
+     "name": "Approve Bank Account Change Request",
+     "application": null,
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Change Bank Account during Workflow (Optional)",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update Bank G/L Account",
+     "application": "Manage G/L Account Master Data (Version 2)",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "My Sent Requests",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Notify Bank to Change",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Bank Account Change Request",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Export Bank Accounts",
+     "application": "Manage Bank Accounts",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Advanced Bank Account Management (J77)\n       Overview\n        With Advanced Bank Account Management, the cash managers and the bank accountants can manage the bank and account master data centrally and maintain signatories in multiple bank accounts. The result of the maintenance can be activated with different control patterns. They can also view the bank and bank account related master data with reports and fact sheets and look at an annual review.\n       Key Process Flow\n         Manage banks and bank accounts (in Direct Revision Activate; Dual Control Revision Activate; Workflow Revision Activate mode; Two-Person mode)\n         Maintain signatory in multiple bank accounts (in Direct Revision Activate; Dual Control Revision Activate; Workflow Revision Activate mode)\n         Review bank account yearly\n         View bank account reports and fact sheets\n       Business Benefits\n         Centrally manage global banks and bank accounts, in different control patterns\n         Centrally maintain signatories in multiple bank accounts, in different control patterns\n         View bank and bank account related master data with reports and fact sheets\n         Review bank account yearly"
+}

@@ -1,0 +1,152 @@
+{
+ "scopeItemId": "6JO",
+ "found": true,
+ "name": "Resource Management for Projects (6JO)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "de13deb7-e32a-4acc-82f5-0d586e7acbad",
+ "countries": "IT, IN, IL, IE, ID, HU, HR, HK, GR, GB, FR, FI, ES, EG, DK, DE, CZ, CO, CN, CL, CH, CA, BR, BG, BE, AU, AT, AR, AE, ZA, VN, US, UA, TW, TR, TH, SK, SI, SG, SE, SA, RS, RO, QA, PT, PL, PH, PE, OM, NZ, NO, NL, MY, MX, LU, KZ, KW, KR, JP",
+ "integration": "<ul><li>Integration - SAP to SAP</li></ul>",
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6JO_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/resource-management-for-projects-6jo",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6JO_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/e34a30e0c83a42a6439e7e1499597782",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "66627324-ceec-42a6-b169-f82c38acd8d8",
+   "name": "6JO - Resource Management for Projects",
+   "activities": [
+    {
+     "name": "Enrich & publish resource request",
+     "application": null,
+     "appRole": "Project Manager",
+     "businessRole": "Project Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Identify suitable resource",
+     "application": null,
+     "appRole": "Resource Manager",
+     "businessRole": "Resource Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Change assignments",
+     "application": null,
+     "appRole": "Resource Manager",
+     "businessRole": "Resource Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Staff resource request",
+     "application": null,
+     "appRole": "Resource Manager",
+     "businessRole": "Resource Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Resource Demand",
+     "application": null,
+     "appRole": "Project Manager",
+     "businessRole": "Project Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "View resource utilization",
+     "application": null,
+     "appRole": "Resource Manager",
+     "businessRole": "Resource Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "View open resource requests",
+     "application": null,
+     "appRole": "Resource Manager",
+     "businessRole": "Resource Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Resource staffed to Demand",
+     "application": null,
+     "appRole": "Project Manager",
+     "businessRole": "Project Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "View project assignments",
+     "application": null,
+     "appRole": "Project Team Member",
+     "businessRole": "Project Team Member",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Identify overbooked resources and periods",
+     "application": null,
+     "appRole": "Resource Manager",
+     "businessRole": "Resource Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Resource Request",
+     "application": null,
+     "appRole": "Project Manager",
+     "businessRole": "Project Manager",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Resource Management for Projects (6JO)\n       Overview\n        SAP Project and Resource Management allows you as a resource manager to monitor and manage the resource utilization and the staffing of resource requests, ensuring optimal resource management. It allows resources to manage their profile of skills and assignments to be matched with the right kinds of projects. It also allows the project managers to create, manage, and monitor requests for resources on their projects.\n        This scope item is a public cloud solution delivered on the SAP Business Technology Platform (SAP BTP). The integration with SAP S/4HANA Cloud Public Edition is enabled through this scope item.\n       Key Process Flow\n         Handle staff resource requests\n         Manage resource utilization and resolve conflicts\n         Maintain employee profiles\n       Business Benefits\n         Get an overview on staffed and open resource requests\n         Get transparency on resource utilization\n         Get candidate recommendations for resource requests\n         Share staffing directly with project team members\n       This scope item is excluded from the default activation.\n       You can request this scope item if you have the required licenses for the additional products."
+}

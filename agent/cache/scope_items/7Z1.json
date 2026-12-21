@@ -1,0 +1,164 @@
+{
+ "scopeItemId": "7Z1",
+ "found": true,
+ "name": "Sales Order Processing with Milestone Billing (7Z1)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "3df794ba-aebe-4e4b-a39e-dd2d63f322ad",
+ "countries": "US, DE",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "New",
+ "documents": [
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-processing-with-milestone-billing-7z1-DE",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sales-order-processing-with-milestone-billing-7z1-US",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/7Z1_S4CLD2608_BPD_EN_DE.docx",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/7Z1_S4CLD2608_BPD_EN_US.docx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/7Z1_S4CLD2608_BPD_EN_DE.xlsx",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/7Z1_S4CLD2608_BPD_EN_US.xlsx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "6185b187-31b3-412f-a37f-89471e276b52",
+   "name": "7Z1 - Sales Order Processing with Milestone Billing",
+   "activities": [
+    {
+     "name": "Change Sales Order (Remove Billing Block)",
+     "application": "Manage Sales Orders",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Change Sales Order (Remove Billing Block)",
+     "application": "Manage Sales Orders",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Goods Issue",
+     "application": "Manage Outbound Deliveries",
+     "appRole": "Shipping Specialist",
+     "businessRole": "Shipping Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Delivery",
+     "application": "Create Outbound Deliveries - From Sales Orders",
+     "appRole": "Shipping Specialist",
+     "businessRole": "Shipping Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Down Payment Request",
+     "application": "Create Billing Documents",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Picking",
+     "application": "Manage Outbound Deliveries",
+     "appRole": "Shipping Specialist",
+     "businessRole": "Shipping Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Sales Order with Billing Plan",
+     "application": "Manage Sales Orders",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Batches (Optional)",
+     "application": "Change Outbound Delivery",
+     "appRole": "Shipping Specialist",
+     "businessRole": "Shipping Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post a Down Payment",
+     "application": "Post Incoming Payments",
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Billing",
+     "application": "Create Billing Documents",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Sales Order Processing with Milestone Billing (7Z1)\n       Overview\n        This scope item demonstrates advanced down payment processing by initiating down payment requests, recording the receipt, and creating a final invoice that accounts for the down payments received. The final payment due is then recorded accordingly. This process utilizes the billing plan functionality in sales orders, supports order-related milestone billing with down payment settlement, and ensures seamless integration between sales and financial transactions through a clear and consistent document flow.\n       Key Process Flow\n         Create sales order and assign billing plan\n         Create down payment request\n         Remove billing block on milestones\n         Create customer invoice with down payment settlement\n       Business Benefits\n         Enhance liquidity\n         Enable more effective financial risk management with flexible customer down payment options"
+}

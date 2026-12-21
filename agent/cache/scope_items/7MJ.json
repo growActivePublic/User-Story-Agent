@@ -1,0 +1,78 @@
+{
+ "scopeItemId": "7MJ",
+ "found": true,
+ "name": "Basic Payment Management (7MJ)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "750be4df-fd85-4b22-a3b3-391d586cda09",
+ "countries": "NO, TH, CA, DK, AE, TR, PL, JP, HU, PT, CL, CO, HR, VN, PE, EG, GR, AR, BR, IL, KW, QA, SI, OM, RS, UA, BG, KZ, US, DE, NL, AT, ES, CH, BE, GB, FR, FI, IT, IE, ZA, SK, CZ, PH, IN, SE, LU, KR, MY, AU, ID, CN, NZ, RO, MX, SG, SA, HK",
+ "integration": "<ul><li>Integration - SAP to SAP</li></ul>",
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "Update",
+ "documents": [
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/basic-payment-management-7mj",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/7MJ_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/7MJ_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "4f36ba8c-85dc-4eb2-a619-20f209a9034f",
+   "name": "7MJ - Monitor Payment Status",
+   "activities": [
+    {
+     "name": "Schedule Payment Run",
+     "application": "Manage Automatic Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Requested Payments",
+     "application": "Manage Requested Payments",
+     "appRole": "Payment Specialist",
+     "businessRole": "Payment Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Supplier Invoice",
+     "application": "Manage Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Basic Payment Management (7MJ)\n       Overview\n        Basic Payment Management is fully embedded in SAP S/4HANA Cloud Public Edition and supports end-to-end monitoring of self-initiated payments for both SAP and non-SAP systems. This comprises internal processing states as well as external bank responses from payment status notification reports and bank statements.\n        In detail, this scope item allows for central monitoring of payments from various different initiating sources.\n        Moreover, Basic Payment Management serves as single source of truth with a concise semantic payment data model (ISO20022).\n       Key Process Flow\n         Monitor end-to-end payment status for payables and receivables\n       Business Benefits\n        Monitor payments centrally, including bank status responses such as payment status reports, SWIFT tracker messages, and bank statements\n        Use native integration to SAP S/4HANA Cloud Public Edition payment run"
+}

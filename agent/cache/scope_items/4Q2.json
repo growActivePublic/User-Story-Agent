@@ -1,0 +1,57 @@
+{
+ "scopeItemId": "4Q2",
+ "found": true,
+ "name": "External Tax Calculation (4Q2)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "22626ab0-1746-4d0f-a28b-33fd165d86b3",
+ "countries": "US",
+ "integration": "<ul><li>Integration - SAP to 3rd Party</li></ul>",
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/external-tax-calculation-4q2-US",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/4Q2_S4CLD2608_BPD_EN_US.xlsx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/4Q2_S4CLD2608_BPD_EN_US.docx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/2f54a621dd75b91d3738214fc949aca0",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [],
+ "description_text": "External Tax Calculation (4Q2)\n       Overview\n        SAP S/4HANA Cloud Public Edition delivers the internal tax calculation as the default during activation. With this scope item, you can switch to the external tax solution to handle determination of tax jurisdictions and calculations of taxes.\n        While there are two tax solutions delivered for the US, only one solution can be used for a country/region, so customers must decide. Since this decision is made at the country/region level, it must be configured before extending to any organizational structures.\n        The connection to external tax partners is based on the SAP Business Technology Platform-based solution where communication scenario SAP_COM_0177 is delivered to facilitate communication between SAP and the tax partner. This communication scenario is used by all certified tax partners such as Avalara, SOVOS, Thomson Reuters, Vertex, and Wolters Kluwer.\n        Before you implement the external solution, you must understand the information in the SAP Notes 2598888 and 2528016.\n       Key Process Flow\n        Accounts Receivable\n         Post customer invoice\n         Display customer invoice\n         Manage external tax postings\n        Accounts Payable\n         Post supplier invoice\n         Display supplier invoice\n         Manage external tax postings\n       Business Benefits\n         Use external tax systems to provide comprehensive integrated tax technology solutions that allow US customers to efficiently manage sales and use tax"
+}

@@ -1,0 +1,214 @@
+{
+ "scopeItemId": "31N",
+ "found": true,
+ "name": "Situation Handling (31N)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "25d8bc2d-aa7d-461d-843e-bc73caab8a68",
+ "countries": "GR, VN, HR, CO, CL, PT, HU, TW, PL, JP, TR, AE, DK, TH, CA, NO, HK, SA, SG, MX, RO, NZ, CN, RU, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, ID, AU, KR, MY, LU, SE, IN, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, BE, CH, ES, AT, NL, US, DE",
+ "integration": "<ul><li>Integration - SAP to BTP Apps</li></ul>",
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/4ff3008e458c73920f5d7ab84862c4d5",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/situation-handling-31n",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/31N_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/31N_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "852e7e4e-7a28-4871-af1c-13212497beb4",
+   "name": "31N - 02 - Situation Handling - Extended Framework",
+   "activities": [
+    {
+     "name": "Resolve situations",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Define teams and responsibilities",
+     "application": "Manage Teams and Responsibilities",
+     "appRole": "Business Process Specialist",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Define responsibility context",
+     "application": "Manage Responsibility Contexts",
+     "appRole": "Administrator",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review open situations",
+     "application": "My Situations - Extended",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Map situation objects to situation scenarios",
+     "application": "Manage Situation Scenarios",
+     "appRole": "Administrator",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Define situation types",
+     "application": "Manage Situation Types - Extended",
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check notifications",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Model situation objects",
+     "application": "Manage Situation Objects",
+     "appRole": "Administrator",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create situation templates",
+     "application": "Manage Situation Types - Extended",
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "e77ba19c-2d37-403b-8408-c235fbc63898",
+   "name": "31N - 01 - Situation Handling - Standard Framework",
+   "activities": [
+    {
+     "name": "Resolve situations",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Define teams and responsibilities",
+     "application": "Manage Teams and Responsibilities",
+     "appRole": "Business Process Specialist",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review open situations",
+     "application": "My Situations",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Define situation types",
+     "application": "Manage Situation Types",
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check notifications",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Monitor situation instances",
+     "application": "Monitor Situations",
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute business processes",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Monitor situation automation dashboard",
+     "application": null,
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create automation rules",
+     "application": null,
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Situation Handling (31N)\n      Overview\n      Critical business situations, such as upcoming deadlines and pending confirmations, can negatively impact your business if users aren’t aware of them and don’t take action. Situation Handling speeds up the resolution of urgent issues by detecting them automatically, informing the right users, and proposing follow-up actions. With its monitoring capabilities, you can optimize your business processes by tracking the life cycle of situations from alert to solution.\n      With the standard framework, you can select from a wide range of predefined use cases and adapt them to your business requirements. By using Intelligent Situation Automation on SAP Business Technology Platform, you benefit from automatic resolution of situations.\n      With the extended framework, you can model your own situations from scratch by reusing existing application artefacts.\n      Key Process Flow\n      Standard Framework\n       Determine responsible users using integrated Responsibility Management (1NJ), based on team structures and rules\n       Adapt predefined use cases to fit your business needs\n       Receive situation notifications via SAP Fiori launchpad, email, in-app messages, or the My Situations app\n       Navigate from notifications to relevant business apps to view and act on situations\n       Monitor the life cycle and handling of situations\n       Collect situation data to support automated situation resolution (where applicable)\n      Extended Framework\n       Determine responsible users using integrated Responsibility Management (1NJ), based on team structures and rules\n       Model custom use cases\n       Receive situation notifications via SAP Fiori launchpad, email, or the My Situations – Extended app\n       Navigate from notifications to the My Situations – Extended app to view and act on situations\n       Monitor the life cycle and handling of situations\n      Business Benefits\n       Bring urgent situations to the attention of the right users\n       Provide users with contextual information and proposed actions in one place\n       Benefit from predefined use cases across lines of business\n       Create custom use cases with the extended framework\n       Get insight into the life cycle of situations and optimize business processes\n       Collect situation data for advanced analytics\n       Lay the foundation for automating the resolution of business situations with Intelligent Situation Automation on SAP Business Technology Platform\n      Exclude from Default Activation\n      Reason for Excluding from Default Activation"
+}

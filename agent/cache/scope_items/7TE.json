@@ -1,0 +1,57 @@
+{
+ "scopeItemId": "7TE",
+ "found": true,
+ "name": "WalkMe Premium Integration (7TE)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "673a8c64-1ad2-4555-9c11-f2b948bbd106",
+ "countries": "TH, CA, HK, SA, NO, SG, MX, RO, NZ, CN, ID, AU, KR, MY, LU, SE, IN, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, CH, BE, ES, AT, RU, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, TW, HU, PL, JP, AE, TR, DK, NL, US, DE",
+ "integration": "<ul><li>Integration - SAP to SAP</li></ul>",
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/walkme-premium-integration-7te",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/7TE_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/7TE_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/54b6ba2840cf605d7a9d500c0e1ea6fd",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [],
+ "description_text": "WalkMe Premium Integration (7TE)\n       Overview\n        This scope item allows the integration of the WalkMe Premium digital adoption platform product to SAP S/4HANA Cloud Public Edition to enhance user adoption by user behavior insights, in-application guidance, and step-by-step workflow automation.\n        Additionally, you can customize standard SAP content and use all features for in app-guidance including AI features, ActionBots (Limited), and workflows.\n       Key Process Flow\n         Identify critical business workflows that require ongoing training and support\n         Set up the WalkMe Premium solution for use in the SAP S/4HANA Cloud Public Edition\n         Deploy in-application guidance and automation to simplify user experiences\n         Track user behavior for ongoing improvement\n       Business Benefits\n         Maximize user adoption immediately\n         Increase user productivity by providing customizable in app guidance\n         Enable process optimization and automation\n         Accelerate ROI for your enterprise applications\n         Support change management activities\n       This scope item is excluded from the default activation.\n       For this scope item, you require an additional license of WalkMe Premium. If you request this scope item, see the set-up instructions in the SAP Signavio Process Navigator."
+}

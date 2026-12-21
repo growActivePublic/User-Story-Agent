@@ -3,7 +3,9 @@
 **/node_modules
 agent/ui/dist
 agent/workspace
-agent/cache
+agent/cache/sap_raw
+agent/cache/extract_status.json
+agent/cache/extract_ids.json
 agent/profiles
 Output
 Demo

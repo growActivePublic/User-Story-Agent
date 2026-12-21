@@ -1,0 +1,917 @@
+{
+ "scopeItemId": "2F5",
+ "found": true,
+ "name": "Treasury Trading via Trading Platforms (2F5)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "22e3a261-8fcf-472f-a547-3aa72a3f76a9",
+ "countries": "IN, IE, ID, HU, HK, GB, FR, FI, ES, EG, DK, DE, CZ, CO, CN, CL, CH, CA, BR, BE, AU, AT, AR, ZA, VN, US, TW, TR, TH, SK, SG, SE, SA, RO, PT, PL, PH, PE, NZ, NO, NL, MY, MX, LU, KR, JP, IT, AE",
+ "integration": "<ul><li>Integration - SAP to BTP Apps</li></ul>",
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/treasury-trading-via-trading-platforms-2f5",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/2619730f5acca416666a876dd4c7ec27",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/2F5_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/2F5_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "6dd34b20-bb86-4bce-a6f3-546b3aad0bda",
+   "name": "2F5 - 02 - Treasury Management Integration for Trading Platforms - Intercompany Scenarios for FX",
+   "activities": [
+    {
+     "name": "Call Counterparty for Phone Trade",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Call Counterparty for Phone Trade",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Reprocess Intercompany FX Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Generate Intercompany FX Transactions",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Intercompany FX Trade Request",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Intercompany FX Trade Request",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Intercompany FX Trade Request",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Intercompany FX Trade Request",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Foreign Exchange Transactions",
+     "application": "Process OTC Options - Collective Processing",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Foreign Exchange Transactions",
+     "application": "Process OTC Options - Collective Processing",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Foreign Exchange Transactions",
+     "application": "Process OTC Options - Collective Processing",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Generate FX Trades",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create External FX Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Middle Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Intercompany FX Trade Request Status",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review External FX Trade Request",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create FX Trade",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send External FX Trade Requests to External Trading Platform",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Decline External Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "External FX Transactions Aggregation",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany FX Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Middle Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany FX Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Middle Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany FX Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Middle Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany FX Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Middle Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Enter the Phone Trade Details",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Enter the Phone Trade Details",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update the Intercompany FX Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Middle Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany FX Trades",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send Intercompany FX Trade Requests from TPI to External Trading Platform",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany Foreign Exchange Transactions",
+     "application": "Process OTC Options - Collective Processing",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send External FX Trade Requests from TPI to External Trading Platform",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Decline Intercompany FX Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Generate Intercompany FX Trades",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Generate Intercompany FX Trades",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Generate Intercompany FX Trades",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany FX Manual Trade",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Generate FX Transactions",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create External Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review External FX Trade Request Status",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review External FX Trade Request Status",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Foreign Exchange Contract",
+     "application": "Process OTC Options - Collective Processing",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Split External FX Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Quote and Choose Suitable Offer",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "6a4ec5fc-7faa-49aa-bab8-9e09f2465dff",
+   "name": "2F5 - 03 - Treasury Management Integration for Trading Platforms - External Scenario for MM",
+   "activities": [
+    {
+     "name": "Call Counterparty for Phone Trade",
+     "application": null,
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Generate MM Transactions",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Decline External MM Trade Requests",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create External MM Trade Requests",
+     "application": "Process MM Transactions - Collective Processing",
+     "appRole": "Treasury Specialist - Middle Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Enter the Phone Trade Details",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Reset External MM Trade Requests",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review External MM Trade Requests",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Money Market Transaction",
+     "application": "Process MM Transactions - Collective Processing",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update the Instrument Category of External MM Trade Requests",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review External MM Trade Request Status",
+     "application": "Manage Memo Records",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send External MM Trade Requests to External Trading Platform",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Quote and Choose Suitable Offer",
+     "application": "Manage Memo Records",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "51ade1b5-e425-4108-88bf-cb08c2aa35cd",
+   "name": "2F5 - 00 - Treasury Trading via Trading Platforms",
+   "activities": []
+  },
+  {
+   "diagramId": "f4cdc4f4-1038-4b35-8936-c63d59cf1d9a",
+   "name": "2F5 - 04 - Treasury Management Integration for Trading Platforms - Intercompany Scenarios for MM",
+   "activities": [
+    {
+     "name": "Generate Intercompany MM Transactions",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Generate Intercompany MM Trades",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Call Counterparty for Phone Trade",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Decline Intercompany MM Trade Requests",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Money Market Transactions",
+     "application": "Process MM Transactions - Collective Processing",
+     "appRole": "Treasury Specialist - Back Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Money Market Transactions",
+     "application": null,
+     "appRole": "Treasury Specialist - Back Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Intercompany MM Trade Request",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Intercompany MM Trade Request",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Intercompany MM Trade Request",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany MM Trades",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany MM Manual Trade",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany MM Trade Requests",
+     "application": "Manage Memo Records",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany MM Trade Requests",
+     "application": "Manage Memo Records",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany MM Trade Requests",
+     "application": "Manage Memo Records",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Generate MM Transactions",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Intercompany Money Market Transactions",
+     "application": "Process MM Transactions - Collective Processing",
+     "appRole": "Treasury Specialist - Back Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create External MM Trade Requests",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send Intercompany MM Trade Requests from TPI to External Trading Platform",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Decline External Trade Requests",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update the Instrument Category of the Intercompany MM Trade Requests",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update the Instrument Category of the Intercompany MM Trade Requests",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Enter the Phone Trade Details",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update the Instrument Category of the Intercompany MM",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Reprocess Intercompany MM Trade Requests",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Intercompany MM Trade Request Status",
+     "application": "Manage Memo Records",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review External MM Trade Request Status",
+     "application": "Manage Memo Records",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send External MM Trade Requests to External Trading Platform",
+     "application": "Manage Memo Records",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update the Intercompany MM Trade Requests",
+     "application": "Manage Memo Records",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Quote and Choose Suitable Offer",
+     "application": "Manage Memo Records",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "73311be0-2f19-4bfc-98d5-5db458e583c5",
+   "name": "2F5 - 01 - Treasury Management Integration for Trading Platforms - External Scenario for FX",
+   "activities": [
+    {
+     "name": "Call Counterparty for Phone Trade",
+     "application": null,
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Group External FX Trade Requests into a Block",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create External FX Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Middle Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review External FX Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send External FX Trade Requests to External Trading Platform",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Enter the Phone Trade Details",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Decline External FX Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Reset External FX Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Generate FX Transactions",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review External FX Trade Request Status",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Middle Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Foreign Exchange Contract",
+     "application": "Process Spots/Forwards - Collective Processing",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Split External FX Trade Requests",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Quote and Choose Suitable Offer",
+     "application": "Process Trade Requests",
+     "appRole": "Treasury Specialist - Middle Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "0447ee69-4ad1-4707-aaf9-5113fd08ec24",
+   "name": "2F5 - 05 - Treasury Management Integration for Trading Platforms - MMF",
+   "activities": [
+    {
+     "name": "Generate Money Market Fund Trade w/o Known Quantity and Price",
+     "application": "Process Securities Transactions - Collective Processing",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Generate Money Market Fund Trade with Known Quantity and Price",
+     "application": "Process Securities Transactions - Collective Processing",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Money Market Fund Transactions w/o Known Quantity and Price",
+     "application": "Process MM Transactions - Collective Processing",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Money Market Fund Transactions with Known Quantity and Price",
+     "application": "Process MM Transactions - Collective Processing",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update Money Market Fund Transactions with Quantity and Price Information",
+     "application": "Process MM Transactions - Collective Processing",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update Money Market Fund Trade with Quantity and Price Information",
+     "application": "Process Securities Transactions - Collective Processing",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update Money Market Fund Trade with Quantity and Price Information",
+     "application": "Process Securities Transactions - Collective Processing",
+     "appRole": "Treasury Specialist - Front Office",
+     "businessRole": "Treasury Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Treasury Trading via Trading Platforms (2F5)\n       Overview\n        This scope item enables you to integrate deal requests and transactions between trading platforms and SAP S/4HANA Cloud Public Edition automatically. We now support financial instruments like Foreign Exchange, Money Market Fixed Term, and Money Market Fund.\n        Currently, the scope item covers communication with trading platforms for 360T (subsidiary of Deutsche Boerse), FXall (via partner Brisken), and ICD portal.\n        For the outbound scenario, trade requests generated in SAP S/4HANA Cloud Public Edition can be sent to trading platforms through SAP Business Technology Platform. For the inbound scenario, customers can upload transactions automatically from trading platforms to SAP S/4HANA Cloud Public Edition.\n       Key Process Flow\n         Analyze exposure and check limit\n         Create deal requests in 360T\n         Quote market rate and choose suitable offer\n         Receive and submit transactions\n         Create transaction contract\n         Enter custom fields\n       Business Benefits\n         Integrate trading platform automatically\n         Reduce manual operation\n         Store the competitive bids in SAP Could Platform for future reference\n       This scope item is excluded from the default activation.\n       SAP Business Technology Platform is required for this integration scenario."
+}

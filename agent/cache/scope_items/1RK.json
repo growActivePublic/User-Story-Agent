@@ -1,0 +1,244 @@
+{
+ "scopeItemId": "1RK",
+ "found": true,
+ "name": "Mass Load and Mass Maintenance for Business Partner (1RK)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "3b0a66e9-4846-4775-99dc-25958c304d3c",
+ "countries": "DK, TH, CA, HK, SA, NO, SG, MX, RO, NZ, CN, ID, KR, AU, MY, LU, IN, SE, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, CH, BE, AT, RU, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, TW, HU, PL, JP, AE, TR, NL, ES, US, DE",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "In_Deprecation",
+ "documents": [
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1RK_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1RK_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/mass-load-and-mass-maintenance-for-business-partner-1rk",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "3456e27d-9366-4b10-a4bb-ab146ac655b3",
+   "name": "1RK - 02 - Mass Maintenance for Business Partners",
+   "activities": [
+    {
+     "name": "Select table for changes",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Mass Change of values",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Adjust fields in scope",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Add fields to be changed",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Check of Activation Logs",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Validate Log Messages",
+     "application": "Manage Mass Maintenance - Business Partners",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Record Selection",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check number of changes",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Activation of Data",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Define Includes and Excludes",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Change Errors",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Single Change of Values",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Activation Errors",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "5c072876-0585-4285-a697-7365ba9b2806",
+   "name": "1RK - 01 - Mass Load for Business Partner",
+   "activities": [
+    {
+     "name": "Check for Activation Errors",
+     "application": "Manage Consolidation Processes - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Select File for Import",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Validation",
+     "application": "Import Data for Consolidation",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Load Process",
+     "application": "Manage Consolidation Processes - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Errors",
+     "application": "Import Data for Consolidation",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Import Data File",
+     "application": "Import Master Data - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Activation of Data",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Describe Data Source",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check for Validation Errors",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Activation Errors",
+     "application": "Import Data for Consolidation",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Mass Load and Mass Maintenance for Business Partner (1RK)\n      Overview\n      Mass load and mass maintenance of business partner data provides capabilities to load and update multiple business partner master data records.\n      To load records, you import data from file. The system starts the checking, cleansing, validation, and activation processes. To update records, you select the fields and records you want to change. Once you enter your changes, the system provides statistics on the changed fields and validates the data. You check the validated data and activate it for use in business transactions.\n      Key Process Flow\n      For Mass Load:\n       Import source data using files from your desktop to import into the SAP S/4HANA Cloud Public Edition system\n       Review initial data quality of the uploaded data\n       Check if data can be activated\n       Activate data in the system\n      For Mass Maintenance:\n       Define all fields to change\n       Select records to change\n       Apply changes to dataset\n       Validate if records can be activated in the system based on system customizing\n       Activate master data records to update master data\n      For Export Master Data:\n       Select several fields from tables\n       Select all fields from all tables\n       Export the master data to an Excel or CSV (ZIP file)\n      For Remediation Process:\n       Select business partner data to be validated\n       Check items for remediation and get detailed information of the issue (rule description of violated rule, product details)\n       Trigger the correction process of business partner master data for a single object or multiple objects\n      Business Benefits\n       Optimize business partner data load\n       Increase business performance with superior master data quality\n       Save time when editing multiple master data records\n       Perform the master data maintenance process more efficiently\n      Exclude from Default Activation\n      This scope item is excluded from the default activation.\n      Reason for Excluding from Default Activation\n As of the SAP S/4HANA Cloud Public Edition 2602 release, this scope item is deprecated and replaced by scope item 7MI. This scope item can't be requested by new customers. If scope item 7MI is available for your selected countries, we recommend adopting it as soon as possible. Customers using other country solutions can still request scope item 1RK and use its related features and functions until the replacement scope item becomes available for more countries. For more information, see SAP Note 3646136."
+}

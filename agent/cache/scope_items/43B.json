@@ -1,0 +1,47 @@
+{
+ "scopeItemId": "43B",
+ "found": true,
+ "name": "Service Monitoring and Analytics (43B)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "e52acd08-4238-4191-a4a8-19b790a8bbbc",
+ "countries": "RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CL, PT, CO, TW, HU, PL, JP, AE, TR, DK, TH, RU, KZ, BG, UA, OM, SI, GB, FR, CH, BE, AT, NL, ES, US, DE, CA, HK, SA, NO, MX, SG, RO, NZ, CN, ID, KR, AU, MY, LU, IN, SE, PH, SK, CZ, ZA, IE, FI, IT",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/43B_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/service-monitoring-and-analytics-43b",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/43B_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [],
+ "description_text": "Service Monitoring and Analytics (43B)\n       Overview\n        This scope item helps the customer service manager ensure on-time service delivery by monitoring incomplete or overdue service orders. This scope item also helps to compare the average repair time per product.\n        The customer service manager must also know how many service contracts will expire soon. The customer service manager can compare and view the service contracts from various dimensions, such as total contract value and profit margin. The customer service manager can also trigger actions to renew them.\n        This scope item helps to display and monitor a variety of issues in service contracts and service orders. It supports a detailed analysis of the issues by displaying the results by issue, service transaction, country, region, and sales organization. You can use various chart types, mini charts, and filters for analyzing, monitoring, and discovering additional information, and focusing on certain data, such as service transactions.\n        The manager can use the flexible analysis apps to analyze service orders and service-contract-related KPIs in multidimensional reports.\n        In addition, the service contracts dashboard helps the customer service manager to analyze the contracts in further detail.\n        As a sales manager, you can use the Order to Cash dashboard to analyze incoming and open service orders.\n       Key Process Flow\n         Review service contracts for expiry or renewal\n         Review service contracts by contract value and profit margin\n         Verify situation handling alerts for expiring service contracts\n         Review overdue service orders\n         Review incomplete service orders\n         Monitor average repair time by product\n         Use flexible combination of dimensions to analyze service contracts and service orders\n         Analyze service order and contract issues\n         Review order-to-cash dashboard – Incoming sales and service\n       Business Benefits\n         Provide a graphical overview of key service process data to gain insights into the current service situation\n         Display detailed information that helps to examine and analyze data across various dimensions\n         Provide an overview of service order or contract related issues\n         Combine sales and service data in the Order to Cash dashboard, providing a more holistic view of the business"
+}

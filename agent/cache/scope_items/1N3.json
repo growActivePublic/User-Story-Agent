@@ -1,0 +1,190 @@
+{
+ "scopeItemId": "1N3",
+ "found": true,
+ "name": "Master Data Consolidation for Business Partner (1N3)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "58b9de6b-1fe0-4e20-8f8e-a79980248afd",
+ "countries": "DK, TH, CA, HK, SA, NO, MX, SG, RO, NZ, CN, ID, KR, AU, MY, LU, IN, SE, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, CH, BE, AT, RU, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CL, PT, CO, TW, HU, PL, JP, AE, TR, NL, ES, US, DE",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": "Yes",
+ "changeCategory": "Update",
+ "documents": [
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1N3_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1N3_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/master-data-consolidation-for-business-partner-1n3",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "79f99c1b-4b60-452a-95ee-d56a444bc58b",
+   "name": "1N3 - Master Data Consolidation for Business Partner",
+   "activities": [
+    {
+     "name": "Import Source Data",
+     "application": "Import Data for Consolidation",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Best Record",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review match groups",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Reject Match Groups",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Select File for Import",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Check of Activation Logs",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Activation",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Validation",
+     "application": "Define Validation Rules",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Best Record Calculation",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Matching Step",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Consolidation Process",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Errors",
+     "application": "Import Data for Consolidation",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Describe Data Source",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approve Match Groups",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Validation of Long Messages",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Initial Check",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Activation Errors",
+     "application": "Import Data for Consolidation",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Master Data Consolidation for Business Partner (1N3)\n      Overview\n      The Master Data Consolidation for Business Partner scope item provides capabilities to load master data from various sources and to detect duplicates during the load process as well as during regular housekeeping activities.\n      For each of the resulting match groups, the system calculates a best record out of the duplicates in that group using survivorship rules on the master data attributes. These best records can then be used in dedicated analytical or business scenarios.\n      Optionally, you can import the source file without source system to prevent key mapping generation. This is preferred for the mass creation use case.\n      We also provide a process template that supports automation. This process contains a derivation step in which derivation scenarios are executed.\n      Key Process Flow\n       Import source data using files from your desktop to import into the SAP S/4HANA Cloud Public Edition system\n       Import the source file without source system to prevent key mapping generation (optional) (preferred for the mass creation use case)\n       Start the consolidation process\n       Review initial data quality of the uploaded data\n       Identify duplicates and display of a list of all matched records\n       Merge the records based on the specified rules\n       Verify data before activating\n       Activate data in the system\n      Business Benefits\n       Performs business partner data load with the master data consolidation functionalities\n       Ensures creation of master data records with a high-quality standard\n       Helps to establish a single source of truth of your business partner master data\n      Exclude from Default Activation\n      Reason for Excluding from Default Activation"
+}

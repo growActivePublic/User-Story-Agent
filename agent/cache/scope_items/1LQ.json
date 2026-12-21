@@ -1,0 +1,394 @@
+{
+ "scopeItemId": "1LQ",
+ "found": true,
+ "name": "Output Management (1LQ)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "9855b876-89ec-4023-af87-f9b95ffb95e9",
+ "countries": "KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, TW, HU, PL, JP, AE, TR, DK, TH, CA, HK, SA, RU, KZ, BG, UA, OM, SI, RS, QA, AT, NL, ES, US, DE, NO, SG, MX, RO, NZ, CN, ID, AU, KR, MY, LU, IN, SE, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, CH, BE",
+ "integration": null,
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1LQ_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/edc3c25dd998caf2468718ae50960e55",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/output-management-1lq",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1LQ_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "4bd3a296-3093-47b0-aea3-adfce1bef725",
+   "name": "1LQ - 01 - Output Management - Custom Field Extensibility",
+   "activities": [
+    {
+     "name": "While in application create or edit mode, switch to UI Adaptation mode",
+     "application": "Manage Purchase Contracts (Version 2)",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Launch Adobe Live Cycle Designer",
+     "application": "Adobe Document Services Config UI",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Drag & Drop new CUF field from the XSD schema into the header section of form template",
+     "application": "Adobe Document Services Config UI",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Open corresponing XDP file for application object",
+     "application": "Adobe Document Services Config UI",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Enable custom field for usage in UIs and form templates",
+     "application": "Custom Fields and Logic",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create a new custom field and assign it to a business context (i.e., Purchasing Documents)",
+     "application": "Custom Fields and Logic",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Publish new custom field",
+     "application": "Custom Fields and Logic",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Launch Custom Fields and Logic app",
+     "application": "Custom Fields and Logic",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Launch Fiori app (i.e. Manage Purchase Contracts)",
+     "application": "Manage Purchase Contracts (Version 2)",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Add new custom field to header section",
+     "application": "Manage Purchase Contracts (Version 2)",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "61ccd346-e840-413a-a38d-08ba07c2bbc0",
+   "name": "1LQ - 04 - Output Management - Output Parameters Determination",
+   "activities": [
+    {
+     "name": "Purchasing Org",
+     "application": "Maintain Business Configuration Staging",
+     "appRole": "Administrator",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Resolve to content form template",
+     "application": "Maintain Form Templates",
+     "appRole": "Administrator",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Output Channel",
+     "application": "Manage Output Items",
+     "appRole": "Administrator",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Country",
+     "application": "Maintain Form Templates",
+     "appRole": "Administrator",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Document Type",
+     "application": "Maintain Business Configuration Staging",
+     "appRole": "Administrator",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Company Code",
+     "application": "Maintain Business Configuration Staging",
+     "appRole": "Administrator",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Determine master template",
+     "application": "Maintain Business Configuration Staging",
+     "appRole": "Administrator",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Determine content form template",
+     "application": "Maintain Form Templates",
+     "appRole": "Administrator",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Resolve to master form template",
+     "application": "Maintain Form Templates",
+     "appRole": "Administrator",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Content form template",
+     "application": "Maintain Form Templates",
+     "appRole": "Administrator",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Receiver",
+     "application": "Maintain Business Configuration Staging",
+     "appRole": "Administrator",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "fd73abd5-5a08-4108-b719-93f3b986e59e",
+   "name": "1LQ - 03 - Output Management - Email Form Templates",
+   "activities": [
+    {
+     "name": "Specify a form template for purchase orders (email attachment)",
+     "application": "Maintain Form Templates",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Verify output request for PO was created with correct form template and email form template",
+     "application": "Manage Output Items",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Monitor the email transmission using the Display Email Transmission",
+     "application": "Email Transmissions",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Specify a recipient email address",
+     "application": "Maintain Email Templates",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Specify email channel for a specific vendor",
+     "application": "Maintain Email Templates",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Add available CDS variables into the body of the email using the HTML editor",
+     "application": "Maintain Email Templates",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Launch \"Maintain Email Templates\" app",
+     "application": "Maintain Email Templates",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create a custom email template for purchase orders by copying the standard version",
+     "application": "Maintain Email Templates",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create a PO to vendor for which email channel was previously configured",
+     "application": "Maintain Email Templates",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Specify custom email template for email channel",
+     "application": "Maintain Email Templates",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "cbd712f0-6d68-4ebe-9bca-45252cde83cc",
+   "name": "1LQ - 02 - Output Management - Manage Print Queues",
+   "activities": [
+    {
+     "name": "Verify print job in print queue",
+     "application": "Maintain Print Queues",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Verify SAP Cloud Print Manager sent print job to preconfigured printer",
+     "application": "Maintain Print Queues",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send print job to new queue",
+     "application": "Maintain Print Queues",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Verify that SAP Cloud Print Manager picks up the print job at the next interval",
+     "application": "Maintain Print Queues",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create a new queue with new print user",
+     "application": "Maintain Print Queues",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Install SAP Cloud Print Manager",
+     "application": "Maintain Print Queues",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Launch Maintain Print Queues app",
+     "application": "Maintain Print Queues",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Set up connection between SAP Print Manager (agent) and S4 runtime system",
+     "application": "Maintain Print Queues",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Output Management (1LQ)\n       Overview\n        This scope item provides best practice information for output management in SAP S/4HANA Cloud Public Edition that can be used to implement business scenarios that include output-related tasks. This focuses on the reuse of the output control service from SAP S/4HANA Cloud Public Edition that is available for different business applications (such as billing document or purchase order). The reuse service offers different capabilities for output of business documents to business receivers. The features that are available in the context of the application are specific to that business application.\n        Within output management in SAP S/4HANA Cloud Public Edition, Adobe Forms (XFA) are the standard technology for rendering application objects (such as purchase orders, contracts, or invoices) into PDF. Output management provides the necessary framework for form template development and maintenance, data assembly, rendering, and output determination for forms.\n       Key Process Flow\n         Document output management requirements\n         Document required communication channels (Print, Email, EDI)\n         Document required document templates (email, forms)\n         Output management setup (printers, email)\n         Customize form templates (add custom fields)\n         Customize master form template (apply corporate branding)\n         Customize email templates\n         Define business rules for output determination\n         Output with attachments\n       Business Benefits\n         Get ready-to-use output scenarios (predelivered configuration)\n         Integrate into SAP Fiori apps natively\n         Configure sender and recipients for email output flexibly\n         Use templates for email subject and email body (including variables for dynamic content) for email output\n         Print and send attachments via email\n         Define business rules to allow sending multiple messages to multiple recipients using multiple channels at the same time\n         Extend the rules with SAP standard fields and customer fields\n         Perform batch Output with generic sorting for initial output and reprocessing (retry after error and creating duplicates)\n         Reduce total cost of ownership (TCO) by enabling key users (nontechnical users) to add more business fields to configuration settings and Adobe forms"
+}

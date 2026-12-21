@@ -1,0 +1,104 @@
+{
+ "scopeItemId": "1MV",
+ "found": true,
+ "name": "Cash Application Integration (1MV)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "779da193-6e18-4451-b4dc-5b9d2369f853",
+ "countries": "BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, TW, HU, PL, JP, AE, RU, KZ, FI, IT, FR, GB, CH, BE, ES, AT, NL, US, DE, TR, DK, TH, CA, HK, SA, NO, SG, MX, RO, NZ, CN, ID, AU, KR, MY, LU, IN, SE, PH, SK, CZ, ZA, IE",
+ "integration": "<ul><li>Integration - SAP to BTP Apps</li><li>Integration - SAP to SAP</li></ul>",
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/7eb279798c03d09ccf07c9f8c297a4fc",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1MV_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/cash-application-integration-1mv",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1MV_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "20081bb1-8308-40e7-9458-d1933d67a456",
+   "name": "1MV - Cash Application Integration",
+   "activities": [
+    {
+     "name": "Collect Open Invoices and Unmatched Payments",
+     "application": null,
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Scheduling Accounts Receivable Jobs – Automatic Lockbox Processing (Optional)",
+     "application": null,
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Store Proposal Data",
+     "application": null,
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Scheduling Accounts Receivable Jobs - Automatic Bank Statement Reprocessing – Receivables Clearing",
+     "application": null,
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Extracting Payment Advice Information",
+     "application": null,
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Cash Application Integration (1MV)\n       Overview\n        The SAP Cash Application uses the past data in your system to propose invoice matching prediction results. It helps lower the manual effort in the time-consuming clearing process of open items.\n        With this scope item, remittance advice can also be created automatically by the system based on the advice file sent from your customers or payees.\n        To use this solution's functions, you must purchase the extra license on SAP BTP.\n       Key Process Flow\n         Extract unstructured remittance advice data and make it available to be used for standard clearing process\n         Extract and replicate historical data to machine learning platform as machine training data\n         Extract and replicate open receivable items to Machine Learning Platform for scoring\n         Perform payables line-item matching – Self-initiated\n         Get automated training process\n         Reprocess bank statement by matching the open receivable items to the proposed bank statement\n       Business Benefits\n         Save effort in this labor-intensive process\n         Consume the fully integrated business process easily with the SAP Cash Application solution\n       This scope item is excluded from the default activation.\n       The license for SAP Cash Application is required. This scope item provides integration and must be activated before customers can make additional integration settings. If you request this scope item, see the set-up instructions in the SAP Signavio Process Navigator."
+}

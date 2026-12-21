@@ -1,0 +1,57 @@
+{
+ "scopeItemId": "BH3",
+ "found": true,
+ "name": "Data Migration to SAP S/4HANA from SAP (BH3)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "4bed02b1-a9ba-4486-894d-5ad60aa9e0c7",
+ "countries": "DK, TH, CA, HK, SA, NO, MX, SG, RO, NZ, CN, ID, KR, AU, MY, LU, IN, SE, PH, SK, CZ, ZA, IE, FI, IT, GB, FR, CH, BE, AT, RU, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CL, PT, CO, TW, HU, PL, JP, AE, TR, NL, ES, US, DE",
+ "integration": null,
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BH3_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/BH3_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/ab5a01312a7f3f336f509fc2c25a4635",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/data-migration-to-sap-s-4hana-from-sap-bh3",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [],
+ "description_text": "Data Migration to SAP S/4HANA from SAP (BH3)\n       Overview\n        Customers can use the SAP S/4HANA migration cockpit as part of the SAP S/4HANA Cloud Public Edition license. If the customers choose to migrate data directly from an SAP system, they use a communication arrangement to connect the SAP S/4HANA migration cockpit to the source system. The migration cockpit selects data from the source system by using specific criteria.\n       Key Process Flow\n         Create a project\n         Create or update communication arrangement\n         Select the migration objects that are relevant for your migration project\n         Select data\n         Optional: Use staging tables as intermediate storage. This requires a database connection to a remote SAP HANA schema.\n         Process any open mapping tasks to ensure that the source data is mapped correctly\n         Simulate the migration of data\n         Rework data and repeat mapping tasks (if required)\n         Repeat the simulation process (if required)\n         Migrate the data to SAP S/4HANA Cloud Public Edition system\n       Business Benefits\n         Deliver migration projects on time and within budget\n         Provide trusted data to users\n         Ensure quality master data for your core business processes\n         Validate the data against specific customer business rules\n         Load data into your SAP S/4HANA Cloud Public Edition system"
+}

@@ -1,0 +1,3710 @@
+{
+ "scopeItemId": "J60",
+ "found": true,
+ "name": "Accounts Payable (J60)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "e1855ec5-0d88-48f1-b577-e5496e46d274",
+ "countries": "IL, AR, EG, BR, PE, GR, VN, HR, CL, PT, CO, TW, HU, PL, JP, AE, TR, DK, TH, CA, HK, SA, NO, RU, KZ, BG, UA, OM, SI, RS, QA, KW, NL, ES, US, DE, MX, SG, RO, NZ, CN, ID, KR, AU, MY, LU, IN, SE, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, CH, BE, AT",
+ "integration": null,
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "Update",
+ "documents": [
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-AE",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-AR",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-AT",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-AU",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-BE",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-BG",
+   "countryName": "Bulgaria",
+   "country_ID": "BG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-BR",
+   "countryName": "Brazil",
+   "country_ID": "BR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-CA",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-CH",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-CL",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-CN",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-CO",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-CZ",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-DE",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-DK",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-EG",
+   "countryName": "Egypt",
+   "country_ID": "EG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-ES",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-FI",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-FR",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-GB",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-GR",
+   "countryName": "Greece",
+   "country_ID": "GR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-HK",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-HR",
+   "countryName": "Croatia",
+   "country_ID": "HR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-HU",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-ID",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-IE",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-IL",
+   "countryName": "Israel",
+   "country_ID": "IL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-IN",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-IT",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-JP",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-KR",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-KW",
+   "countryName": "Kuwait",
+   "country_ID": "KW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-KZ",
+   "countryName": "Kazakhstan",
+   "country_ID": "KZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-LU",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-MX",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-MY",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-NL",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-NO",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-NZ",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-OM",
+   "countryName": "Oman",
+   "country_ID": "OM",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-PE",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-PH",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-PL",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-PT",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-QA",
+   "countryName": "Qatar",
+   "country_ID": "QA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-RO",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-RS",
+   "countryName": "Serbia",
+   "country_ID": "RS",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-RU",
+   "countryName": "Russian speaking countries",
+   "country_ID": "RU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-SA",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-SE",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-SG",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-SI",
+   "countryName": "Slovenia",
+   "country_ID": "SI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-SK",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-TH",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-TR",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-TW",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-UA",
+   "countryName": "Ukraine",
+   "country_ID": "UA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-US",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-VN",
+   "countryName": "Vietnam",
+   "country_ID": "VN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/accounts-payable-j60-ZA",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_AE.xlsx",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_AR.xlsx",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_AT.xlsx",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_AU.xlsx",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_BE.xlsx",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_BG.xlsx",
+   "countryName": "Bulgaria",
+   "country_ID": "BG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_BR.xlsx",
+   "countryName": "Brazil",
+   "country_ID": "BR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_CA.xlsx",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_CH.xlsx",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_CL.xlsx",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_CN.xlsx",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_CO.xlsx",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_CZ.xlsx",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_DE.xlsx",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_DK.xlsx",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_EG.xlsx",
+   "countryName": "Egypt",
+   "country_ID": "EG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_ES.xlsx",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_FI.xlsx",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_FR.xlsx",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_GB.xlsx",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_GR.xlsx",
+   "countryName": "Greece",
+   "country_ID": "GR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_HK.xlsx",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_HR.xlsx",
+   "countryName": "Croatia",
+   "country_ID": "HR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_HU.xlsx",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_ID.xlsx",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_IE.xlsx",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_IL.xlsx",
+   "countryName": "Israel",
+   "country_ID": "IL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_IN.xlsx",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_IT.xlsx",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_JP.xlsx",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_KR.xlsx",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_KW.xlsx",
+   "countryName": "Kuwait",
+   "country_ID": "KW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_KZ.xlsx",
+   "countryName": "Kazakhstan",
+   "country_ID": "KZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_LU.xlsx",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_MX.xlsx",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_MY.xlsx",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_NL.xlsx",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_NO.xlsx",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_NZ.xlsx",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_OM.xlsx",
+   "countryName": "Oman",
+   "country_ID": "OM",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_PE.xlsx",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_PH.xlsx",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_PL.xlsx",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_PT.xlsx",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_QA.xlsx",
+   "countryName": "Qatar",
+   "country_ID": "QA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_RO.xlsx",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_RS.xlsx",
+   "countryName": "Serbia",
+   "country_ID": "RS",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_RU.xlsx",
+   "countryName": "Russian speaking countries",
+   "country_ID": "RU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_SA.xlsx",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_SE.xlsx",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_SG.xlsx",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_SI.xlsx",
+   "countryName": "Slovenia",
+   "country_ID": "SI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_SK.xlsx",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_TH.xlsx",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_TR.xlsx",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_TW.xlsx",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_UA.xlsx",
+   "countryName": "Ukraine",
+   "country_ID": "UA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_US.xlsx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_VN.xlsx",
+   "countryName": "Vietnam",
+   "country_ID": "VN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_ZA.xlsx",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/6c6078f233bd157ce4246fe7615f3007",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_AE.docx",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_AR.docx",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_AT.docx",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_AU.docx",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_BE.docx",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_BG.docx",
+   "countryName": "Bulgaria",
+   "country_ID": "BG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_BR.docx",
+   "countryName": "Brazil",
+   "country_ID": "BR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_CA.docx",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_CH.docx",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_CL.docx",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_CN.docx",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_CO.docx",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_CZ.docx",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_DE.docx",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_DK.docx",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_EG.docx",
+   "countryName": "Egypt",
+   "country_ID": "EG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_ES.docx",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_FI.docx",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_FR.docx",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_GB.docx",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_GR.docx",
+   "countryName": "Greece",
+   "country_ID": "GR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_HK.docx",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_HR.docx",
+   "countryName": "Croatia",
+   "country_ID": "HR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_HU.docx",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_ID.docx",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_IE.docx",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_IL.docx",
+   "countryName": "Israel",
+   "country_ID": "IL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_IN.docx",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_IT.docx",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_JP.docx",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_KR.docx",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_KW.docx",
+   "countryName": "Kuwait",
+   "country_ID": "KW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_KZ.docx",
+   "countryName": "Kazakhstan",
+   "country_ID": "KZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_LU.docx",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_MX.docx",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_MY.docx",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_NL.docx",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_NO.docx",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_NZ.docx",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_OM.docx",
+   "countryName": "Oman",
+   "country_ID": "OM",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_PE.docx",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_PH.docx",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_PL.docx",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_PT.docx",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_QA.docx",
+   "countryName": "Qatar",
+   "country_ID": "QA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_RO.docx",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_RS.docx",
+   "countryName": "Serbia",
+   "country_ID": "RS",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_RU.docx",
+   "countryName": "Russian speaking countries",
+   "country_ID": "RU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_SA.docx",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_SE.docx",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_SG.docx",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_SI.docx",
+   "countryName": "Slovenia",
+   "country_ID": "SI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_SK.docx",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_TH.docx",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_TR.docx",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_TW.docx",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_UA.docx",
+   "countryName": "Ukraine",
+   "country_ID": "UA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_US.docx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_VN.docx",
+   "countryName": "Vietnam",
+   "country_ID": "VN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/J60_S4CLD2608_BPD_EN_ZA.docx",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "5d2c5a60-4cba-4393-b273-069b27bc4ee1",
+   "name": "J60 - 17 - Optional: Interest Calculation",
+   "activities": [
+    {
+     "name": "Display Interest Runs",
+     "application": "Manage Interest Runs",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Interest Calculation Jobs",
+     "application": "Schedule Interest Calculation Jobs",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Interest Runs",
+     "application": "Manage Interest Runs",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "27f560ff-81a8-4d3a-b7a1-53167ace037b",
+   "name": "J60 - 02 - Preparation of Payments",
+   "activities": [
+    {
+     "name": "Maintain Check Lots",
+     "application": "Manage Checkbooks",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Business Partner",
+     "application": "Brokers, Define Business Partner, Maintain Business Partner",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Netting of AR/AP Items (Optional)",
+     "application": "Manage Supplier Master Data",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Supplier List",
+     "application": "Display Supplier List",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Available Amounts for Payment Program (Optional)",
+     "application": "Enter Available Amounts for Payment Program",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "3bc9869d-3499-428e-a48b-30084403c1d9",
+   "name": "J60 - 13 - Vendor Certificate Validity Check",
+   "activities": [
+    {
+     "name": "Vendor Certificate Validity Check",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "e3d211b9-9aac-4a98-a476-7fb39f904cd4",
+   "name": "J60 - 15 - Print Checks",
+   "activities": [
+    {
+     "name": "Create Positive Pay File",
+     "application": "Create Check Extracts - Australia, Create Positive Pay Files - FCHX",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "List Checks",
+     "application": "Manage Outgoing Checks",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Printing of Checks",
+     "application": "Manage Automatic Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Check Details",
+     "application": "Manage Outgoing Checks",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Cash Checks",
+     "application": "Manage Outgoing Checks",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Void Checks",
+     "application": "Manage Outgoing Checks",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "1331ee70-8d5e-41cd-b0ec-af0c34397d81",
+   "name": "J60 - 13 - Periodic Activities",
+   "activities": [
+    {
+     "name": "Print Supplier Balance Confirmation",
+     "application": "Manage Supplier Balance Confirmations",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Supplier Balance Confirmation",
+     "application": "Schedule Accounts Payable Jobs",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Open Balances",
+     "application": "Manage Customer Line Items",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Supplier Balance Confirmations",
+     "application": "Manage Supplier Balance Confirmations",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "5b91a760-921e-46bb-89c9-7c7ff9d4075c",
+   "name": "J60 - 11 - Down Payment",
+   "activities": [
+    {
+     "name": "Post Outgoing Payment",
+     "application": "Post Outgoing Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Down Payment Request",
+     "application": "Create Billing Documents",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Down Payment",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Invoice Entry",
+     "application": "Manage Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Clear Open Items",
+     "application": "Clear Outgoing Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "34e1e3b8-c98b-4812-a066-042f77c7872b",
+   "name": "J60 - 08 - Payment Approval (Optional depending on Cash Management)",
+   "activities": [
+    {
+     "name": "Approval by First Approver",
+     "application": "Approve Bank Payments (Version 2)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Reject by First Approver",
+     "application": "Approve Bank Payments (Version 2)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approval by Second Approver",
+     "application": "Approve Bank Payments (Version 2)",
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "0f037ff6-d960-4f89-8a46-20fc1aeaf8a8",
+   "name": "J60 - Create Payment Medium",
+   "activities": [
+    {
+     "name": "Create Payment Medium",
+     "application": "Create Payment Media",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "07312d50-7c61-4f3e-a3eb-a9f4f08e81eb",
+   "name": "J60 - 08 - Payment Plans",
+   "activities": [
+    {
+     "name": "Payment Plans",
+     "application": "Manage Payment Plans",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "4fc876ca-2a07-4ee4-a309-159d5bd37b06",
+   "name": "J60 - 09 - Manage Checks",
+   "activities": [
+    {
+     "name": "Create Positive Pay File",
+     "application": "Create Check Extracts - Australia, Create Positive Pay Files - FCHX",
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "List Checks",
+     "application": "Manage Outgoing Checks",
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Print Checks",
+     "application": null,
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Check Details",
+     "application": "Manage Outgoing Checks",
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Void Checks",
+     "application": "Manage Outgoing Checks",
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "580eacb0-f6bf-41c8-bad6-406b8717d62c",
+   "name": "J60 - 10 - Down Payment",
+   "activities": [
+    {
+     "name": "Post Outgoing Payment",
+     "application": "Post Outgoing Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Run Intercompany Reconciliation Report",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Down Payment Request",
+     "application": "Create Billing Documents",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Down Payment",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Print Intercompany Reconciliation Report",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Invoice Entry",
+     "application": "Manage Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Clear Open Items",
+     "application": "Clear Outgoing Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "a3d1fff2-7235-45d4-99dc-7a1d46554a64",
+   "name": "J60 - 10 - Incorrect Posting",
+   "activities": [
+    {
+     "name": "Reset and Reverse Cleared Items",
+     "application": "Reset Cleared Items",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Reset Cleared Items",
+     "application": "Reset Cleared Items",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "b136278a-cebd-49b6-8024-94eefe6f6132",
+   "name": "J60 - 21 - Invalid Tax Card for Nonresident Supplier",
+   "activities": [
+    {
+     "name": "Service Entry Sheet",
+     "application": null,
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Supplier Invoice",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Automatic Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Purchase Order",
+     "application": "Create Purchase Order, Create Purchase Order - Advanced",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "5ba7ba06-f1aa-484f-88e5-57ff36f51a6b",
+   "name": "J60 - 11 - Down Payment in Foreign Currency",
+   "activities": [
+    {
+     "name": "Down Payment in Foreign Currency",
+     "application": null,
+     "appRole": "Accounts Payable Accountant for Russian Federation",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "281c0fc2-39c3-46e4-b8ae-1c64a3a68e86",
+   "name": "J60 - 12 - Periodic Activities",
+   "activities": [
+    {
+     "name": "Run Intercompany Reconciliation Report",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Print Supplier Balance Confirmation",
+     "application": "Manage Supplier Balance Confirmations",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Print Intercompany Reconciliation Report",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Supplier Balance Confirmation",
+     "application": "Schedule Accounts Payable Jobs",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Open Balances",
+     "application": "Manage Customer Line Items",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Supplier Balance Confirmations",
+     "application": "Manage Supplier Balance Confirmations",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "4d22e4fa-1bd8-4d47-b058-bee042a0c018",
+   "name": "J60 - 03 - Invoice Entry without Purchase Order",
+   "activities": [
+    {
+     "name": "Post Invoice - Brazil",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Tax Payment Invoice - Brazil",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "abee8fcb-1a17-4c60-9f3b-011dd61e0e9b",
+   "name": "J60 - Payment Advices",
+   "activities": [
+    {
+     "name": "Schedule Payment Advices (Optional)",
+     "application": "Schedule Accounts Payable Jobs",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Print or Email Payment Advice",
+     "application": "Manage Automatic Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "ffa232cc-aebb-43aa-b586-477571f6981a",
+   "name": "J60 - 01 - Main",
+   "activities": [
+    {
+     "name": "Correspondence",
+     "application": "Create Correspondence (Version 2)",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Single Outgoing Payment",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Invoice Entry for One-Time Supplier without Purchase Order",
+     "application": "Create Supplier Invoice - Advanced",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Print or Email Payment Advice",
+     "application": "Manage Automatic Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Supplier Invoice Manually",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Mass Import for Supplier Invoices",
+     "application": "Import Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "82cf708a-b536-4c90-b831-e083c8012b01",
+   "name": "J60 - 10 - Down Payment",
+   "activities": [
+    {
+     "name": "Post Outgoing Payment",
+     "application": "Post Outgoing Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Down Payment Request",
+     "application": "Manage Supplier Down Payment Requests",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Down Payment",
+     "application": "Post Outgoing Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Invoice Entry",
+     "application": "Manage Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Clear Open Items",
+     "application": "Clear Outgoing Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "4844196b-565a-4506-9687-e1bef1d5f6c8",
+   "name": "J60 - 13 - Withholding Tax",
+   "activities": [
+    {
+     "name": "Approve Purchase Order (Optional)",
+     "application": "My Inbox for Legal Contract",
+     "appRole": "Purchasing Manager",
+     "businessRole": "Purchasing Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Goods Receipt",
+     "application": "Post Goods Receipt for Inbound Delivery",
+     "appRole": "Warehouse Clerk",
+     "businessRole": "Warehouse Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Purchase Order",
+     "application": "Create Purchase Order, Create Purchase Order - Advanced",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Supplier Order",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "57b67b8b-16d3-461d-b0d1-cb8aa4ad6b36",
+   "name": "J60 - 20 - Recurring Supplier Invoices",
+   "activities": [
+    {
+     "name": "Review Recurring Supplier Invoice",
+     "application": "Manage Recurring Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Recurring Supplier Invoice",
+     "application": "Manage Recurring Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Recurring Supplier Invoice Posting",
+     "application": "Schedule Accounts Payable Jobs",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "38e8acbc-87bc-4b9c-8774-4f09eabd82f5",
+   "name": "J60 - 07 - Online Payment (manual)",
+   "activities": [
+    {
+     "name": "Post Outgoing Payment",
+     "application": "Post Outgoing Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Process Payment via Online Banking System",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "865d054b-b5d8-4666-9116-59cf7697995b",
+   "name": "J60 - 03 - Invoice Entry without Purchase Order",
+   "activities": [
+    {
+     "name": "Invoice Entry without Purchase Order",
+     "application": "Manage Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Invoice Entry without Purchase Order",
+     "application": "Manage Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Print Self Invoice",
+     "application": null,
+     "appRole": "Asset Accountant for Italy",
+     "businessRole": "Asset Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create a Vendor Invoice for Extra-Europe Services Purchases",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Invoice Entry for One-Time Supplier without Purchase Order",
+     "application": "Create Supplier Invoice - Advanced",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "5efb666e-42c5-40d3-9637-4e76d77ef535",
+   "name": "J60 - 06 - Single Outgoing Payment",
+   "activities": [
+    {
+     "name": "Create Single Payment (Direct)",
+     "application": "Create Single Payment",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Single Outgoing Payment (Indirect)",
+     "application": "Manage Supplier Line Items",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "2b04472f-848e-47c4-8c0e-e906d8de20c4",
+   "name": "J60 - 04 - Invoice Entry for One-Time Supplier without Purchase Order",
+   "activities": [
+    {
+     "name": "Tax Payment for Goods/Services Imported from Eurasian Union (Russia)",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Invoice Entry for Goods/Services Imported from Eurasian Union (Russia)",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "250c35aa-9b09-46c8-a839-4ab23f82fd78",
+   "name": "J60 - 14 - Vendor Certificate Validity Check",
+   "activities": [
+    {
+     "name": "Vendor Certificate Validity Check",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "53fe22b4-e922-4bb4-a80f-153ab2dfdd67",
+   "name": "J60 - 20 - Withholding Tax for Nonresident Suppliers",
+   "activities": [
+    {
+     "name": "Service Entry Sheet",
+     "application": null,
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Supplier Invoice",
+     "application": "Create Supplier Invoice - Advanced",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Purchase Order",
+     "application": "Create Purchase Order, Create Purchase Order - Advanced",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "6abc415f-b6a6-4ca1-b5dd-516f6c5c764a",
+   "name": "J60 - 08 - Payment Approval (Optional depending on Cash Management)",
+   "activities": [
+    {
+     "name": "Approval by First Approver",
+     "application": "Approve Bank Payments (Version 2)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create BCM Batch",
+     "application": "Create Payment Media",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approval by Second Approver",
+     "application": "Approve Bank Payments (Version 2)",
+     "appRole": "Cash Manager",
+     "businessRole": "Cash Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Rejection by First Approver",
+     "application": null,
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "056d7650-e8cd-49a8-bd98-21a2ed5f6509",
+   "name": "J60 - 04 - Invoice Payment Preparation",
+   "activities": [
+    {
+     "name": "View Supplier Balance",
+     "application": "Display Supplier Balances (Version 2)",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "View Supplier Line Items",
+     "application": "Manage Supplier Line Items",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Payment Blocks",
+     "application": "Manage Payment Blocks V2",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "29b00024-c647-420a-97c0-237b75379762",
+   "name": "J60 - 03 - Invoice Entry without Purchase Order",
+   "activities": [
+    {
+     "name": "Invoice Entry without Purchase Order - (Russia)",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Invoice Entry for One-Time Supplier without Purchase Order",
+     "application": "Create Supplier Invoice - Advanced",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "539efbfe-5b15-4ffb-bc69-136513476d29",
+   "name": "J60 - 01 - Main",
+   "activities": [
+    {
+     "name": "Correspondence",
+     "application": "Create Correspondence (Version 2)",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "13 - Vendor Certificate Validity Check",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Invoice Entry for One-Time Supplier without Purchase Order",
+     "application": "Create Supplier Invoice - Advanced",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Single Outgoing Payment (Indirect)",
+     "application": "Manage Supplier Line Items",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Print or Email Payment Advice",
+     "application": "Manage Automatic Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Supplier Invoice Manually",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Mass Import for Supplier Invoices",
+     "application": "Import Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "03 - Invoice Entry without Purchase Order",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "00c73386-7693-4d73-8670-c9602581b0b4",
+   "name": "J60 - 03 - Invoice Entry without Purchase Order",
+   "activities": [
+    {
+     "name": "Invoice Entry without Purchase Order",
+     "application": "Manage Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Invoice Entry for One-Time Supplier without Purchase Order",
+     "application": "Create Supplier Invoice - Advanced",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Invoice",
+     "application": "Supplier Invoices List (Version 2)",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Park Invoice",
+     "application": "Manage Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "aaeedddb-be20-4949-87d5-810a8b320267",
+   "name": "J60 - 02 - Preparation of Payments",
+   "activities": [
+    {
+     "name": "Maintain Business Partner - On-Premise",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create contract",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Netting of AR/AP Items (Optional)",
+     "application": "Manage Supplier Master Data",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Business Partner - Cloud",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Supplier List",
+     "application": "Display Supplier List",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Available Amounts for Payment Program (Optional)",
+     "application": "Enter Available Amounts for Payment Program",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "c6d48cba-2e91-4978-9286-54b0144d6938",
+   "name": "J60 - 12 - Invoice Management Reporting",
+   "activities": [
+    {
+     "name": "Days Payables Outstanding",
+     "application": "Days Payable Outstanding - Indirect Method",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Cash Discount Utilization",
+     "application": "Cash Discount Utilization (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Overdue Payables",
+     "application": "Overdue Payables (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Aging Report for Accounts Payable",
+     "application": "Aging Report for Accounts Payable",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Invoice Processing Time",
+     "application": "Invoice Processing Analysis (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Automatic and Manual Payments Analysis",
+     "application": "Supplier Payment Analysis (Manual and Automatic Payments) (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Aging Analysis",
+     "application": "Aging Analysis (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Accounts Payable Overview",
+     "application": "Accounts Payable Overview",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Future Payables",
+     "application": "Future Payables (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Item Change Log",
+     "application": "Display Item Change Log",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Supplier Payments Analysis",
+     "application": "Supplier Payment Analysis(Open Payments) (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Cash Discount Forecast",
+     "application": "Cash Discount Forecast (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Invoice Processing Analysis",
+     "application": "Invoice Processing Analysis (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "41e3699c-9f7e-4dd9-b9a7-4b50cb4d1133",
+   "name": "J60 - 01 - Main",
+   "activities": [
+    {
+     "name": "Post Outgoing Payment",
+     "application": "Post Outgoing Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correspondence",
+     "application": "Create Correspondence (Version 2)",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Payment Advices (Cloud Only)",
+     "application": "Schedule Accounts Payable Jobs",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Print or Email Payment Advice",
+     "application": "Manage Automatic Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Payment Plans",
+     "application": "Manage Payment Plans",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Mass Import for Supplier Invoices",
+     "application": "Import Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "cadc9979-de10-4736-8e4c-18a50d56ab5b",
+   "name": "J60 - 09 - Incorrect Posting",
+   "activities": [
+    {
+     "name": "Reset and Reverse Cleared Items",
+     "application": "Reset Cleared Items",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Reset Cleared Items",
+     "application": "Reset Cleared Items",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "687f8397-96d1-4670-a3df-3b07b8aa0ae3",
+   "name": "J60 - 14 - Direct Debit Authorized",
+   "activities": [
+    {
+     "name": "Display DDA Details - Brazil",
+     "application": null,
+     "appRole": "Accounts Payable Accountant for Brazil",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Import DDA File - Brazil",
+     "application": null,
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "941ef89a-c6d2-47b8-aa6e-a5fab880ebb6",
+   "name": "J60 - 11 - Invoice Management Reporting",
+   "activities": [
+    {
+     "name": "Days Payables Outstanding",
+     "application": "Days Payable Outstanding - Indirect Method",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Cash Discount Utilization",
+     "application": "Cash Discount Utilization (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Overdue Payables",
+     "application": "Overdue Payables (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Aging Report for Accounts Payable",
+     "application": "Aging Report for Accounts Payable",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Invoice Processing Time",
+     "application": "Invoice Processing Analysis (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Automatic and Manual Payments Analysis",
+     "application": "Supplier Payment Analysis (Manual and Automatic Payments) (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Aging Analysis",
+     "application": "Aging Analysis (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Accounts Payable Overview",
+     "application": "Accounts Payable Overview",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Future Payables",
+     "application": "Future Payables (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Item Change Log",
+     "application": "Display Item Change Log",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Supplier Payments Analysis",
+     "application": "Supplier Payment Analysis(Open Payments) (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Cash Discount Forecast",
+     "application": "Cash Discount Forecast (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Invoice Processing Analysis",
+     "application": "Invoice Processing Analysis (S/4HANA)",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "59c4a8f1-1e8e-40c3-b7d7-ddba16d0a22c",
+   "name": "J60 - 02 - Preparation of Payments",
+   "activities": [
+    {
+     "name": "Maintain Business Partner - On-Premise",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Business Partner (Cloud) - Qatar",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Netting of AR/AP Items (Optional)",
+     "application": "Manage Supplier Master Data",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Supplier List",
+     "application": "Display Supplier List",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Available Amounts for Payment Program (Optional)",
+     "application": "Enter Available Amounts for Payment Program",
+     "appRole": "Accounts Payable Manager",
+     "businessRole": "Accounts Payable Manager",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "fa0810aa-aee6-4a0a-b7cc-ba737d683c95",
+   "name": "J60 - 01 - Main",
+   "activities": [
+    {
+     "name": "Correspondence",
+     "application": "Create Correspondence (Version 2)",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Payment Advices (Cloud Only)",
+     "application": "Schedule Accounts Payable Jobs",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Payment Medium",
+     "application": "Create Payment Media",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Print or Email Payment Advice",
+     "application": "Manage Automatic Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Payment Plans",
+     "application": "Manage Payment Plans",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Mass Import for Supplier Invoices",
+     "application": "Import Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payment",
+     "application": "Post Outgoing Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "d1cb6fd1-c271-4e62-8e37-cca4fd0c8c9d",
+   "name": "J60 - 02 - Preparation of Payments",
+   "activities": [
+    {
+     "name": "Maintain Business Partner",
+     "application": "Brokers, Define Business Partner, Maintain Business Partner",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Netting of AR/AP Items (Optional)",
+     "application": "Manage Supplier Master Data",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Supplier List",
+     "application": "Display Supplier List",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Available Amounts for Payment Program (Optional)",
+     "application": "Enter Available Amounts for Payment Program",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "c3e8a3a0-a185-4f85-908c-1bbf0fbae399",
+   "name": "J60 - 12 - Periodic Activities",
+   "activities": [
+    {
+     "name": "Print Supplier Balance Confirmation",
+     "application": "Manage Supplier Balance Confirmations",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Supplier Balance Confirmation",
+     "application": "Schedule Accounts Payable Jobs",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Open Balances",
+     "application": "Manage Customer Line Items",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Supplier Balance Confirmations",
+     "application": "Manage Supplier Balance Confirmations",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "a3d5cec3-bca3-488b-8cce-75f826c34746",
+   "name": "J60 - 07 - Online Payments",
+   "activities": [
+    {
+     "name": "Process Free Form Payment",
+     "application": "My Free Form Payments",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Free Form Payment Request",
+     "application": "My Free Form Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Free Form Payment Request",
+     "application": "My Free Form Payments",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "c1eadb28-e077-4969-b09c-f94dc3b93d9a",
+   "name": "J60 - 06 - Online Payments",
+   "activities": [
+    {
+     "name": "Free Form Payment Request",
+     "application": "My Free Form Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Process Free Form Payment",
+     "application": "My Free Form Payments",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Free Form Payment Request",
+     "application": "My Free Form Payments",
+     "appRole": "Cash Management Specialist",
+     "businessRole": "Cash Management Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "dc7735a6-2150-4cd1-9d42-4760c0635a4d",
+   "name": "J60 - 01 - Main",
+   "activities": [
+    {
+     "name": "Correspondence",
+     "application": "Create Correspondence (Version 2)",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manual Payment Online",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Payment Advices (Cloud Only)",
+     "application": "Schedule Accounts Payable Jobs",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Print or Email Payment Advice",
+     "application": "Manage Automatic Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Supplier Invoice Manually",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Payment Plans",
+     "application": "Manage Payment Plans",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Mass Import for Supplier Invoices",
+     "application": "Import Supplier Invoices",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "a17c312e-6f47-4eae-865f-358b6f74634e",
+   "name": "J60 - 05 - Payment Run",
+   "activities": [
+    {
+     "name": "Mass Reverse Payment Run (Optional)",
+     "application": "Schedule Accounts Payable Jobs",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Payment Proposal",
+     "application": "Manage Automatic Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Revise Payment Proposal",
+     "application": "Revise Payment Proposals",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Release Payment Proposal",
+     "application": "Manage Automatic Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "View Payment List",
+     "application": "Display Payment Lists",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "07ada592-1870-45ac-93a2-d333795ccacf",
+   "name": "J60 - 22 - Invalid Tax Card for Resident Supplier",
+   "activities": [
+    {
+     "name": "Service Entry Sheet",
+     "application": null,
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Supplier Invoice",
+     "application": "Create Supplier Invoice - Advanced",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Automatic Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Purchase Order",
+     "application": "Create Purchase Order, Create Purchase Order - Advanced",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Accounts Payable (J60)\n       Overview\n        With Accounts Payable, you manage your open payable invoices that are automatically created from purchasing processes.\n        You manage and control open items with various analytical tools. You plan future payables and analyze the outcome of payments, such as utilization of cash discounts and days payables outstanding.\n        Automate processing of your outstanding payables and monitor payment progress. Optionally, you can also include a two-step approval for all outgoing payments.\n        Connect to SAP Multi-Bank Connectivity (MBC) to streamline the connectivity to the banks for payments and bank statements. Alternatively, you can also download generated payment files.\n        For applicable countries or regions, you can also print checks.\n       Key Process Flow\n         Manage and complete supplier master data\n         Create invoice from logistics\n         Analyze outstanding payables\n         Pay invoices\n         Approve payments (optional)\n         Forward payments to banks via SAP Multi-Bank Connectivity (MBC) or download payment file\n         Analyze efficiency of payment processing\n       Business Benefits\n         Integrate accounts payable into procurement\n         Record accounts payable posting directly in the general ledger\n         Use payment program to automatically create instructions for bank transfers\n         Use payment approval for workflow\n         Use simple and secure connectivity for transacting with multiple financial institutes or download the payment instruction file for further manual processing\n         Analyze the efficiency of your payment processing"
+}

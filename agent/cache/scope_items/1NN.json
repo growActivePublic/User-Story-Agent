@@ -1,0 +1,67 @@
+{
+ "scopeItemId": "1NN",
+ "found": true,
+ "name": "Business Event Handling (1NN)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "7e35909d-be25-44e6-8626-86aa8d050089",
+ "countries": "MY, KR, AU, ID, CN, NZ, RO, MX, SG, NO, SA, HK, CA, TH, DK, TR, AE, JP, PL, DE, US, NL, AT, ES, BE, CH, GB, FR, IT, FI, IE, ZA, CZ, SK, PH, SE, IN, LU, KZ, RU, HU, TW, PT, CL, CO, HR, VN, GR, PE, BR, EG, AR, IL, KW, QA, RS, SI, OM, UA, BG",
+ "integration": "<ul><li>Integration - SAP to BTP services</li></ul>",
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "Update",
+ "documents": [
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1NN_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/1609f80da452514f412f337da6dd3c8f",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Product assistance",
+   "bomType": "S.1",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_CLOUD/0f69f8fb28ac4bf48d2b57b9637e81fa/677d2b007c1a433bb24f41bfe0f1ceb3.html",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPPUBLIC",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1NN_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/business-event-handling-1nn",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [],
+ "description_text": "Business Event Handling (1NN)\n       Overview\n        With a standardized event mechanism, you can provision the event catalog for all business objects across the SAP S/4HANA Cloud Public Edition application, to enable applications, partners, and customers to consume events related to all business objects in SAP S/4HANA Cloud Public Edition.\n        With event activation management, you can propagate only subscribed events to the messaging infrastructure and to those subscribers or receivers.\n        Side-by-side extensions provide a powerful way of extending SAP S/4HANA Cloud Public Edition applications on SAP Business Technology Platform for customers and partners without impacting the digital core, by building decoupled extension applications running side-by-side with SAP S/4HANA Cloud Public Edition.\n       Business Benefits\n         Consume events based on business objects\n         Use front-end application to maintain subscription\n         Manage all the active, in-active subscriptions in one place\n         Manage event handling subscriptions effectively\n       This scope item is excluded from the default activation.\n       The activation of this scope item requires an additional SAP Enterprise Messaging license to consume the business events."
+}

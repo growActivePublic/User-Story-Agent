@@ -1,0 +1,31 @@
+{
+ "scopeItemId": "1FD",
+ "found": true,
+ "name": "Workforce Enablement (1FD)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "80501699-6ce2-45a7-a47e-255481d7a381",
+ "countries": "FR, HK, CA, TH, DK, TR, AE, JP, PL, HU, TW, PT, CL, CO, HR, VN, GR, PE, BR, EG, LU, IN, MY, KR, SE, PH, AU, ID, SK, CN, NZ, CZ, RO, MX, ZA, SG, IE, FI, NO, SA, IT, RU, DE, KZ, BG, US, UA, OM, ES, NL, SI, RS, AT, BE, QA, AR, IL, GB, CH, KW",
+ "integration": "<ul><li>Integration - SAP to 3rd Party</li><li>Integration - SAP to SAP</li></ul>",
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "Update",
+ "documents": [],
+ "flows": [
+  {
+   "diagramId": "3175fe02-57bf-44db-a9fe-ea62cb58f381",
+   "name": "1FD - Workforce Enablement",
+   "activities": [
+    {
+     "name": "Creating Employee",
+     "application": "BuPR: Create BP Relationship",
+     "appRole": "Administrator - HR Info",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Workforce Enablement (1FD)\n       Overview\n        This scope item enables the maintenance of workforce master data in SAP S/4HANA Cloud Public Edition. It is a prerequisite for other apps and integrations, and does not provide additional documentation.\n       Key Process Flow\n         Create and store workforce data in SAP S/4HANA Cloud Public Edition with the Manage Workforce  app\n         Import worker data from SAP SuccessFactors Employee Central or a non-SAP HCM system\n       Business Benefits\n         Automate the configuration of workforce-related tables in SAP S/4HANA Cloud Public Edition to store workforce data"
+}

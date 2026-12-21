@@ -1,0 +1,182 @@
+{
+ "scopeItemId": "1KA",
+ "found": true,
+ "name": "Information Lifecycle Management (1KA)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "8e5c4b63-7fad-4115-807f-d5697e591158",
+ "countries": "RU, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, KR, AU, MY, LU, IN, SE, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, CH, BE, AT, NL, ES, US, DE, VN, HR, CL, PT, CO, TW, HU, PL, JP, AE, TR, DK, TH, CA, HK, SA, NO, MX, SG, RO, NZ, CN, ID",
+ "integration": null,
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1KA_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1KA_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/3f145c80b9d84506a7704a180bc86441",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/information-lifecycle-management-1ka",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "2e7eeaae-c4ba-46cf-8c18-a373f2495718",
+   "name": "1KA - Information Lifecycle Management - design time (configuration)",
+   "activities": [
+    {
+     "name": "Define Data Controller",
+     "application": null,
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Audit Area ",
+     "application": null,
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Authorization Groups for ILM Blocking",
+     "application": null,
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Set Default Audit Area",
+     "application": null,
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage ILM Business rules",
+     "application": "Manage Business Rules",
+     "appRole": "Data Privacy Specialist",
+     "businessRole": "Data Privacy Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Set Time Reference and Time Offset",
+     "application": null,
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain ILM Policies and Rules",
+     "application": null,
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Define Purposes of Retention Rules",
+     "application": null,
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Optional: Maintain ILM Object Groups",
+     "application": null,
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Assign ILM Object to Audit Area",
+     "application": null,
+     "appRole": "Configuration Expert - Business Process Configuration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "9fe57ece-6ffc-4c0f-97f1-40326da544f2",
+   "name": "1KA - Information Lifecycle Management - run time (archiving and destruction)",
+   "activities": [
+    {
+     "name": "ILM Data Destruction",
+     "application": "ILM Data Destruction",
+     "appRole": "Data Privacy Specialist",
+     "businessRole": "Data Privacy Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Monitor Archiving Jobs",
+     "application": "Monitor Archiving Jobs",
+     "appRole": "Data Privacy Specialist",
+     "businessRole": "Data Privacy Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage ILM File Conversation",
+     "application": "Manage ILM File Conversion",
+     "appRole": "Data Privacy Specialist",
+     "businessRole": "Data Privacy Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Archiving Variants",
+     "application": "Manage Archiving Variants",
+     "appRole": "Data Privacy Specialist",
+     "businessRole": "Data Privacy Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Information Lifecycle Management (1KA)\n       Overview\n        Personal data in SAP applications must be protected according to the data protection laws. This is achieved by blocking and deleting data according to residence and retention rules. Residence rules are set to define the time for which data can stay in the database, after which it is archived. Retention rules are defined to store the archive files for a set amount of time, after which they can be destroyed.\n       Key Process Flow\n         Maintain retention rules\n         Analyze archiving variant distribution\n         Schedule and monitor archiving jobs\n         Data Controller Rule Framework\n       Business Benefits\n         Block data once the primary purpose of the data is complete\n         Move data from the database to archive files using rules\n         Define rules based on several factors (for example, residence time, authorization group, retention time)"
+}

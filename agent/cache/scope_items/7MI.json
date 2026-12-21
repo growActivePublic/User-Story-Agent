@@ -1,0 +1,220 @@
+{
+ "scopeItemId": "7MI",
+ "found": true,
+ "name": "Mass Load and Mass Maintenance for Business Partners (7MI)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "35de17ac-1620-46f1-a694-2fd1e79a78bc",
+ "countries": "TH, CA, NO, HK, SA, SG, MX, RO, NZ, CN, ID, AU, KR, MY, LU, SE, IN, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, CH, BE, ES, RU, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, HU, TW, PL, JP, TR, AE, DK, AT, NL, US, DE",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/7MI_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/mass-load-and-mass-maintenance-for-business-partners-7mi",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/7MI_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "fe35489f-a861-4768-b012-1697f17bba15",
+   "name": "7MI - 02 - Mass Maintenance for Business Partners",
+   "activities": [
+    {
+     "name": "Perform Mass Change of values",
+     "application": "Mass Edit Business Partners - Governance (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Check of Activation Logs",
+     "application": "Manage Mass Maintenance - Business Partners",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Validate Log Messages",
+     "application": "Manage Mass Maintenance - Business Partners",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Record Selection",
+     "application": "Manage Mass Maintenance - Business Partners",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Start",
+     "application": "Manage Mass Maintenance - Business Partners",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check number of changes",
+     "application": "Mass Edit Business Partners - Governance (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Activation of Data",
+     "application": "Manage Mass Maintenance - Business Partners",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Change Errors",
+     "application": "Mass Edit Business Partners - Governance (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Single Change of Values",
+     "application": "Mass Edit Business Partners - Governance (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Activation Errors",
+     "application": "Manage Mass Maintenance - Business Partners",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "21f1f887-64f8-4a9f-bc67-ccec4862d81c",
+   "name": "7MI - 01 - Mass Load for Business Partner",
+   "activities": [
+    {
+     "name": "Check for Activation Errors",
+     "application": "Manage Consolidation Processes - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Select File for Import",
+     "application": "Import Master Data - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Validation",
+     "application": "Manage Consolidation Processes - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Load Process",
+     "application": "Manage Consolidation Processes - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Errors",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Import Data File",
+     "application": "Import Master Data - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Activation of Data",
+     "application": "Manage Consolidation Processes - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Describe Data Source",
+     "application": "Import Master Data - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check for Validation Errors",
+     "application": "Mass Edit Business Partners - Governance (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Activation Errors",
+     "application": "Manage Consolidation Processes - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Mass Load and Mass Maintenance for Business Partners (7MI)\n       Overview\n        Mass Load and Mass Maintenance of business partner data provides capabilities to load and update multiple business partner master data records simultaneously.\n        To load records, you import data from a file. The system starts the checking, cleansing, validation, and activation processes.\n        To update records, you select the fields and records you want to change. Once you enter your changes, the system provides statistics on the changed fields and validates the data. You check the validated data and activate it for use in business transactions.\n       Key Process Flow\n        For Mass Load:\n         Import source data using files from your desktop to import into the SAP S/4HANA Cloud Public Edition system\n         Review initial data quality of the uploaded data\n         Check if data can be activated\n         Activate data in the system\n        For Mass Maintenance:\n         Define all fields to change\n         Select records to change\n         Apply changes to dataset\n         Validate if records can be activated in the system based on system customizing\n         Activate master data records to update master data\n        For Export Master Data:\n         Select several fields from tables\n         Select all fields from all tables\n         Export the master data to an Excel or CSV (ZIP file)\n        For Remediation Process:\n         Select business partner data to be validated\n         Check items for remediation and get detailed information of the issue (rule description of violated rule, product details)\n         Trigger the correction process of business partner master data for a single object or multiple objects\n       Business Benefits\n         Optimize business partner data load\n         Increase business performance with superior master data quality\n         Save time when editing multiple master data records\n         Perform the master data maintenance process more efficiently"
+}

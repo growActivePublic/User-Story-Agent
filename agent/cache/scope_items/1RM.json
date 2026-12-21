@@ -1,0 +1,416 @@
+{
+ "scopeItemId": "1RM",
+ "found": true,
+ "name": "Mass Load and Mass Maintenance for Product (1RM)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "fc6d7545-9e07-41bc-a121-9b5b8e02cb8f",
+ "countries": "DK, TH, CA, HK, SA, NO, SG, MX, RO, NZ, CN, ID, AU, KR, MY, LU, SE, IN, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, CH, BE, ES, RU, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, TW, HU, PL, JP, AE, TR, AT, NL, US, DE",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1RM_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1RM_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/mass-load-and-mass-maintenance-for-product-1rm",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "40a4325a-90c1-4ffd-9b66-ed505a13e774",
+   "name": "1RM- 04 - Mass Maintenance for Product (Cloud-Ready)",
+   "activities": [
+    {
+     "name": "Perform Mass Change of values",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Check of Activation Logs",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Validate Log Messages",
+     "application": "Manage Mass Maintenance - Business Partners",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Record Selection",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Start",
+     "application": "Manage Mass Maintenance - Business Partners",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check number of changes",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Activation of Data",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Change Errors",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Single Change of Values",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Activation Errors",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "50ca13dc-ffe6-4cdd-bc3f-96adad956f48",
+   "name": "1RM - 02 - Mass Maintenance for Product",
+   "activities": [
+    {
+     "name": "Select table for changes",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Mass Change of values",
+     "application": null,
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Adjust fields in scope",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Add fields to be changed",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Check of Activation Logs",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Validate Log Messages",
+     "application": "Manage Mass Maintenance - Business Partners",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Record Selection",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check number of changes",
+     "application": null,
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Activation of Data",
+     "application": null,
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Define Includes and Excludes",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Change Errors",
+     "application": null,
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Single Change of Values",
+     "application": null,
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Activation Errors",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "48eca5c5-bdd7-44c1-afe4-208be4553f8f",
+   "name": "1RM- 03 - Mass Load for Product (Cloud-Ready)",
+   "activities": [
+    {
+     "name": "Check for Activation Errors",
+     "application": "Manage Consolidation Processes - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Select File for Import",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Validation",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Load Process",
+     "application": "Manage Consolidation Processes - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Errors",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Import Data File",
+     "application": "Import Master Data - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Activation of Data",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Describe Data Source",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check for Validation Errors",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Activation Errors",
+     "application": null,
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "5c66bc35-0671-497e-b051-4f854a492fdc",
+   "name": "1RM - 01 - Mass Load for Products",
+   "activities": [
+    {
+     "name": "Perform Check of Activation Errors",
+     "application": "Import Data for Consolidation",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Select File for Import",
+     "application": null,
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Validation",
+     "application": "Import Data for Consolidation",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Load Process",
+     "application": "Manage Consolidation Processes - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Errors",
+     "application": "Import Data for Consolidation",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Import Data File",
+     "application": "Import Master Data - Business Partners (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Activation of Data",
+     "application": null,
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Describe Data Source",
+     "application": null,
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check for Validation Errors",
+     "application": null,
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Activation Errors",
+     "application": "Import Data for Consolidation",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Mass Load and Mass Maintenance for Product (1RM)\n       Overview\n        Mass Load and Mass Maintenance of Product Data provides capabilities to load and update multiple product master data records at the same time.\n        To load records, you import data from file. The system starts a validation and activation process.\n        To update records, you select the fields and records you want to change. Once you enter your changes, the system provides statistics on the changed fields and validates the data. You check the validated data and activate it for use in business transactions.\n       Key Process Flow\n        For Mass Load:\n         Import source data using files from your desktop to import into the SAP S/4HANA Cloud Public Edition system\n         Review initial data quality of the uploaded data\n         Check if data can be activated\n         Activate data in the system\n        For Mass Maintenance:\n         Define scope: Define all fields to change\n         Select records: Select records to change\n         Edit records: Apply changes to dataset\n         Validate result: Check if records can be activated in the system based on system customizing\n         Activate master data records: Master data is updated\n        For Export Master Data:\n         Select several fields from tables\n         Select all fields from all tables\n         Export the master data to an Excel or CSV (ZIP file)\n        For Remediation Process:\n         Select product data to be validated\n         Check items for remediation and get detailed information of the issue (rule description of violated rule, product details)\n         Trigger the correction process of product master data for a single object or multiple objects\n       Business Benefits\n         Optimize data load for product data\n         Ensure superior master data quality for increased business performance\n         Save time when editing multiple master data records\n         Perform the master data maintenance process more efficiently"
+}

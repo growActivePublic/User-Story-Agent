@@ -1,0 +1,47 @@
+{
+ "scopeItemId": "7WP",
+ "found": true,
+ "name": "Withholding Taxes for Configuration Localization Tool (7WP)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "4200a91d-209b-492c-af7d-9695aaf10275",
+ "countries": "ES",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/7WP_S4CLD2608_BPD_EN_ES.xlsx",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/withholding-taxes-for-configuration-localization-tool-7wp-ES",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/7WP_S4CLD2608_BPD_EN_ES.docx",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [],
+ "description_text": "Withholding Taxes for Configuration Localization Tool (7WP)\n       Overview\n        This scope item is only available for countries or regions that are created using Configuration Localization Tool (that is, customer local versions).\n        Withholding tax is charged at the beginning of the payment flow in some countries or regions. Generally, the party subject to the tax doesn't directly pay the withholding tax to the tax authorities. When a customer that is authorized to deduct withholding tax pays invoices from a supplier subject to withholding tax, the customer reduces the payment amount by the withholding tax amount. The customer then pays the withholding tax directly to the appropriate tax authorities.\n       Key Process Flow\n         Create a new withholding tax type\n       Business Benefits\n          Ensure the configuration step Define Withholding Tax Type for Invoice Posting is extensible for customer local versions.\n       This scope item is excluded from the default activation.\n       This scope item enables customers to perform invoice postings to calculate taxes to be withheld during invoice entry in customer local versions through extensibility. Customers can activate this scope item as needed."
+}

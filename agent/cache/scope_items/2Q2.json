@@ -1,0 +1,57 @@
+{
+ "scopeItemId": "2Q2",
+ "found": true,
+ "name": "Data Migration to SAP S/4HANA from Staging (2Q2)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "024e46b2-a948-4734-85d3-73fab2897f9a",
+ "countries": "BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, HU, TW, PL, JP, TR, RU, KZ, FI, IT, FR, GB, CH, BE, ES, AT, NL, US, DE, AE, DK, TH, CA, NO, HK, SA, SG, MX, RO, NZ, CN, ID, AU, KR, MY, LU, SE, IN, PH, SK, CZ, ZA, IE",
+ "integration": null,
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/data-migration-to-sap-s-4hana-from-staging-2q2",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/2Q2_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/2Q2_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/0b0e955d215a17a9ff23d9a84f152351",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [],
+ "description_text": "Data Migration to SAP S/4HANA from Staging (2Q2)\n       Overview\n         With SAP S/4HANA Cloud Public Edition, you can use the included SAP S/4HANA migration cockpit to migrate your data. When you choose the Migrate Data Using Staging Tables approach, the SAP S/4HANA migration cockpit creates staging tables for the migration objects that are relevant for your project and migrates the data from these staging tables to the target SAP S/4HANA Cloud Public Edition system.\n          If you use the Local SAP S/4HANA Database Schema option, the SAP S/4HANA migration cockpit generates the staging tables in the local ABAP schema of the SAP S/4HANA Cloud Public Edition system. We recommend using this option if you want to populate the staging tables using the template files provided by SAP.\n          If you use the Remote SAP HANA Database Schema option, you specify the relevant connection to a remote SAP HANA system. The SAP S/4HANA migration cockpit generates the staging tables there. The set-up instructions provided for this scope item are only relevant for this option.\n       Key Process Flow\n         Create a project\n         Select the migration objects that are relevant for your migration project\n         Fill the staging tables with data using SAP or third-party ETL tools or by using the template files provided by SAP\n         Process any open mapping tasks to ensure correct source data mapping\n         Simulate the migration of data\n         Rework data and repeat mapping tasks (if required)\n         Repeat the simulation process (if required)\n         Migrate the data to SAP S/4HANA Cloud Public Edition\n       Business Benefits\n         Deliver migration projects on time and within budget\n         Provide trusted data to users\n         Increase data load performance by changing to table read rather than file upload\n         Ensure quality master data for your core business processes\n         Validate the data against specific customer business rules\n         Load data into your SAP S/4HANA Cloud Public Edition system"
+}

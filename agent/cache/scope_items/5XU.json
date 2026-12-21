@@ -1,0 +1,174 @@
+{
+ "scopeItemId": "5XU",
+ "found": true,
+ "name": "Document and Reporting Compliance (5XU)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "694fd53f-b8b3-4554-b8d8-9c1c6f9245e6",
+ "countries": "SA, NO, SG, MX, RO, NZ, CN, ID, AU, KR, MY, LU, SE, IN, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, TW, HU, PL, JP, AE, TR, DK, TH, CA, HK, CH, BE, ES, AT, NL, US, DE, RU, KZ, BG, UA, OM, SI",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": "Yes",
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/5XU_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/document-and-reporting-compliance-5xu",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/5XU_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "6e13cb84-dc27-46da-ae0f-76aa372fa865",
+   "name": "5XU - Document and Reporting Compliance",
+   "activities": [
+    {
+     "name": "Integrate supplier invoices automatically",
+     "application": "Manage Electronic Documents",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Complete all activities prior report creation (e.g. Manage Tax Items)",
+     "application": "Manage Tax Items for Legal Reporting",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Retrieve status, process rejections. re-submit or cancel automatically",
+     "application": "Manage Electronic Documents",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create e-documents, validate and sign automatically",
+     "application": "Manage Electronic Documents",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display output preview",
+     "application": "Run Statutory Reports",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Complete all activities post report submission (e.g. Post Tax Payable)",
+     "application": "Post Tax Payables",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Submit business documents automatically",
+     "application": "Manage Electronic Documents",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Accept / reject automatically",
+     "application": "Manage Electronic Documents",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Submit and close reporting task",
+     "application": "Run Statutory Reports",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Monitor, review and correct open rejections/errors",
+     "application": "Manage Electronic Documents",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Edit and regenerate the report",
+     "application": "Run Statutory Reports",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Trigger approval request",
+     "application": "Run Statutory Reports",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Drill-down and analyze data",
+     "application": "Run Statutory Reports",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Initiate statutory reporting task",
+     "application": "Run Statutory Reports",
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Retrieve and validate Business Partner details",
+     "application": "Manage Supplier Master Data",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Document and Reporting Compliance (5XU)\n       Overview\n        SAP Document and Reporting Compliance (formerly SAP S/4HANA Cloud for Advanced Compliance Reporting & SAP Document Compliance) allows a customer to comply with electronic invoicing (e-invoicing), electronic reporting (e-reporting), and statutory reporting obligations. With the activation of this scope item, you can enable and control the visibility of advanced features on a country or region level. To see a full list of the advanced features, check the latest version of the SAP S/4HANA Cloud Public Edition feature and scope description.\n       Key Process Flow\n         Enable visibility of advanced features of SAP Document and Reporting Compliance\n       Business Benefits\n         Gain support for business partner correspondence\n         Enable workflow functionality for statutory reporting\n         Perform analytics and preview data for statutory reports and electronic documents (e-documents)\n         Make manual adjustments for statutory reports\n         Collaborate with SAP CoPilot\n         Exchange e-invoices and e-documents in real-time scenarios\n         Adapt statutory reporting and e-invoicing scenarios to your needs by extending our solution and building your own reports and scenarios\n       This scope item is excluded from the default activation.\n       This scope item requires an additional license when the customer uses advanced features of Document and Reporting Compliance (formerly part of Advanced Compliance reporting).\n       For a customer with an SAP S/4HANA Cloud Public Edition license before Q4/2021:\n       If more than 24 declarations using Advanced Compliance Reporting are made, either the additional license is required, or advanced features need to be switched off.\n       How the 24 declarations work:\n       Identify the number of legal entities across countries/regions and corresponding legal reports required by the customer. Sum up the number of declarations required per legal entity, per report per year (for example, one company code with a monthly VAT return = 12 declarations), additional or correction runs are counted as well.\n       How to switch off advanced features:\n       For customers who bought SAP S/4HANA Cloud Public Edition before Q4/2021, advanced features are automatically visible. If Document and Reporting Compliance (5XU) is activated, visibility is controlled according to the maintenance of this scope item."
+}

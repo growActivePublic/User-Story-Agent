@@ -1,0 +1,2932 @@
+{
+ "scopeItemId": "3F7",
+ "found": true,
+ "name": "Joint Venture Accounting (3F7)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "d3b99456-498e-430a-a75d-0882ab275128",
+ "countries": "CA, AU, AT, AR, US, NO, NL, MY, JP, ID, GB, DE, CO, CN",
+ "integration": null,
+ "setUpInstructions": "Yes",
+ "license": "Yes",
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_AR.docx",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_AT.docx",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_AU.docx",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_CA.docx",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_CN.docx",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_CO.docx",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_DE.docx",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_GB.docx",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_ID.docx",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_JP.docx",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_MY.docx",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_NL.docx",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_NO.docx",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_US.docx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_AR.xlsx",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_AT.xlsx",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_AU.xlsx",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_CA.xlsx",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_CN.xlsx",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_CO.xlsx",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_DE.xlsx",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_GB.xlsx",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_ID.xlsx",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_JP.xlsx",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_MY.xlsx",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_NL.xlsx",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_NO.xlsx",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/3F7_S4CLD2608_BPD_EN_US.xlsx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/joint-venture-accounting-3f7-AR",
+   "countryName": "Argentina",
+   "country_ID": "AR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/joint-venture-accounting-3f7-AT",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/joint-venture-accounting-3f7-AU",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/joint-venture-accounting-3f7-CA",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/joint-venture-accounting-3f7-CN",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/joint-venture-accounting-3f7-CO",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/joint-venture-accounting-3f7-DE",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/joint-venture-accounting-3f7-GB",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/joint-venture-accounting-3f7-ID",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/joint-venture-accounting-3f7-JP",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/joint-venture-accounting-3f7-MY",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/joint-venture-accounting-3f7-NL",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/joint-venture-accounting-3f7-NO",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/joint-venture-accounting-3f7-US",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/5dbdacf1da461e9bcb2ac1620a131e81",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "086faef6-910d-4f7a-ba66-005be19e2a30",
+   "name": "3F7 - 16 - Intercompany Mapping",
+   "activities": [
+    {
+     "name": "Inter-Company Mapping - Work Package",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Inter-Company Mapping - Asset",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Inter-Company Mapping - Account",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Inter-Company Mapping - Cost Center",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Inter-Company Mapping - WBS",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "eb804dcf-b163-47ea-963f-10e3142099af",
+   "name": "3F7 - 08 - Create Project",
+   "activities": [
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "1a55b3b5-118b-4492-889d-1fae990ed178",
+   "name": "3F7 - 03 - Create Joint Venture Partner",
+   "activities": [
+    {
+     "name": "Maintain Business Partner",
+     "application": "Manage Business Partner Items",
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Joint Venture Partner",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "aa112547-d631-46b3-87af-0d0ed3e7e59b",
+   "name": "3F7 - 58 - Partner Suspense Clearing",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Cutback",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Partner Suspense Clearing",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "2f4f4f46-3029-4da5-bcf5-7d3c754b7ece",
+   "name": "3F7 - 53 - Manage Drilling Statistical Ratios",
+   "activities": [
+    {
+     "name": "Manage Drilling statistical ratios",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Enter Statistical Key Figure",
+     "application": "Manage Statistical Key Figure Values",
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "b4ebbb22-40cf-4864-8e96-b029964cbbff",
+   "name": "3F7 - 09 - Maintain Joint Venture Fields for Project",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "a6839043-d490-440d-90e1-d18b6aad4f73",
+   "name": "3F7 - 44 - JVA Cost Analysis",
+   "activities": [
+    {
+     "name": "JVA Cost Analysis",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "3e112147-b95d-43f2-a50c-48d93e18df9d",
+   "name": "3F7 - 13 - Suspend Project",
+   "activities": [
+    {
+     "name": "Suspend Projects",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "c8309322-ca3b-4125-825e-a53d2b44522b",
+   "name": "3F7 - 42 - JVA Finance Overview",
+   "activities": [
+    {
+     "name": "JVA Finance Overview",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "JV Aged Debtors",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Actuals Costs and JV AFE (CAPEX)",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Actuals Costs and JV Budgets (CAPEX)",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Actuals Costs and JV Budgets (OPEX)",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Actual Costs and Cash Call Requests",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Average Cost of Suspended WBS Elements",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Average Cost of Suspended WBS Elements",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "7965b60a-2e90-4c99-b6e4-0f3929833d6c",
+   "name": "3F7 - 40 - Posted Suspense Overview",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Suspense/Unsuspense",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Posted Suspense Overview",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Cutback",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Suspend Ventures",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "8dfb2d45-0f37-4169-be42-8a1d9ca55a37",
+   "name": "3F7 - 32 - Schedule Job for Billing",
+   "activities": [
+    {
+     "name": "Cash Call Operator",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Partner",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Cutback",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Billing",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "fed9e1fa-4e08-4cd1-9c44-441d1eefa365",
+   "name": "3F7 - 35 - Cash Call Operated",
+   "activities": [
+    {
+     "name": "Net Cash Call to Project",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Net Cash Call to Equity Group Header",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Gross Cash Call to Equity Group Header",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Gross Cash Call to Poject",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "f14d2fdb-8cef-4b1f-bb51-a91c8cddf91c",
+   "name": "3F7 - 48 - Account Mapping Intercompany",
+   "activities": [
+    {
+     "name": "Account Mapping Intercompany",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Accounts",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "3615358d-4e1d-417b-b27d-bb3cbeaa785e",
+   "name": "3F7 - 33 - Schedule Job for JVA Suspense",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Suspend Projects",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Partner Suspense Clearing",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Suspend Cost Centers",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Cutback",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Cutback",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Suspend Ventures",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for JVA Suspense",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for JVA Suspense",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "6dc6e9d1-0d73-4403-9280-1c4322c9ac74",
+   "name": "3F7 - 29 - Schedule Job for Interest Calculation",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Incoming Payments",
+     "application": "Post Incoming Payments",
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Cash Call Operator",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Interest Calculation",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "3ae9da15-8f4a-4b44-b8c3-f02077b4c44c",
+   "name": "3F7 - 25 - Schedule Job for Cash Call Reclassification",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Incoming Payments",
+     "application": "Post Incoming Payments",
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Cash Call Reclassification",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Cutback",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "ec8937b7-00e0-4be5-a4d9-d272bc537572",
+   "name": "3F7 - 45 - Funding Interest Calculation History List",
+   "activities": [
+    {
+     "name": "Funding Interest Calculation History List",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "44a2b7d1-89e2-4cfc-80f7-a12f109b0a8b",
+   "name": "3F7 - 30 - Schedule Job for Funding Interest Calculation Reversal",
+   "activities": [
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Funding Interest Calculation Reversal",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "c260793d-e378-4463-9c68-2f1c99b7d49e",
+   "name": "3F7 - 04 - Create Joint Operating Agreement",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Partner",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "c6327d93-c284-4495-a022-1e4eaf740807",
+   "name": "3F7 - 24 - Schedule Job for Farm InFarm Out",
+   "activities": [
+    {
+     "name": "Post Incoming Payments",
+     "application": "Post Incoming Payments",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Cash Call Operator",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Cutback",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Farm In/Out",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "a503fad7-24c2-4a52-b07e-32353fb273c4",
+   "name": "3F7 - 60 - Schedule Job for Parent Company Overhead",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Parent Company Overhead",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "20d65126-db84-4ac7-9b21-6bcc966449b9",
+   "name": "3F7 - 52 - Cost Center Mapping Intracompany",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Cost Center Mapping Intracompany",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "1179a6c4-6deb-415a-8a9c-21f08d9fb55f",
+   "name": "3F7 - 47 - Manage Output Items",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Partner",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Output Items",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Job Schedule for Cash Call",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Job Schedule for Billing",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Non-Operator Invoice",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "bc407fab-a694-4c45-9d24-3a56adadf6cf",
+   "name": "3F7 - 06 - Create Joint Venture",
+   "activities": [
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "312acf61-8823-4b0f-a595-abe5859e1dbd",
+   "name": "3F7 - 27 - Schedule Job for Funding",
+   "activities": [
+    {
+     "name": "Create Incoming Invoice",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Funding",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "c613a08f-68ff-4ccb-87a2-70a4e97e654b",
+   "name": "3F7 - 62 - WBS Mapping Intercompany",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "WBS Mapping Intracompany",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "c6554aab-7b86-46c2-8765-d6086d4e28aa",
+   "name": "3F7 - 23 - Schedule Job for Equity Adjustment",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Equity Adjustment",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "e73be174-401e-4fea-bfc4-a66c8cce95ed",
+   "name": "3F7 - 50 - Cash Call Non-operator",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Cash Call Non-Operator",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "cb5b345a-57ef-4904-82fc-a1aef818b017",
+   "name": "3F7 - 21 - Schedule Job for Cutback Reversal",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Cutback Reversal",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Cutback",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "d6dbdf9f-b264-4293-acc2-f30ddf258a20",
+   "name": "3F7 - 56 - Manage Producing Statistical Ratios",
+   "activities": [
+    {
+     "name": "Manage Drilling statistical ratios",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Enter Statistical Key Figure",
+     "application": "Manage Statistical Key Figure Values",
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "cb25ca00-e6c5-430a-9bdc-68d09b041aa3",
+   "name": "3F7 - 46 - Audit Reporting",
+   "activities": [
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Audit Reporting",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "86db7f73-89d2-4122-9742-0a83134933ec",
+   "name": "3F7 - 61 - Schedule Job for Partner Netting",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Incoming Payments",
+     "application": "Post Incoming Payments",
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Cash Call Operator",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoice",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Partner Netting",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Cutback",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "637c1b43-0caa-46e5-97f5-a1298e334512",
+   "name": "3F7 - 15 - Statistical Key Figures",
+   "activities": [
+    {
+     "name": "Manage Producing statistical ratios",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Drilling statistical ratios",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "7960f73b-9aae-446c-ae30-287d2a3e6ed6",
+   "name": "3F7 - 01 - Maintain Customer Master Data",
+   "activities": [
+    {
+     "name": "Maintain Customer Master Data",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "02974f94-4225-4500-bc19-692e76c1d19e",
+   "name": "3F7 - 49 - Account Mapping Intracompany",
+   "activities": [
+    {
+     "name": "Maintain Accounts",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Account Mapping Intracompany",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "998b2741-3f14-420e-a083-b5c9060a6965",
+   "name": "3F7 - 34 - Schedule Job for Cash Call Update",
+   "activities": [
+    {
+     "name": "Cash Call - Update",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Cash Call",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "3a87c141-fe54-4379-b777-a25aa1a3cb75",
+   "name": "3F7 - 39 - Gross Non-Operated by Cost Object",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Non/Operator Invoice",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Gross Non-Operated by Cost Object",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "559d2d87-e861-487c-bf27-b84f687a8f36",
+   "name": "3F7 - 11 - Suspend Ventures",
+   "activities": [
+    {
+     "name": "Suspend Ventures",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "fadcaf66-7f53-46d2-82f3-132d9140557e",
+   "name": "3F7 - 14 - Display Suspended Objects",
+   "activities": [
+    {
+     "name": "Suspend Projects",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Suspend Cost Centers",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Suspended Objects",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Suspend Ventures",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "3776e2c3-2c87-4d33-b1d4-22c19326c60d",
+   "name": "3F7 - 59 - Schedule Job for Overhead Payroll Burden Clearing",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Overhead Payroll Burden Clearing",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "06186c3f-e0e4-4da6-bab0-cd36ecb1a032",
+   "name": "3F7 - 19 - Periodic Updates for Multiple Company Codes in JVA",
+   "activities": [
+    {
+     "name": "Periodic Updates for Multiple Company Codes in JVA",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "fa92d3a0-e9d6-4cbd-be44-f0946f78f37e",
+   "name": "3F7 - 12 - Suspend Cost Center",
+   "activities": [
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Suspend Cost Centers",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "09605c50-f0df-4aa0-8e06-1622f69b7f95",
+   "name": "3F7 - 28 - Schedule Job for JV Funding Reverse",
+   "activities": [
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for JV Funding Reverse",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "3bc98b8a-d3d6-4ed5-a838-6ab13296e6b1",
+   "name": "3F7 - 51 - Cost Center Mapping Intercompany",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Cost Center Mapping Intercompany",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "6b3ce8e7-e80b-4e91-92ef-7a92912a1c97",
+   "name": "3F7 - 57 - Non-Operator Invoice",
+   "activities": [
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Non-Operator Invoice",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Non-Operator Invoice",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Gross Non-Operated by Cost Object",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "0e1c9d3e-e04b-4d34-b91d-c1427522a096",
+   "name": "3F7 - 36 - Venture Expenses",
+   "activities": [
+    {
+     "name": "Venture Expenses",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "3970cd1d-fcdc-46ac-b7a2-9c09eac54e66",
+   "name": "3F7 - 10 - Display Joint Venture",
+   "activities": [
+    {
+     "name": "Display Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "caee7a8e-7f99-4dca-ad59-e61584f04884",
+   "name": "3F7 - 02 - Maintain Vendor Master Data",
+   "activities": [
+    {
+     "name": "Maintain Vendor Master Data",
+     "application": null,
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "33e9a7da-2725-4fc5-947e-a73b2faf1fef",
+   "name": "3F7 - 38 - Partner Net by Cost Object",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Project",
+     "application": null,
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Project",
+     "application": "Project Control - Enterprise Projects",
+     "appRole": "Project Financial Controller",
+     "businessRole": "Project Financial Controller",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Operating Agreement",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Job for Cutback",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Incoming Invoices",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Partner Net by Cost Object",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Outgoing Payments",
+     "application": null,
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Joint Venture",
+     "application": null,
+     "appRole": "Joint Venture Accountant",
+     "businessRole": "Joint Venture Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "3312159a-8e53-4580-93c2-d667860e553b",
+   "name": "3F7 - 07 - Maintain Joint Venture Fields for Cost Center",
+   "activities": [
+    {
+     "name": "Maintain Joint Venture Fields for Cost Center",
+     "application": null,
+     "appRole": "Cost Accountant - Overhead",
+     "businessRole": "Cost Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Joint Venture Accounting (3F7)\n       Overview\n        With this scope item, you can execute the main joint venture accounting functionalities, such as setting up master data, actual posting, month-end processes, and reports.\n       Key Process Flow\n         Maintain master data (joint venture, joint venture partner, joint operating agreement)\n         Perform actual posting – Operated and non-operated net/gross cash call\n         Conduct month-end processes – Schedule job for cutback, cash call update/reclassification, equity change/adjustment, netting, overhead, billing, funding\n         Perform reporting – Venture expenses, partner net by cost object, gross non-operated by cost object, remaining cutback, partner billing report\n         Manage output items for cash call and billing\n       Business Benefits\n         Execute actual postings and month-end processes\n       This scope item is excluded from the default activation.\n       This scope item is used in the Oil & Gas, Mining, and Utilities industries."
+}

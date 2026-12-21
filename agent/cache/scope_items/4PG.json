@@ -1,0 +1,180 @@
+{
+ "scopeItemId": "4PG",
+ "found": true,
+ "name": "Organizational Flexibility in Financial Accounting (4PG)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "f5333a64-d5f4-42ae-9e0d-bce9641db8a7",
+ "countries": "CO, CL, PT, HU, TW, PL, JP, TR, AE, DK, TH, CA, NO, HK, SA, SG, FI, IE, ZA, CZ, SK, PH, IN, SE, LU, MY, KR, AU, ID, CN, NZ, RO, MX, HR, VN, GR, PE, BR, EG, AR, IL, KW, QA, RS, SI, OM, UA, BG, KZ, RU, DE, US, NL, AT, ES, CH, BE, GB, FR, IT",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/4PG_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/organizational-flexibility-in-financial-accounting-4pg",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/4PG_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "483da16c-6d73-4988-a146-7e4da3326a99",
+   "name": "4PG - Organizational Flexibility in Financial Accounting",
+   "activities": [
+    {
+     "name": "Complete the Orgnizational Change - Manage Organizational Changes",
+     "application": null,
+     "appRole": "Divisional Accountant",
+     "businessRole": "Divisional Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create a Orgnizational Change - Manage Organizational Changes",
+     "application": null,
+     "appRole": "Divisional Accountant",
+     "businessRole": "Divisional Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Process the Orgnizational Change - Manage Organizational Changes",
+     "application": null,
+     "appRole": "Divisional Accountant",
+     "businessRole": "Divisional Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Orgnizational Change Report - Master Data List",
+     "application": null,
+     "appRole": "Divisional Accountant",
+     "businessRole": "Divisional Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Simulate Orgnizational Change - Manage Organizational Changes",
+     "application": null,
+     "appRole": "Divisional Accountant",
+     "businessRole": "Divisional Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Orgnizational Change Report - Master Data",
+     "application": null,
+     "appRole": "Divisional Accountant",
+     "businessRole": "Divisional Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Orgnizational Change Report - Master Data",
+     "application": null,
+     "appRole": "Divisional Accountant",
+     "businessRole": "Divisional Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Where-Used List",
+     "application": "Where-Used List - Activity Types",
+     "appRole": "Divisional Accountant",
+     "businessRole": "Divisional Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Activate the Orgnizational Change - Manage Organizational Changes",
+     "application": null,
+     "appRole": "Divisional Accountant",
+     "businessRole": "Divisional Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Assign Objects - Manage Organizational Changes",
+     "application": null,
+     "appRole": "Divisional Accountant",
+     "businessRole": "Divisional Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Organizational Change Report - Financial Data",
+     "application": "Organizational Change Report - Financial Data",
+     "appRole": "Divisional Accountant",
+     "businessRole": "Divisional Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Organizational Change Report - Financial Data",
+     "application": "Organizational Change Report - Financial Data",
+     "appRole": "Divisional Accountant",
+     "businessRole": "Divisional Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Orgnizational Change Report - Master Data Hierarchy",
+     "application": null,
+     "appRole": "Divisional Accountant",
+     "businessRole": "Divisional Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "6ff6c021-180b-43ac-880a-c13f8debe9f7",
+   "name": "4PG - Organizational Flexibility in Financial Accounting - Preliminary Steps",
+   "activities": [
+    {
+     "name": "Custom Fields and Logic - Develop",
+     "application": "Custom Fields and Logic",
+     "appRole": "Analytics Specialist",
+     "businessRole": "Analytics Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Define Extension Ledger for Simulation",
+     "application": null,
+     "appRole": "General Ledger Accountant",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Organizational Flexibility in Financial Accounting (4PG)\n       Overview\n        Generally, a management decision triggers a change to the profit center structure.\n        The current scope for organizational changes is designed for Professional Services customers and for all customers who use product-related business processes, such as purchasing, sales, and production.\n        You can define the profit center reassignment for the designated master data and business objects. The objects affected by the reorganization are reassigned and their balances are reposted to the new organizational entities.\n        The solution supports the reassignment of profit centers at a key date (effective date).\n        The solution lets you simulate an organizational change. Analytics capabilities are provided to assess the completeness of the object list and the profit center reassignment status, preview or review the transfer posting and its effect on financial KPIs, and to check the logs for the steps performed.\n       Key Process Flow\n         Create organizational change\n         Identify objects affected by an organizational change\n         Assign objects – List views\n         Simulate an organizational change\n         Analyze the impact on master data and profit center balances\n         Activate, process, and complete the organizational change\n       Business Benefits\n         Conduct organizational structure change flexibly in the profit center (financial accounting organization entity)\n         Reduce finance cost by supporting an organization's ability to perform changes in a timely manner\n         Automate master data update and account balance postings to reduce manual workload and ensure greater accuracy\n         React easily and quickly to changed internal and external situations\n         Adjust the internal controlling structure and the external reporting structure with effectiveness and efficiency\n       This scope item is excluded from the default activation.\n       This scope item is only relevant for you if your finance organization undergoes frequent changes (such as splitting, combining, and replacing profit centers). The current scope for this scope item is designed for Professional Services customers and for all customers who use product-related business processes, such as purchasing, sales, and production."
+}

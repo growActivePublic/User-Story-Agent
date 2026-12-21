@@ -1,0 +1,47 @@
+{
+ "scopeItemId": "2QY",
+ "found": true,
+ "name": "SAP Fiori Analytical Apps for Asset Accounting in Finance (2QY)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "b1b0fe31-ce54-4995-862f-8a453fafa7f0",
+ "countries": "RU, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, ID, AU, KR, MY, LU, SE, IN, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, CH, BE, ES, AT, NL, US, DE, GR, VN, HR, CO, CL, PT, TW, HU, PL, JP, TR, AE, DK, TH, CA, HK, SA, NO, SG, MX, RO, NZ, CN",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/2QY_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sap-fiori-analytical-apps-for-asset-accounting-in-finance-2qy",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/2QY_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [],
+ "description_text": "SAP Fiori Analytical Apps for Asset Accounting in Finance (2QY)\n       Overview\n        This scope item provides overview pages for the Asset Accounting functionality, with a focus on assisting the Asset Accountant with high-level information about revenue, expense, journal entries, asset accounts balance, and more.\n       Key Process Flow\n         See analytical and transactional display of the revenue, expense, journal entries, asset account balances, and so on\n         Filter the KPIs per the different business attributes, such as company code, financial statement version, key date, display currency, and so on\n         Navigate from the KPI insights to the corresponding smart apps for detailed analysis\n         Share high-level KPI and process information with persons responsible for process execution in Asset Accounting department\n       Business Benefits\n         Provide a dashboard of information for the Asset Accountant to smoothly perform their daily activities\n         Provide high-level insights for the Asset Accountant to understand the key numbers and drill down to action on a wide variety of information\n         Provide insights into the different aspects of the Asset Accounting functionality to meet the requirements\n         Get an overview into the different functionality such as the revenue, expense, journal entries, asset accounts balance, and so on"
+}

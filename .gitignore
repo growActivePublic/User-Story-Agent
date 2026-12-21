@@ -11,7 +11,9 @@ agent/ui/dist/
 
 # Per-user runtime data (each user generates their own)
 agent/workspace/
-agent/cache/
+agent/cache/sap_raw/
+agent/cache/extract_status.json
+agent/cache/extract_ids.json
 agent/profiles/
 
 # Generated output

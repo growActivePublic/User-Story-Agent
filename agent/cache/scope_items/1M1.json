@@ -1,0 +1,816 @@
+{
+ "scopeItemId": "1M1",
+ "found": true,
+ "name": "Travel Expense Processing with SAP Concur (1M1)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "87f06b16-0d4e-4137-bc95-065edbc0f12a",
+ "countries": "TH, CA, NO, HK, SA, SG, MX, RO, NZ, CN, ID, AU, MY, KR, LU, SE, IN, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, BE, CH, ES, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, HU, TW, PL, JP, TR, AE, DK, AT, NL, US, DE",
+ "integration": "<ul><li>Integration - SAP to SAP</li></ul>",
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "Update",
+ "documents": [
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1M1_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/7a1ffe307efe000f76a3276ddd148dbb",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/travel-expense-processing-with-sap-concur-1m1",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1M1_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "9891ef19-731f-42cc-9f72-b452af2ee792",
+   "name": "1M1 - 03 - Concur - Financial Integration - Reimburse",
+   "activities": [
+    {
+     "name": "Calculate Payment Status of Expense Report",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Relevance",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Collect Travel Relevant Payments",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Identify Overall Expense Report Status",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update Expense Report Status",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Process Expense Pay Run",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Payment Run",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "207408bc-af71-45b0-8f2c-69c3ca819667",
+   "name": "1M1 - 01 - Concur - Financial Integration - Master Data",
+   "activities": [
+    {
+     "name": "Store Master Data",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Project WBS Element export (Initial and Delta Replication)",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Cost Center Export (Initial and Delta Replication)",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "34c890b2-595a-42df-a541-9e7abfa8612f",
+   "name": "1M1 - 04 - Concur - Financial Integration - Cash Advance",
+   "activities": [
+    {
+     "name": "Save Cash Advance Posting Extract",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Retrieve Cash Advance Posting Extract",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approval of Cash Advance",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Resolve Failure and Re-trigger Processing",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Submit Cash Advance Request",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Get Cash Advance Posting Extract",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Trigger issue of Cash Advance",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send to Financial Integration Service",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update Cash Advance Status",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Cash Advance",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Journal Entries",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Cash Advance Request",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "54d0715f-c9a9-49f0-88ee-b920930fb8a9",
+   "name": "1M1 - 05 - Concur - Financial Integration - Enhanced WBS Element Search",
+   "activities": [
+    {
+     "name": "Initialize WBS Element Search UI",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Add New Item in Cost Object List",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Export WBS Element to Expense Entry",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Open WBS Element Search",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Export WBS Element to Expense Report Header",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Retrieve List Items",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Search for Staffed WBS Elements",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Retrieve Expense Entry",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Get List Items of Cost Object List",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Choose WBS Element",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Select Controlling Object from List",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Get Expense Entry",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Extract List Item Identifier",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Retrieve Expense User",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Change Expense Entry",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Refresh UI",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Get Expense User",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Determine Personnel Number",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Change Expense Report Header",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Close UI",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Export WBS Element to Allocation",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create WBS Element as New Item in Cost Object List",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Get Expense Report Header",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Change Allocation",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Get Allocation",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Retrieve Expense Report Header",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "e3555aa1-ffc2-419a-b540-8210a383a162",
+   "name": "1M1 - 02 - Concur - Financial Integration - Process Expense Report",
+   "activities": [
+    {
+     "name": "Send Posting Notification",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Changing Controlling Object Assignment",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Contact Responsible for Posting System",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Expense Report",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send Back to Employee including comments",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send Back to Employee including comments",
+     "application": "Concur Integration Setup",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Expense Report",
+     "application": "Concur Integration Setup",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Expense Report",
+     "application": "Concur Integration Setup",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Expense Report",
+     "application": "Concur Integration Setup",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Expense Report",
+     "application": "Concur Integration Setup",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Expense Report",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send to Approver including Comments",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send Acknowledge",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Recall to Processor",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Comments and Audit Tail for detailed Error",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Comments and Audit Tail for detailed Error",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Select Expense Report to be Reopened",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Submit Expense Report",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Submit Expense Report",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update Expense Report Status",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send to Financial Integration Service",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send to Financial Integration Service",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Expense Entry",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Save Expense Report Posting Extract",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Select relevant Cash Advance",
+     "application": "Concur Integration Setup",
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Change Controlling Object Allocation for Entry",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Select Controlling Object",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Adapt Expense Report",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Adapt Expense Report",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Solve Error",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send to Employee including Comments",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Send to Employee including Comments",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Journal Entries",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Expense Report Header",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Add Travel Allowance",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Expense Report",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Audit Trail for Detailed Error",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Block Expense Report from Changes",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approve Expense Report",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approve Expense Report",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approve Expense Report",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approve Expense Report",
+     "application": null,
+     "appRole": "Employee",
+     "businessRole": "Employee",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Retrieve Expense Report Posting Extract",
+     "application": "Concur Integration Setup",
+     "appRole": "Configuration Expert - Business Network Integration",
+     "businessRole": "Configuration Expert",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Travel Expense Processing with SAP Concur (1M1)\n       Overview\n        Cloud-based travel and expense solutions enable users to plan trips and create expense reports. This information is typically transferred to financial systems for posting. Integrate SAP S/4HANA Cloud Public Edition with SAP Concur to export cost objects, import expense reports and cash advances ready for posting, and export posting confirmations. The integration can be performed as a direct connection or through the SAP Cloud Integration service.\n        Based on the additional country/region-specific posting functionality, ensure that the corresponding country/region is supported and has no limitations. For more information, see the release information and restriction note for local versions updated with every release.\n       Key Process Flow\n         Set up the system connection, optionally using middleware\n         Export master data, such as cost object master data\n         Integrate financial posting\n       Business Benefits\n         Process expenses quickly for faster payments\n         Get an end-to-end, timely visibility into spending – from pre-trip plans to final settlement of payments\n         Provide successful financial posting and full process transparency on both sides\n         Save time, optimize resources, and future-proof your investment\n       This scope item is excluded from the default activation.\n       The scope item requires an additional license for integration of SAP S/4HANA Cloud Public Edition with SAP Concur solutions. Ensure that you have a SAP Concur license and that SAP Concur service consultants are assigned to the project to enable all required configurations."
+}

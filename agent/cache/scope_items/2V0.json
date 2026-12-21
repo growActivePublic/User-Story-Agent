@@ -1,0 +1,47 @@
+{
+ "scopeItemId": "2V0",
+ "found": true,
+ "name": "SAP Fiori Analytical Apps for Quality Management (2V0)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "8d61f10b-c502-4fb7-8cf0-fddbec43ef97",
+ "countries": "CL, PT, TW, HU, PL, JP, AE, TR, DK, TH, CA, HK, SA, NO, SG, MX, RO, NZ, CN, ID, AU, KR, MY, RU, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, LU, SE, IN, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, CH, BE, ES, AT, NL, US, DE",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sap-fiori-analytical-apps-for-quality-management-2v0",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/2V0_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/2V0_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [],
+ "description_text": "SAP Fiori Analytical Apps for Quality Management (2V0)\n       Overview\n        This scope item provides overview pages for the quality technician and the quality engineer. The quality engineer overview page displays important information and tasks related to quality inspection management with a focus on usage decisions (for example, inspection lots without usages decisions, or lots that are ready for usage decision), defects (for example, top defective materials, inspection lots with defects), action limits, quality levels, and quality tasks. The quality technician overview page focuses on processing of the inspection lot, executing the quality inspection, and processing of quality tasks. Further apps for the detailed analysis of the past and current quality situation are provided: You can analyze accepted and rejected inspection lots or inspection characteristics with respect to different KPIs and drill down by accounting for additional parameters. Defects and results history can be analyzed to deduce measures to improve the current quality situation.\n       Key Process Flow\n         Provide overviews for quality engineer and quality technician\n         Analyze accepted and rejected lots\n         Analyze skipped and non-skipped lots\n         Analyze inspection lots leveraging inspection lot detailed analytics\n         Analyze inspection characteristics\n         Analyze inspection characteristics leveraging inspection characteristic detailed analytics\n         Manage defects\n         Display results history\n         Display quality level history\n         Manage control charts\n         Manage quality tasks\n       Business Benefits\n         Provide a dashboard of information for quality engineer or quality technician to perform their daily activities smoothly\n         Provide high-level insights for the quality engineer to understand key figures and drill down to act on a variety of inspection-related information\n         Provide tools to analyze the past and current defect situation and inspection results to identify areas for improvement"
+}

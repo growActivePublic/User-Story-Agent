@@ -1,0 +1,2605 @@
+{
+ "scopeItemId": "6AA",
+ "found": true,
+ "name": "From Planning to Fulfillment – Consumer Products (6AA)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "021bcd45-e77b-40f7-b70a-efd9c53210b4",
+ "countries": "PH, SE, IN, LU, KR, MY, AU, CN, ID, NZ, RO, SG, MX, SA, HK, NO, TH, CA, DK, AE, TR, PL, JP, TW, HU, PT, CO, CL, PE, BR, CZ, SK, ZA, IE, IT, FI, FR, GB, BE, CH, AT, ES, NL, DE, US",
+ "integration": null,
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "Update",
+ "documents": [
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-AE",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-AT",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-AU",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-BE",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-BR",
+   "countryName": "Brazil",
+   "country_ID": "BR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-CA",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-CH",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-CL",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-CN",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-CO",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-CZ",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-DE",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-DK",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-ES",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-FI",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-FR",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-GB",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-HK",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-HU",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-ID",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-IE",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-IN",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-IT",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-JP",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-KR",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-LU",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-MX",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-MY",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-NL",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-NO",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-NZ",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-PE",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-PH",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-PL",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-PT",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-RO",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-SA",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-SE",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-SG",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-SK",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-TH",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-TR",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-TW",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-US",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/from-planning-to-fulfillment-consumer-products-6aa-ZA",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/b3c61b5831551bdcfbd95d460e071143",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_AE.docx",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_AT.docx",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_AU.docx",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_BE.docx",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_BR.docx",
+   "countryName": "Brazil",
+   "country_ID": "BR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_CA.docx",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_CH.docx",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_CL.docx",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_CN.docx",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_CO.docx",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_CZ.docx",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_DE.docx",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_DK.docx",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_ES.docx",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_FI.docx",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_FR.docx",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_GB.docx",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_HK.docx",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_HU.docx",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_ID.docx",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_IE.docx",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_IN.docx",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_IT.docx",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_JP.docx",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_KR.docx",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_LU.docx",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_MX.docx",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_MY.docx",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_NL.docx",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_NO.docx",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_NZ.docx",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_PE.docx",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_PH.docx",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_PL.docx",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_PT.docx",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_RO.docx",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_SA.docx",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_SE.docx",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_SG.docx",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_SK.docx",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_TH.docx",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_TR.docx",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_TW.docx",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_US.docx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_ZA.docx",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_AE.xlsx",
+   "countryName": "United Arab Emirates",
+   "country_ID": "AE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_AT.xlsx",
+   "countryName": "Austria",
+   "country_ID": "AT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_AU.xlsx",
+   "countryName": "Australia",
+   "country_ID": "AU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_BE.xlsx",
+   "countryName": "Belgium",
+   "country_ID": "BE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_BR.xlsx",
+   "countryName": "Brazil",
+   "country_ID": "BR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_CA.xlsx",
+   "countryName": "Canada",
+   "country_ID": "CA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_CH.xlsx",
+   "countryName": "Switzerland",
+   "country_ID": "CH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_CL.xlsx",
+   "countryName": "Chile",
+   "country_ID": "CL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_CN.xlsx",
+   "countryName": "China",
+   "country_ID": "CN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_CO.xlsx",
+   "countryName": "Colombia",
+   "country_ID": "CO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_CZ.xlsx",
+   "countryName": "Czechia",
+   "country_ID": "CZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_DE.xlsx",
+   "countryName": "Germany",
+   "country_ID": "DE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_DK.xlsx",
+   "countryName": "Denmark",
+   "country_ID": "DK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_ES.xlsx",
+   "countryName": "Spain",
+   "country_ID": "ES",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_FI.xlsx",
+   "countryName": "Finland",
+   "country_ID": "FI",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_FR.xlsx",
+   "countryName": "France",
+   "country_ID": "FR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_GB.xlsx",
+   "countryName": "United Kingdom",
+   "country_ID": "GB",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_HK.xlsx",
+   "countryName": "Hong Kong",
+   "country_ID": "HK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_HU.xlsx",
+   "countryName": "Hungary",
+   "country_ID": "HU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_ID.xlsx",
+   "countryName": "Indonesia",
+   "country_ID": "ID",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_IE.xlsx",
+   "countryName": "Ireland",
+   "country_ID": "IE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_IN.xlsx",
+   "countryName": "India",
+   "country_ID": "IN",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_IT.xlsx",
+   "countryName": "Italy",
+   "country_ID": "IT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_JP.xlsx",
+   "countryName": "Japan",
+   "country_ID": "JP",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_KR.xlsx",
+   "countryName": "South Korea",
+   "country_ID": "KR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_LU.xlsx",
+   "countryName": "Luxembourg",
+   "country_ID": "LU",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_MX.xlsx",
+   "countryName": "Mexico",
+   "country_ID": "MX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_MY.xlsx",
+   "countryName": "Malaysia",
+   "country_ID": "MY",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_NL.xlsx",
+   "countryName": "Netherlands",
+   "country_ID": "NL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_NO.xlsx",
+   "countryName": "Norway",
+   "country_ID": "NO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_NZ.xlsx",
+   "countryName": "New Zealand",
+   "country_ID": "NZ",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_PE.xlsx",
+   "countryName": "Peru",
+   "country_ID": "PE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_PH.xlsx",
+   "countryName": "Philippines",
+   "country_ID": "PH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_PL.xlsx",
+   "countryName": "Poland",
+   "country_ID": "PL",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_PT.xlsx",
+   "countryName": "Portugal",
+   "country_ID": "PT",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_RO.xlsx",
+   "countryName": "Romania",
+   "country_ID": "RO",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_SA.xlsx",
+   "countryName": "Saudi Arabia",
+   "country_ID": "SA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_SE.xlsx",
+   "countryName": "Sweden",
+   "country_ID": "SE",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_SG.xlsx",
+   "countryName": "Singapore",
+   "country_ID": "SG",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_SK.xlsx",
+   "countryName": "Slovakia",
+   "country_ID": "SK",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_TH.xlsx",
+   "countryName": "Thailand",
+   "country_ID": "TH",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_TR.xlsx",
+   "countryName": "Türkiye",
+   "country_ID": "TR",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_TW.xlsx",
+   "countryName": "Taiwan",
+   "country_ID": "TW",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_US.xlsx",
+   "countryName": "United States",
+   "country_ID": "US",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/6AA_S4CLD2608_BPD_EN_ZA.xlsx",
+   "countryName": "South Africa",
+   "country_ID": "ZA",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "3b3421ad-8b36-4eb1-a090-60855d5b10c8",
+   "name": "6AA - 03 b - From Planning to Fulfillment - Procurement without QM - Consumer Products",
+   "activities": [
+    {
+     "name": "Batch Information Cockpit - Top Down and Bottom-Up Analysis",
+     "application": "Batch Information Cockpit",
+     "appRole": "Master Data Specialist - Batch Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Option 2: Create Purchase Requisition manually",
+     "application": "Manage Purchase Requisitions - Professional",
+     "appRole": "Project Manager - Professional Services",
+     "businessRole": "Project Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approve Purchase Requisition",
+     "application": "My Inbox for Legal Contract",
+     "appRole": "Administrator - Enterprise Contract Management",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Automatic Conversion of Purchase Requisition to Purchase Order",
+     "application": "Schedule Purchasing Jobs - Advanced",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approve Purchase Order",
+     "application": "My Inbox for Legal Contract",
+     "appRole": "Administrator - Enterprise Contract Management",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Goods Receipt",
+     "application": "Post Goods Receipt for Purchasing Document",
+     "appRole": "Inventory Manager",
+     "businessRole": "Inventory Manager",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "30e54eea-bcff-475b-9af9-fb3535edb465",
+   "name": "6AA - 02 - From Planning to Fulfillment - Consumer Products",
+   "activities": [
+    {
+     "name": "Review Work Center Schedules",
+     "application": "Capacity Scheduling Board",
+     "appRole": "Production Planner",
+     "businessRole": "Production Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Capacity Situation",
+     "application": "Manage Work Center Capacity",
+     "appRole": "Production Planner",
+     "businessRole": "Production Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule pMRP Simulation Creation",
+     "application": "Schedule pMRP Simulation Creation",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Production Scheduling",
+     "application": "Capacity Scheduling Table",
+     "appRole": "Production Planner",
+     "businessRole": "Production Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Planned Independent Requirements",
+     "application": "Maintain PIRs",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Capacity Situation",
+     "application": "Manage Work Center Capacity",
+     "appRole": "Production Planner",
+     "businessRole": "Production Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Apply Changes to Available Capacity",
+     "application": "Manage Work Center Capacity",
+     "appRole": "Production Planner",
+     "businessRole": "Production Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Planned Independent Requirements by Upload File",
+     "application": "Maintain PIRs",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Process pMRP Simulations",
+     "application": "Process pMRP Simulations",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Material Requirements Planning",
+     "application": "Schedule MRP Runs",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "1fac228d-2c35-47c7-8812-3dcb3b6c45ad",
+   "name": "6AA - 08 - From Planning to Fulfillment - Consumer Products",
+   "activities": [
+    {
+     "name": "Reject Sales Order",
+     "application": "Manage Sales Orders",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Sales Order",
+     "application": "Manage Sales Orders",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Goods Issue",
+     "application": "Run Outbound Process - Deliveries",
+     "appRole": "Warehouse Clerk (EWM)",
+     "businessRole": "Warehouse Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Delivery",
+     "application": "Create Outbound Deliveries",
+     "appRole": "Shipping Specialist",
+     "businessRole": "Shipping Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Proof of Delivery",
+     "application": "Deliveries Worklist - Proof of Delivery",
+     "appRole": "Shipping Specialist",
+     "businessRole": "Shipping Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Account Receivable (J59)",
+     "application": "Accounts Receivable Overview",
+     "appRole": "Accounts Receivable Accountant",
+     "businessRole": "Accounts Receivable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Picking",
+     "application": "Outbound Deliveries for Picking",
+     "appRole": "Shipping Specialist",
+     "businessRole": "Shipping Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Batches (Optional)",
+     "application": "Change Outbound Delivery",
+     "appRole": "Retail Store Associate",
+     "businessRole": "Retail Store Associate",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Advance ATP         (1JW)             (Optional)",
+     "application": "Manage Sales Orders",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Release Sales Order",
+     "application": "Manage Sales Orders",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Billing Document",
+     "application": "Create Billing Documents",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Sales Order",
+     "application": "Manage Sales Orders",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Sales Order Fulfillment Monitoring (BKK) (Optional)",
+     "application": "Sales Order Fulfillment Issues (Version 2)",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Invoice List",
+     "application": "Manage Invoice Lists",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "58f7c159-a92a-4db5-99cd-a03e667de1f3",
+   "name": "6AA - 06 - From Planning to Fulfillment - Consumer Products",
+   "activities": [
+    {
+     "name": "Batch Information Cockpit - Top Down and Bottom-Up Analysis",
+     "application": "Batch Information Cockpit",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Material Stock after Usage Decision",
+     "application": "Stock - Single Material",
+     "appRole": "Warehouse Clerk",
+     "businessRole": "Warehouse Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create and Release Production Order",
+     "application": "Manage Production Orders",
+     "appRole": "Production Planner",
+     "businessRole": "Production Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Option 1: Goods Issue of Batch-Managed Components via Pick List",
+     "application": "Pick Components for Production Orders",
+     "appRole": "Production Operator - Discrete Manufacturing",
+     "businessRole": "Production Operator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Scrap Report (Optional)",
+     "application": "Material Scrap",
+     "appRole": "Production Operator - Discrete Manufacturing",
+     "businessRole": "Production Operator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Option 2: Manual Goods Issue (Instead of Picking List)",
+     "application": "Post Goods Movement",
+     "appRole": "Warehouse Clerk",
+     "businessRole": "Warehouse Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Material Stock before Quality Inspection",
+     "application": "Stock - Single Material",
+     "appRole": "Warehouse Clerk",
+     "businessRole": "Warehouse Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Confirm Production Order and Post Goods Receipt",
+     "application": "Confirm Production Order",
+     "appRole": "Production Operator - Discrete Manufacturing",
+     "businessRole": "Production Operator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Quality Technician Overview (Optional)",
+     "application": "Quality Technician Overview",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Open Inspection Lot",
+     "application": "Manage Inspection Lots",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Quality Engineer Overview (Optional)",
+     "application": "Quality Engineer Overview",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Make Usage Decision",
+     "application": "Manage Usage Decisions",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Production Order (Optional)",
+     "application": "Manage Production Orders",
+     "appRole": "Production Supervisor - Discrete Manufacturing",
+     "businessRole": "Production Supervisor",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Inspection Plan for Inspection Characteristics",
+     "application": "Display Inspection Plan",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Record Inspection Results (Hierarchical Worklist)",
+     "application": "Record Inspection Results",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "da6f6b9a-e856-4c85-9d23-6858f3ab1f19",
+   "name": "6AA - 09 - From Planning to Fulfillment - Consumer Products",
+   "activities": [
+    {
+     "name": "Generate Return Delivery",
+     "application": "Manage Customer Returns",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Generate Credit memo request",
+     "application": "Create Billing Documents",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Material Inspection",
+     "application": "Enter Inspection Results - From Warehouse",
+     "appRole": "Receiving Specialist",
+     "businessRole": "Receiving Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Credit Memo",
+     "application": "Create Billing Documents",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Determine Refund",
+     "application": "Manage Customer Returns - Version 2",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Return Order",
+     "application": "Manage Customer Returns",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Picking",
+     "application": "Outbound Deliveries for Picking",
+     "appRole": "Shipping Specialist",
+     "businessRole": "Shipping Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Generate Credit Memo",
+     "application": "Create Billing Documents",
+     "appRole": "Billing Clerk",
+     "businessRole": "Billing Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Goods Receipt",
+     "application": "Post Goods Receipt for Purchasing Document",
+     "appRole": "Inventory Manager",
+     "businessRole": "Inventory Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Return Overview",
+     "application": "Manage Customer Returns",
+     "appRole": "Internal Sales Representative",
+     "businessRole": "Internal Sales Representative",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "36322fb5-5957-4b4b-b056-6918a501c983",
+   "name": "6AA - 07 - From Planning to Fulfillment - Consumer Products",
+   "activities": [
+    {
+     "name": "Batch Information Cockpit - Top Down and Bottom-Up Analysis",
+     "application": "Batch Information Cockpit",
+     "appRole": "Master Data Specialist - Batch Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Record Inspection Results",
+     "application": "Record Inspection Results",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Transfer Components to the Subcontractor",
+     "application": "Subcontracting Cockpit",
+     "appRole": "Inventory Manager",
+     "businessRole": "Inventory Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create inbound delivery for Subcontracting Purchase Order (Optional)",
+     "application": "Create Inbound Delivery",
+     "appRole": "Receiving Specialist",
+     "businessRole": "Receiving Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Convert Planned Order to Purchase Requisition",
+     "application": "Convert Planned Orders - to Purchase Requisitions",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Monitor Subcontracting Documents (Optional)",
+     "application": "Monitor Subcontracting Documents",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Evaluate Stock/Requirements Situation and Prepare Planned Order for Subcontracting",
+     "application": "Monitor Stock / Requirements List",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Receive Goods from Subcontracting Purchase Order with Inbound Delivery",
+     "application": "Change Inbound Delivery",
+     "appRole": "Receiving Specialist",
+     "businessRole": "Receiving Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Purchase Order manually with inbound delivery",
+     "application": "Create Purchase Order - Advanced",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Evaluate Stock/Requirements Situation (Optional)",
+     "application": "Monitor Material Coverage - Net and Individual Segments (Version 2)",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Material Stock Before Quality Inspection (Optional)",
+     "application": "Stock - Single Material",
+     "appRole": "Allocator (Retail)",
+     "businessRole": "Allocator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Receive Goods from Subcontracting Purchase Order",
+     "application": "Post Goods Movement",
+     "appRole": "Inventory Manager",
+     "businessRole": "Inventory Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Quality Technician Overview (Optional)",
+     "application": "Quality Technician Overview",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approve Purchase Orders (Optional)",
+     "application": "My Inbox",
+     "appRole": "Administrator - Enterprise Contract Management",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Inspection Plan for Inspection Characteristics (Optional)",
+     "application": "Manage Inspection Plans",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Purchase Order manually",
+     "application": "Create Purchase Order - Advanced",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Supplier Invoice (Optional)",
+     "application": "Supplier Invoices List (Version 2)",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Quality Engineer Overview (Optional)",
+     "application": "Quality Engineer Overview",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Material Requirements Planning at Plant Level (Optional)",
+     "application": "Schedule MRP Runs",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Make Usage Decision",
+     "application": "Manage Usage Decisions",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Supplier Invoice",
+     "application": "Create Supplier Invoice - Advanced",
+     "appRole": "Accounts Payable Accountant",
+     "businessRole": "Accounts Payable Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Convert Purchase Requisition to Purchase Order",
+     "application": "Process Purchase Requisitions",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Open Inspection Lots (optional)",
+     "application": "Manage Inspection Lots",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Material Stock after Quality Inspection (Optional)",
+     "application": "Stock - Single Material",
+     "appRole": "Allocator (Retail)",
+     "businessRole": "Allocator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Evaluate Stock / Requirements Situation",
+     "application": "Monitor Stock / Requirements List",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Evaluate Stock / Requirements Situation",
+     "application": "Monitor Stock / Requirements List",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Batch Transfer Posting",
+     "application": "Post Goods Movement",
+     "appRole": "Inventory Manager",
+     "businessRole": "Inventory Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Batch Traceability",
+     "application": "Batch Information Cockpit",
+     "appRole": "Master Data Specialist - Batch Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "ffc91021-4334-4fcd-8bd5-5eddd9ab513b",
+   "name": "6AA - 01 - From Planning to Fulfillment - Consumer Products",
+   "activities": []
+  },
+  {
+   "diagramId": "c035b856-1c5e-4d31-9b2f-3847443b0164",
+   "name": "6AA - 04 - From Planning to Fulfillment - Consumer Products",
+   "activities": [
+    {
+     "name": "Record Inspection Results",
+     "application": "Record Inspection Results",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Record Inspection Results",
+     "application": "Record Inspection Results",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Release Production Order",
+     "application": "Manage Production Orders",
+     "appRole": "Production Supervisor - Discrete Manufacturing",
+     "businessRole": "Production Supervisor",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Convert Planned Orders to Production Orders",
+     "application": "Manage Material Coverage (Version 2)",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Material Stock after Usage Decision",
+     "application": "Stock - Single Material",
+     "appRole": "Allocator (Retail)",
+     "businessRole": "Allocator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Goods Receipt for Production Order",
+     "application": "Post Goods Receipt for Production Order",
+     "appRole": "Warehouse Clerk",
+     "businessRole": "Warehouse Clerk",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Confirm Production for Operation Roasting",
+     "application": "Confirm Production Operation",
+     "appRole": "Production Operator - Discrete Manufacturing",
+     "businessRole": "Production Operator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Material Availability Status for Production Orders",
+     "application": "Manage Production Orders",
+     "appRole": "Production Supervisor - Discrete Manufacturing",
+     "businessRole": "Production Supervisor",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Material Stock before Usage Decision",
+     "application": "Stock - Single Material",
+     "appRole": "Allocator (Retail)",
+     "businessRole": "Allocator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Routing for Inspection Characteristics",
+     "application": "Display Routing",
+     "appRole": "Development Manager - Discrete Industries",
+     "businessRole": "Development Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Inspection Result History (Optional)",
+     "application": "Results History",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Quality Inspection Lots after Release of Production Order",
+     "application": "Manage Inspection Lots",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Quality Technician Overview (Optional)",
+     "application": "Quality Technician Overview",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Quality Technician Overview (Optional)",
+     "application": "Quality Technician Overview",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Inspection Lot after Goods Receipt",
+     "application": "Monitor Material Coverage - Net and Individual Segments (Version 2)",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Open Inspection Lot",
+     "application": "Manage Inspection Lots",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Open Inspection Lot",
+     "application": "Manage Inspection Lots",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Quality Inspection with Inspection Points (Operation 0010 Roasting)",
+     "application": "Record Results for Inspection Points",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Monitor Order Progress (Optional)",
+     "application": "Manage Production Orders",
+     "appRole": "Production Supervisor - Discrete Manufacturing",
+     "businessRole": "Production Supervisor",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Quality Engineer Overview (Optional)",
+     "application": "Quality Engineer Overview",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Quality Engineer Overview (Optional)",
+     "application": "Quality Engineer Overview",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Make Usage Decision",
+     "application": "Manage Usage Decisions",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Make Usage Decision",
+     "application": "Manage Usage Decisions",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Inspection Plan for Inspection Characteristics",
+     "application": "Display Inspection Plan",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Evaluate Stock / Requirements Situation",
+     "application": "Monitor Stock / Requirements List",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Confirm Production incl. Component Backflush for Operation Packaging",
+     "application": "Confirm Production Operation",
+     "appRole": "Production Operator - Discrete Manufacturing",
+     "businessRole": "Production Operator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Evaluate Stock/Requirements Situation after Goods Receipt for Production Order",
+     "application": "Monitor Material Coverage - Net and Individual Segments (Version 2)",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Record Inspection Results (Hierarchical Worklist)",
+     "application": "Record Inspection Results",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Goods Issue of Batch-managed Raw Materials via Pick-List",
+     "application": "Pick Components for Production Orders",
+     "appRole": "Production Operator - Discrete Manufacturing",
+     "businessRole": "Production Operator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Material Staging",
+     "application": "Stage Materials for Production",
+     "appRole": "Production Operator - Discrete Manufacturing",
+     "businessRole": "Production Operator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Confirm Production for Operation Cooling",
+     "application": "Confirm Production Operation",
+     "appRole": "Production Operator - Discrete Manufacturing",
+     "businessRole": "Production Operator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Inspection Results History (optional)",
+     "application": "Results History",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Inspection Results History (optional)",
+     "application": "Results History",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "f7ffdd9f-a1bf-4503-b693-3580763d55cf",
+   "name": "6AA - 03 a - From Planning to Fulfillment - Procurement with QM - Consumer Products",
+   "activities": [
+    {
+     "name": "Record Inspection Results",
+     "application": "Record Inspection Results",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Record Inspection Results",
+     "application": "Record Inspection Results",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Option 2: Create Purchase Requisition manually",
+     "application": "Manage Purchase Requisitions - Professional",
+     "appRole": "Project Manager - Professional Services",
+     "businessRole": "Project Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Quality Info Record (Optional)",
+     "application": "Manage Quality Info Records",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Change Inspection Lot and Assign Batch",
+     "application": "Manage Inspection Lots",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Inspection Lot",
+     "application": "Manage Inspection Lots",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Material Stock Before Quality Inspection (Optional)",
+     "application": "Stock - Single Material",
+     "appRole": "Allocator (Retail)",
+     "businessRole": "Allocator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Quality Technician Overview (Optional)",
+     "application": "Quality Technician Overview",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Quality Technician Overview (Optional)",
+     "application": "Quality Technician Overview",
+     "appRole": "Quality Technician",
+     "businessRole": "Quality Technician",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Preview Goods Receipt Slip and Label (Optional)",
+     "application": "Material Documents Overview",
+     "appRole": "Inventory Manager",
+     "businessRole": "Inventory Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Inspection Plan for Inspection Characteristics (Optional)",
+     "application": "Display Inspection Plan",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Inspection Plan for Inspection Characteristics (Optional)",
+     "application": "Manage Inspection Plans",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Option 1: Convert Purchase Requisitions to Purchase Orders",
+     "application": "Process Purchase Requisitions ( Version 2 )",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Change Purchase Order (Optional)",
+     "application": "Manage Purchase Orders (Version 2)",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Preview Purchase Order (Optional)",
+     "application": "Manage Purchase Orders (Version 2)",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Quality Engineer Overview (Optional)",
+     "application": "Quality Engineer Overview",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Make Usage Decision",
+     "application": "Manage Usage Decisions",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Make Usage Decision",
+     "application": "Manage Usage Decisions",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Review Quality Settings in Material Master (Optional)",
+     "application": "Display Material",
+     "appRole": "Administrator - International Trade",
+     "businessRole": "Administrator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Open Inspection Lots (optional)",
+     "application": "Manage Inspection Lots",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Material Stock after Quality Inspection (Optional)",
+     "application": "Stock - Single Material",
+     "appRole": "Allocator (Retail)",
+     "businessRole": "Allocator",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Monitor Purchase Order Items (Optional)",
+     "application": "Monitor Purchase Order Items",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Quality Engnieer Overview (Optional)",
+     "application": "Quality Engineer Overview",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Goods Receipt Details (Optional)",
+     "application": "Material Documents Overview",
+     "appRole": "Inventory Manager",
+     "businessRole": "Inventory Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Post Goods Receipt",
+     "application": "Post Goods Receipt for Purchasing Document",
+     "appRole": "Inventory Manager",
+     "businessRole": "Inventory Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Mass Changes to Purchase Orders (Optional)",
+     "application": "Mass Changes to Purchase Orders",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Option 2: Create Purchase Order manually",
+     "application": "Manage Purchase Orders (Version 2)",
+     "appRole": "Purchaser",
+     "businessRole": "Purchaser",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Inspection Results History (optional)",
+     "application": "Results History",
+     "appRole": "Quality Engineer",
+     "businessRole": "Quality Engineer",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "e45f8ecb-24bb-4e4d-9ecd-e2973eef459b",
+   "name": "6AA - 05 - From Planning to Fulfillment - Consumer Products",
+   "activities": [
+    {
+     "name": "Create Initial Material Stock",
+     "application": "Post Goods Movement",
+     "appRole": "Inventory Manager",
+     "businessRole": "Inventory Manager",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Execute Process Steps starting from \"Convert Planned Orders to Production Orders\" to \"Display Material Stock after Usage Decision\"",
+     "application": "Manage Material Coverage (Version 2)",
+     "appRole": "Material Planner - External Procurement",
+     "businessRole": "Material Planner",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "From Planning to Fulfillment – Consumer Products (6AA)\n       Overview\n         The following scope items are incorporated in a scenario that can be executed with the same set of master data for all areas:\n          Production Capacity Evaluation and Leveling – Consumer Products (5OI)\n          Procurement of Production Components – Consumer Products (5W3)\n          Quality Management in Discrete Manufacturing – Consumer Products (5HK)\n          Subcontracting – Consumer Products (5W4)\n          Sell from Stock – Consumer Products (5HL)\n          Advanced Returns Management – Consumer Products (61V)\n         Additional Consumer Products satellite scenarios consume the same master data and use the transactional data of this scenario or have own master data with a similar structure. These scope items are:\n          Supplier Evaluation and Performance Monitoring – Consumer Products (6A6)\n          Product Cost Related Master Data Changes – Consumer Products (61W)\n       Key Process Flow\n         Production Capacity Evaluation and Leveling – Consumer Products\n         Procurement of Production Components – Consumer Products\n         Quality Management in Discrete Manufacturing – Consumer Products\n         Subcontracting – Consumer Products\n         Sell from Stock – Consumer Products\n         Advanced Returns Management – Consumer Products\n       Business Benefits\n         Combine stand-alone Consumer Products scope items in an end-to-end scenario covering the entire value chain (production and capacity planning, component procurement, production with quality management, subcontracting, sale of the produced materials, customer returns processes)"
+}

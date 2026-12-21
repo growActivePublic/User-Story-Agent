@@ -1,0 +1,176 @@
+{
+ "scopeItemId": "1NJ",
+ "found": true,
+ "name": "Responsibility Management (1NJ)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "b38ceb25-d39c-4891-8997-8a582ee97a88",
+ "countries": "JP, TR, AE, DK, TH, CA, HK, SA, NO, SG, MX, RO, NZ, CN, ID, AU, KR, MY, LU, SE, IN, PH, SK, RU, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, TW, HU, PL, CZ, ZA, IE, FI, IT, FR, GB, CH, BE, ES, AT, NL, US, DE",
+ "integration": null,
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1NJ_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/responsibility-management-1nj",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/1c912c48000036fc064078edd9caee7c",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1NJ_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "0bed5515-ad6d-4dea-909c-918643b02239",
+   "name": "1NJ - Responsibility Management",
+   "activities": [
+    {
+     "name": "Log on to the Fiori LaunchPad",
+     "application": "Manage Teams and Responsibilities",
+     "appRole": "Business Process Specialist",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Log on to the Fiori LaunchPad",
+     "application": "Manage Teams and Responsibilities",
+     "appRole": "Business Process Specialist (SolMan)",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Line of Business Scenarios(PLM/LCM etc..)",
+     "application": "Manage Responsibility Rules",
+     "appRole": "Extensibility Specialist",
+     "businessRole": "Extensibility Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Enter the new Member Details/ Copy from the Existing",
+     "application": "Manage Teams and Responsibilities",
+     "appRole": "Business Process Specialist",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Manage Team Hierarchies",
+     "application": "Manage Teams and Responsibilities",
+     "appRole": "Business Process Specialist (SolMan)",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Add a subteam by using yes/no toggle button",
+     "application": null,
+     "appRole": "Business Process Specialist (SolMan)",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Copy from the Existing Team",
+     "application": "Manage Teams and Responsibilities",
+     "appRole": "Business Process Specialist",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Enter the required fields and choose save",
+     "application": null,
+     "appRole": "Business Process Specialist (SolMan)",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Select a team in the list, choose show hierarchy",
+     "application": null,
+     "appRole": "Business Process Specialist (SolMan)",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Select a team in the list and go to the object page",
+     "application": null,
+     "appRole": "Business Process Specialist (SolMan)",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Maintain Teams and Responsibilities",
+     "application": "Manage Teams and Responsibilities",
+     "appRole": "Business Process Specialist",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Select a team, choose manage hierachies",
+     "application": null,
+     "appRole": "Business Process Specialist (SolMan)",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Enter the Team Name and Team Type",
+     "application": "Manage Teams and Responsibilities",
+     "appRole": "Business Process Specialist",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Choose create subteam",
+     "application": null,
+     "appRole": "Business Process Specialist (SolMan)",
+     "businessRole": "Business Process Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Responsibility Management (1NJ)\n       Overview\n        As we move toward an intelligent enterprise, intelligent systems need to determine agents who are automatically notified about events and who are responsible for business processes and objects. It is essential to define and manage these responsibilities, including authorizations for various contexts, and retrieve the correct contacts who can react to tasks and activities. Responsibility Management provides the Teams concept through which you can group responsible members with appropriate definitions for responsibilities. These members are assigned functions that uniquely describe the nature of their work. Functions and responsibility definitions help as a selection criterion for refining agent determination. With this scope item you can configure function, function profile, custom responsibility definitions, and team types for Responsibility Management.\n       Key Process Flow\n         Create a team\n         Maintain hierarchy across teams\n         Create rules\n         Extend context and map rules\n         Create custom context\n         Create custom team category\n       Business Benefits\n         Simplify approval processes for business scenarios that need to determine responsible people in complex organizational structures\n         Enable application scenarios in determining the people responsible for tasks, activities, and business situations\n         Save time and cost of changing an existing organizational structure when adopting dynamic approval processes\n         Achieve task management with teams, roles, rules, and responsibilities"
+}

@@ -1,0 +1,148 @@
+{
+ "scopeItemId": "1N5",
+ "found": true,
+ "name": "Mass Processing for Product (1N5)",
+ "release": "2602",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "17d5f1bb-2e14-44e3-951c-7059a53df599",
+ "countries": "AT, PH, NZ, HK, FI, IN, PT, BR, RU, CO, CL, PE, HR, EG, QA, KW, AR, GR, IL, SI, VN, OM, RS, BG, UA, KZ, US, DE, FR, HU, DK, NO, ID, TR, SA, KR, TW, MX, SK, CZ, PL, TH, GB, NL, SE, RO, MY, SG, CN, IT, IE, AE, BE, JP, CH, CA, AU, ZA, LU, ES",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": "Yes",
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1N5_S4CLD2602_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1N5_S4CLD2602_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "03d8496c-4c48-485a-8c28-f4107e622583",
+   "name": "1N5 - Mass Processing for Product",
+   "activities": [
+    {
+     "name": "Scope Definition",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Activation Errors",
+     "application": "Import Data for Consolidation",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Validation",
+     "application": "Import Data for Consolidation",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Change Errors",
+     "application": null,
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Activation",
+     "application": "Master Data Governance, Mass Processing (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Select table for the changes",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Record Selection",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Add fields to be changed",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Define Includes and Excludes",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Check of Activation Logs",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Single Change of Values",
+     "application": null,
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check number of changes",
+     "application": null,
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Mass Change of values",
+     "application": null,
+     "appRole": "Master Data Specialist - Product Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Mass Processing for Product (1N5)\n       Overview\n        Mass processing for product delivers capabilities to update multiple master data records simultaneously. To update records, select the fields and records to change. Once you enter your changes, the system provides statistics on the changed fields and validates the data. You check the validated data and activate it for use in business transactions. Classification is supported. You can also download active data for mass processing.\n        We also provide a process template that supports automation. This process contains a derivation step in which derivation scenarios are executed.\n       Key Process Flow\n         Define all fields to change\n         Select records subject to change\n         Mass change records by replacing the existing values\n         Validate if the records can be activated in the system based on the customizing\n         Update records in the system\n         Download active data for mass processing (optional)\n       Business Benefits\n         Save time when editing multiple master data records by providing a central mass maintenance functionality\n         Perform the master data maintenance process more efficiently"
+}

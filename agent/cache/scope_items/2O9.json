@@ -1,0 +1,228 @@
+{
+ "scopeItemId": "2O9",
+ "found": true,
+ "name": "Intercompany Process for Sublease Accounting (2O9)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "8c0256db-ea18-49f2-9fa0-8900a40064a6",
+ "countries": "IT, IN, IE, ID, HU, HK, GB, FR, FI, ES, EG, DK, DE, CZ, CN, CL, CH, CA, BR, BG, BE, AU, AT, AR, ZA, VN, US, TW, TR, TH, SK, SG, SE, SA, RU, RO, PT, PL, PH, PE, NZ, NO, NL, MY, MX, LU, KW, KR, JP, AE",
+ "integration": null,
+ "setUpInstructions": "Yes",
+ "license": "Yes",
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/7314af0bd9f56fd7cfb099a63e8be14a",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/2O9_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/2O9_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/intercompany-process-for-sublease-accounting-2o9",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "0aae9de3-e3f7-44be-9197-69e44f0d1d46",
+   "name": "2O9 - Group Ledger IFRS",
+   "activities": [
+    {
+     "name": "Company A (Lessor) and company B (Lessee) agreed to sublet the ret property to company B",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Lease-Out for Sublease Accounting - Parallel Ledger (2SA)",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Lease-Out for Sublease Accounting - Parallel Ledger (2SA)",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Lease-Out for Sublease Accounting - Parallel Ledger (2SA)",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Lease-Out for Sublease Accounting - Parallel Ledger (2SA)",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "4d51843f-a4f8-4f2e-b941-5fe745448c03",
+   "name": "2O9 - Group Ledger US GAAP",
+   "activities": [
+    {
+     "name": "Company A (Lessor) and company B (Lessee) agreed to sublet the ret property to company B",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Company A (Lessor) and company B (Lessee) agreed to sublet the ret property to company B",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Lease-Out for Sublease Accounting - Group Ledger US GAAP (34O)",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Lease-Out for Sublease Accounting - Group Ledger US GAAP (34O)",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Lease-Out for Sublease Accounting - Group Ledger US GAAP (34O)",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Lease-Out for Sublease Accounting - Group Ledger US GAAP (34O)",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Lease-Out for Sublease Accounting - Group Ledger US GAAP (34O)",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "230a97dc-f346-4c51-a231-66926b42b8ed",
+   "name": "2O9 - Local GAAP Ledger",
+   "activities": [
+    {
+     "name": "Company A (Lessor) and company B (Lessee) agreed to sublet the ret property to company B",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Company A (Lessor) and company B (Lessee) agreed to sublet the ret property to company B",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Lease-Out for Sublease Accounting (2SB)",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Lease-Out for Sublease Accounting (2SB)",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Lease-Out for Sublease Accounting (2SB)",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Lease-Out for Sublease Accounting (2SB)",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Lease-Out for Sublease Accounting (2SB)",
+     "application": "Manage Contract",
+     "appRole": "Contract Specialist - Leasing",
+     "businessRole": "Contract Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Intercompany Process for Sublease Accounting (2O9)\n       Overview\n        This scope item allows the company to assign or give certain rights to the sublessee – an affiliate company – that are held under the terms of the own original lease with the landlord.\n        The company handles the sublease contract and related valuation under local GAAP, IFRS or US GAAP.\n       Key Process Flow\n         Create sublease-out contract and add valuation rule\n         Create sublease-in contract and add valuation rule\n         Perform period processing for sublease-out contract and adjustment (optional)\n         Perform period processing for sublease-in contract and adjustment (optional)\n         Terminate sublease-out contract\n         Terminate sublease-in contract\n       Business Benefits\n         Increase the transparency with the sublease transactions between affiliates\n         Allow company to create sublease agreement with affiliate company\n         Perform valuation of sublease contract under local GAAP, IFRS, and US GAAP\n       This scope item is excluded from the default activation.\n       This intercompany-relevant scope item requires additional manual set-up steps. If you request this scope item, see the set-up instructions in the SAP Signavio Process Navigator."
+}

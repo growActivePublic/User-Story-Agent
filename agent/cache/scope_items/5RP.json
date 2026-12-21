@@ -1,0 +1,37 @@
+{
+ "scopeItemId": "5RP",
+ "found": true,
+ "name": "Business Abroad (5RP)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "aa13f36a-aea0-487f-8a34-c219b436be88",
+ "countries": "HK, CA, TH, DK, TR, AE, JP, PL, HU, TW, PT, CL, CO, HR, VN, GR, PE, BR, EG, AR, IL, KW, QA, RS, SI, OM, UA, BG, KZ, RU, DE, US, NL, AT, ES, BE, CH, GB, FR, IT, FI, IE, ZA, CZ, SK, PH, IN, SE, LU, MY, KR, AU, ID, CN, NZ, RO, MX, SG, NO, SA",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "Update",
+ "documents": [
+  {
+   "name": "Registration for Indirect Taxation Abroad (RITA) in 2302 - A Pragmatic Approach",
+   "bomType": "S.1",
+   "url": "https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/registration-for-indirect-taxation-abroad-rita-in-2302-a-pragmatic-approach/ba-p/13561685",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Registration for Indirect Taxation Abroad (RITA)",
+   "bomType": "S.2",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_CLOUD/0fa84c9d9c634132b7c4abb9ffdd8f06/baee0f4d00de4f1693be3f57fd49685a.html",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [],
+ "description_text": "Business Abroad (5RP)\n      Overview\n      Business Abroad (5RP) enables companies to manage VAT and indirect tax obligations in foreign countries and regions where they operate through foreign plants without having a legal entity registered in those localities. The Foreign Plant feature in SAP Central Business Configuration is activated by adding this scope item to your scope, allowing you to designate plants in a country or region different from the company code country or region. Depending on the target locality, certain supporting scenarios for VAT tax calculation and reporting, Intrastat processing, and compliance format preparation may be required alongside this scope item.\n      For a subset of RITA-enabled and foreign plant-enabled countries or regions (you can see the full list of countries where 5RP is available on SAP Help Portal), foreign plants can be used without adding those countries to your scope, provided the associated tax and reporting scenarios are active. For all other RITA-supported countries or regions, the country must be explicitly added to your scope before it can be selected for a foreign plant.\n       Note:\n       We strongly recommend that you review SAP Note 2907372 to understand the business abroad logistics and financial processes related to RITA.\n      Key Process Flow\n       Activate this scope item in SAP Central Business Configuration\n       Define scope for required supporting scenarios (VAT calculation, Intrastat, compliance formats) per target country or region\n       Create foreign plant in the Set Up Organizational Structure app\n       Assign foreign plant to the applicable country or region (distinct from the company code country or region)\n       Configure VAT registration and indirect tax settings for the foreign jurisdiction\n       Execute cross-border logistics involving the foreign plant (depending on locality)\n       Execute financial transactions involving the foreign plant (depending on locality)\n       Generate VAT and Intrastat reports for the foreign country/region\n      Business Benefits\n       Enable companies to operate foreign plants without establishing a separate legal entity in each jurisdiction\n       Fulfill indirect tax registration and reporting obligations in foreign countries or regions directly within SAP S/4HANA Cloud Public Edition\n       Reduce compliance risk by applying country-specific VAT calculation, Intrastat, and statutory reporting scenarios automatically\n       Simplify organizational setup by managing foreign business operations centrally through a single system\n       Support cross-border logistics and financial processes for goods movements involving foreign plants\n      Exclude from Default Activation\n      This scope item is excluded from the default activation.\n      Reason for Excluding from Default Activation\n      Only include the Business Abroad (5RP) scope item manually during initial activation if you intend to add a foreign plant at the start of the project. This scope item isn't required for companies operating exclusively within their company code's country or region."
+}

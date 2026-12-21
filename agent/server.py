@@ -30,6 +30,11 @@ UI_DIST = HERE / "ui" / "dist"
 for d in (WORK, FILES, OUT, CACHE):
     d.mkdir(parents=True, exist_ok=True)
 
+# Kyma: the image ships the Process Navigator extract as a seed; copy it onto the (empty) volume once.
+_SEED = HERE / "cache"
+if DATA and _SEED.is_dir() and not (CACHE / "scope_items").exists():
+    shutil.copytree(_SEED, CACHE, dirs_exist_ok=True)
+
 import uvicorn
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.responses import FileResponse

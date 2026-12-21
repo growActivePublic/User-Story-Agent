@@ -1,0 +1,182 @@
+{
+ "scopeItemId": "40Y",
+ "found": true,
+ "name": "Intercompany Reconciliation Process (40Y)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "fd4b6bf8-8442-4b76-8f1a-19d57efff2eb",
+ "countries": "RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, HU, TW, PL, JP, TR, AE, DK, TH, CA, RU, KZ, BG, UA, OM, SI, BE, CH, ES, AT, NL, US, DE, NO, HK, SA, SG, MX, RO, NZ, CN, ID, AU, KR, MY, LU, SE, IN, PH, SK, CZ, ZA, IE, FI, IT, FR, GB",
+ "integration": null,
+ "setUpInstructions": "Yes",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/40Y_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/intercompany-reconciliation-process-40y",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/49aca346f385b32007a9598706d4630c",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/40Y_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "40931324-b859-405d-a9d8-0455f6d5a7cf",
+   "name": "40Y - Intercompany Reconciliation Process - Consolidation",
+   "activities": [
+    {
+     "name": "Manage Assignments",
+     "application": "Manage Matching Assignments",
+     "appRole": "General Ledger Accountant - Intercompany",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Matching Run Jobs",
+     "application": "Schedule Matching Run Jobs - General",
+     "appRole": "General Ledger Accountant - Intercompany",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Reconciliation Status Overview",
+     "application": "Reconciliation Status Overview and Balances",
+     "appRole": "General Ledger Accountant - Intercompany",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Matching Items",
+     "application": "Display Matching Items",
+     "appRole": "General Ledger Accountant - Intercompany",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Reconciliation Balances Report",
+     "application": "Reconciliation Status Overview and Balances",
+     "appRole": "General Ledger Accountant - Intercompany",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Set global parameters",
+     "application": "Set Global Parameters",
+     "appRole": "Consolidation Specialist",
+     "businessRole": "Consolidation Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Collect non-S/4 entities' data from Data Monitor",
+     "application": null,
+     "appRole": "Consolidation Specialist",
+     "businessRole": "Consolidation Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "93312fb8-ef05-4f52-9124-8d976fde3b25",
+   "name": "40Y - Intercompany Reconciliation Process - Accounting",
+   "activities": [
+    {
+     "name": "Manage Assignments",
+     "application": "Manage Matching Assignments",
+     "appRole": "General Ledger Accountant - Intercompany",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approve adjustment posting by WF (optional)",
+     "application": "My Inbox",
+     "appRole": "General Ledger Accountant - Intercompany",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Schedule Matching Run Jobs",
+     "application": "Schedule Matching Run Jobs - General",
+     "appRole": "General Ledger Accountant - Intercompany",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Reconciliation Status Overview",
+     "application": "Reconciliation Status Overview and Balances",
+     "appRole": "General Ledger Accountant - Intercompany",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Display Matching Items",
+     "application": "Display Matching Items",
+     "appRole": "General Ledger Accountant - Intercompany",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check Reconciliation Balances Report",
+     "application": "Reconciliation Status Overview and Balances",
+     "appRole": "General Ledger Accountant - Intercompany",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Approve the reconciliation results",
+     "application": "Approve Reconciliation Close Requests - Inbox",
+     "appRole": "General Ledger Accountant - Intercompany",
+     "businessRole": "General Ledger Accountant",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "Intercompany Reconciliation Process (40Y)\n       Overview\n        This scope item covers the process of reconciling the accounting documents that describe the accounting transactions within a corporate group in accordance with the predefined matching method. It allows early analysis in the closing process to avoid differences altogether and to reduce the deadline pressure that normally arises during the end of a closing period.\n       Key Process Flow\n         Run matching\n         Check reconciliation status\n         Check reconciliation balance\n       Business Benefits\n         Get real-time reconciliation and error detection\n         Speed up the month-end closing\n         Streamline company to corporate closing integration\n         Save operational costs with automatic processes\n         Get multi-dimensional reconciliation with multi-valuation to support both legal and management-used reconciliation\n       This scope item is excluded from the default activation.\n       This scope item requires additional manual configuration steps. If you request this scope item, see the set-up instructions."
+}

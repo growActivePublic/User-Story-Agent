@@ -1,0 +1,254 @@
+{
+ "scopeItemId": "6U2",
+ "found": true,
+ "name": "PLM System Integration (6U2)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "ed720577-83b6-4034-bc43-8f05babe84d2",
+ "countries": "TR, AE, DK, TH, CA, NO, HK, SA, SG, MX, RO, NZ, CN, ID, AU, MY, KR, LU, SE, IN, PH, SK, CZ, ZA, IE, FI, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, HU, TW, PL, JP, IT, FR, GB, BE, CH, ES, AT, NL, US, DE",
+ "integration": "<ul><li>Integration - SAP to 3rd Party</li></ul>",
+ "setUpInstructions": "Yes",
+ "license": "Yes",
+ "changeCategory": "Update",
+ "documents": [
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/0c6a01312a7f3f336f509fc2c25a4631",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "7f31c583-fc9e-4398-a06c-d8388ceea5de",
+   "name": "6U2 - NPDI - Product Engineering",
+   "activities": [
+    {
+     "name": "Complete Change",
+     "application": null,
+     "appRole": "Production Engineer - Discrete Manufacturing (EME)",
+     "businessRole": "Production Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Engineering Data",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create BOM Revison",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Implement Design changes",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Material Master",
+     "application": null,
+     "appRole": "Production Engineer - Discrete Manufacturing (EME)",
+     "businessRole": "Production Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create/Change Engineering BOM",
+     "application": null,
+     "appRole": "Production Engineer - Discrete Manufacturing (EME)",
+     "businessRole": "Production Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Release Engineering Change to SAP",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Change Notice",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Handover Engineering Data to Manufacturing",
+     "application": null,
+     "appRole": "Production Engineer - Discrete Manufacturing (EME)",
+     "businessRole": "Production Engineer",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "52d3fa66-9a35-49d8-9a5c-17e13ac71d86",
+   "name": "6U2 - Formal Change",
+   "activities": [
+    {
+     "name": "Release Changes to SAP",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update Material",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Change Notice",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Revise existing data / correct minor error",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Update Document",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "92eb3ca6-7d3a-462c-b86c-c2f863b9b83e",
+   "name": "6U2 - NPDI - Product and Manufacturing Engineering",
+   "activities": [
+    {
+     "name": "Create Plant Specific BOM",
+     "application": null,
+     "appRole": "Production Engineer - Discrete Manufacturing (EME)",
+     "businessRole": "Production Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Complete Change",
+     "application": null,
+     "appRole": "Production Engineer - Discrete Manufacturing (EME)",
+     "businessRole": "Production Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Engineering Data",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Assign Part and workarea to operation",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Release Manufacturing Change Notice to SAP",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Routing",
+     "application": null,
+     "appRole": "Production Engineer - Discrete Manufacturing (EME)",
+     "businessRole": "Production Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Implement Design changes",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Material Master",
+     "application": null,
+     "appRole": "Production Engineer - Discrete Manufacturing (EME)",
+     "businessRole": "Production Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Tool assignment",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create BOM revision",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Change Notice",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Create Production Operation List",
+     "application": null,
+     "appRole": "Design Engineer",
+     "businessRole": "Design Engineer",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  }
+ ],
+ "description_text": "PLM System Integration (6U2)\n       Overview\n        PLM system integration for SAP S/4HANA Cloud Public Edition enables seamless, bi-directional integration of product-related data and processes between SAP S/4HANA Cloud Public Edition and an external PLM system. The following PLM systems can be integrated using the PLM system integration add-on:\n         Siemens Teamcenter\n         Dassault 3DEXPERIENCE\n         PTC Windchill\n         Autodesk Vault\n        The integration provides a solid foundation for scenarios centric to product development and manufacturing.\n        It is possible to transfer configurable or non-configurable plant-specific information (material master, bill of material, routing) with or without relationship knowledge into the SAP system.\n        The two systems communicate through a shared meta domain model using REST protocol and JSON for data exchange.\n       Key Process Flow\n        Seamless, bi-directional exchange of information between the external PLM system and SAP S/4HANA Cloud Public Edition whose broad functional scope supports business scenarios such as Make-to-Stock, Make-to-Order, Configure-to-Order. The capabilities address and include among others:\n         Material Management\n         Product Structures\n         Document Management\n         Change Management\n         Variant Configuration\n         Quality Management\n         Production Engineering & Planning\n         Vendor Part Management\n         Customer Order Exchange\n         Data Federation\n         Visualization\n        The meta domain model serves as the central coupling point between the PLM system(s) and SAP S/4HANA Cloud Public Edition.\n       Business Benefits\n         Enables integration of the digital product through a process-oriented architecture based on a state-of-the-art technology stack\n         Uses a shared, extensible meta domain model for cross-application data access\n         Employs a reliable and scalable architecture that supports high performance and efficient operation\n         Preconfigured, harmonized processes provide a ready-to-use solution that can be further customized through extended options\n       This scope item is excluded from default activation.\n       This scope item involves the integration to third-party software. You can request this scope item if you want to integrate an external PLM system."
+}

@@ -1,0 +1,47 @@
+{
+ "scopeItemId": "1JI",
+ "found": true,
+ "name": "Real-Time Reporting and Monitoring for Procurement (1JI)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "8b245ab7-eea3-4b7a-b212-0db6ca70cf45",
+ "countries": "AE, TR, DK, TH, CA, HK, SA, NO, SG, MX, RO, NZ, CN, ID, AU, KR, MY, LU, SE, IN, PH, SK, CZ, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, TW, HU, PL, JP, ZA, IE, FI, IT, FR, GB, CH, BE, ES, AT, NL, US, DE, RU",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/real-time-reporting-and-monitoring-for-procurement-1ji",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1JI_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1JI_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [],
+ "description_text": "Real-Time Reporting and Monitoring for Procurement (1JI)\n       Overview\n        The Procurement Overview Page presents key information and tasks for a purchaser. It displays all relevant information on a single page, using attractive and efficient actionable cards for various content types. The user-friendly experience makes viewing, filtering, and acting upon data simple, faster and smarter – even on mobile devices. Analytical list pages are also provided to monitor purchase contract items, supplier confirmation, and purchase order items.\n        The purchaser views a high-level overview of important information, such as expiring contracts, overdue purchase orders or urgent purchase requisitions as well as an overview of different procurement KPIs. With these KPIs, the purchaser can easily determine the performance of suppliers, monitor non-managed spend or purchasing spend, and quickly discover trends and potential areas of improvement.\n       Key Process Flow\n         Display urgent contracts, overdue purchase order items, urgent purchase requisition items, or open RFQs with impending submission deadlines\n         Navigate quickly to an object page or list app to perform a required action\n         Analyze purchasing spend, non-managed spend, and off-contract spend by supplier or material group\n         Analyze supplier performance based on their operational score in correlation with the corresponding spend\n         Display purchasing spend or supplier performance in line charts for the last 12 months\n         Analyze purchase requisition item types and purchase requisition touch rate for the last 12 months\n         Navigate from the KPI insights to the corresponding smart apps for detailed analysis\n         Filter cards by different business attributes, such as Supplier, Material, Material Group, Purchasing Group, Purchasing Organization, Plant, and so on\n       Business Benefits\n         Provide a dashboard for the purchaser to perform daily activities smoothly and without opening different reports and transactions\n         Provide high-level insights for a purchaser to understand the key numbers and drill down to action\n         Filter by supplier, purchasing group, or material group, for example to show urgent contracts, purchase requisition items, spend, or supplier performance information"
+}

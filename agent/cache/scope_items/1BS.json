@@ -1,0 +1,47 @@
+{
+ "scopeItemId": "1BS",
+ "found": true,
+ "name": "SAP Fiori Analytical Apps for Sales (1BS)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "920c00a7-5382-4470-b975-a447efe034ca",
+ "countries": "IT, GB, FR, CH, BE, AT, NL, ES, US, DE, RU, KZ, DK, TH, CA, HK, SA, NO, MX, SG, RO, NZ, CN, ID, KR, AU, MY, LU, IN, SE, PH, SK, CZ, ZA, IE, FI, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CL, PT, CO, TW, HU, PL, JP, AE, TR",
+ "integration": null,
+ "setUpInstructions": "No",
+ "license": null,
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/sap-fiori-analytical-apps-for-sales-1bs",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1BS_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1BS_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [],
+ "description_text": "SAP Fiori Analytical Apps for Sales (1BS)\n       Overview\n        For sales and distribution scenarios, this scope item provides key information required for a sales manager or internal sales representative about the different stages of a sales order. The analytical apps provided highlights back orders, demand fulfillment, sales order fulfillment and delivery performance in the sales process. An SAP Fiori overview page is also available that provides the different insight to actions about sales quotations, customer returns, sales order fulfillment and more.\n       Key Process Flow\n         Analytical and transactional display of the sales order processes such as sales quotations, sales order fulfillments, customer returns, back orders, demand fulfillment, delivery performance and so on\n         Filter KPIs for the different business attributes, such as sales organization, sales document type, sold-to-party and so on\n         Navigate from KPI insights to the corresponding smart apps for detailed analysis\n         Share high-level process KPIs and other high-level process information with the people responsible for process execution in a sales organization\n       Business Benefits\n         Perform daily activities smoothly using a dashboard of information for the internal sales representative or sales manager from the SAP Fiori Overview Pages\n         View delivery performance and sales order fulfillment as a mix of the table and chart visuals on the sales order process in the Analytical List Pages\n         Understand the key numbers with high-level insights for the sales manager to drill down to action\n         Provide status of the sales orders, sales quotations, back orders, unconfirmed orders and more\n         View a strategic and operational overview for the end-to-end sales order processes"
+}

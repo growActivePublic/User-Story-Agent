@@ -1,0 +1,191 @@
+{
+ "scopeItemId": "1N7",
+ "found": true,
+ "name": "Central Governance for Business Partner (1N7)",
+ "release": "2608",
+ "scenario": "SAP Best Practices for SAP S/4HANA Cloud Public Edition",
+ "solutionProcessId": "2781e2e2-35e2-47a3-955f-d91d2c7d70c0",
+ "countries": "DK, TH, CA, NO, HK, SA, SG, MX, RO, NZ, CN, ID, AU, KR, MY, LU, SE, IN, PH, SK, CZ, ZA, IE, FI, IT, FR, GB, BE, CH, ES, RU, KZ, BG, UA, OM, SI, RS, QA, KW, IL, AR, EG, BR, PE, GR, VN, HR, CO, CL, PT, HU, TW, PL, JP, TR, AE, AT, NL, US, DE",
+ "integration": null,
+ "setUpInstructions": "Yes",
+ "license": "Yes",
+ "changeCategory": "No Change",
+ "documents": [
+  {
+   "name": "Test script (SAP Cloud ALM)",
+   "bomType": "BOM.169",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1N7_S4CLD2608_BPD_EN_XX.xlsx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script",
+   "bomType": "BOM.115",
+   "url": "https://support.sap.com/content/dam/SAAP/Sol_Pack/S4C/Library/TestScripts/1N7_S4CLD2608_BPD_EN_XX.docx",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Test script (SAP Help Portal)",
+   "bomType": "BOM.175",
+   "url": "https://help.sap.com/docs/s4hana-cloud-best-practices/central-governance-for-business-partner-1n7",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  },
+  {
+   "name": "Set-up instructions",
+   "bomType": "BOM.153",
+   "url": "https://help.sap.com/docs/SAP_S4HANA_BEST_PRACTICES/0c6a01312a7f3f336f501fc2c25a4635",
+   "countryName": "Global",
+   "country_ID": "XX",
+   "accessLevel": "SAPCUSTOMER",
+   "isValid": true,
+   "parent": "scopeItem"
+  }
+ ],
+ "flows": [
+  {
+   "diagramId": "6b7968ba-8d78-4f5b-9864-a093dd953128",
+   "name": "1N7 - Mass Processing for Business Partner (Classic)",
+   "activities": [
+    {
+     "name": "Perform Mass Change of values",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Add fields to be changed",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Check of Activation Logs",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Record Selection",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Activation",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Validation",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Check number of changes",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Define Includes and Excludes",
+     "application": "Manage Mass Maintenance - Business Partners",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Define Includes and Excludes",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Correct Change Errors",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Single Change of Values",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Perform Single Change of Values",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Select table for the changes",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    },
+    {
+     "name": "Scope Definition",
+     "application": "Master Data Governance Consolidation (Version 2)",
+     "appRole": "Master Data Specialist - Business Partner Data",
+     "businessRole": "Master Data Specialist",
+     "lob": null,
+     "businessArea": null
+    }
+   ]
+  },
+  {
+   "diagramId": "8b17f33b-dfa3-43a4-bf8a-9ff7eb98ebd8",
+   "name": "1N7 - Manage Inbound Processes Business Partners (Cloud-Ready)",
+   "activities": []
+  },
+  {
+   "diagramId": "52523f80-be79-4c96-a228-5fcd1952148b",
+   "name": "1N7 - Create Change Business Partner Central Governance (Cloud-Ready) ",
+   "activities": []
+  },
+  {
+   "diagramId": "08b085b6-06a3-427d-833a-7921435f8e5f",
+   "name": "1N7 - Manage Governance Process Business Partner (Cloud-Ready)",
+   "activities": []
+  }
+ ],
+ "description_text": "Central Governance for Business Partner (1N7)\n       Overview\n        This scope item provides comprehensive capabilities for managing business partner data within the SAP S/4HANA Cloud Public Edition system. It supports both single and mass processing scenarios. Users can create new Business Partners or modify existing ones individually using the Manage Business Partners Central Governance app. For broader updates, the Manage Governance Processes Central Governance app enables mass processing, allowing changes to be applied across multiple Business Partners. Additionally, automated mass processing includes a derivation step that streamlines governance workflows. The scope item also facilitates inbound processing by enabling the system to integrate replicated Business Partner data and relationships through SOAP-based services.\n       Key Process Flow\n         Cloud-Ready Processes\n         Single Request for Create / Change Business Partners\n           Create or change Business Partners\n           Maintain Business Partner data\n           Validate if the records can be activated in the system\n           Activate the Business Partner\n         Mass Request for Business Partners\n           Define Selection\n           Edit Business Partner data using Single record or Mass record level\n           Validate if the records can be activated in the system\n           Activate the Business Partner\n         Inbound Process for Business Partner\n           Create inbound processes for the incoming replicated business partner or relationship\n           Perform and complete the process automatically\n           Verify the activated Business Partner\n       Business Benefits\n         Save time when editing multiple master data records by providing a central mass maintenance functionality\n         Perform the master data maintenance process more efficiently"
+}
