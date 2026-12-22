@@ -20,7 +20,7 @@ data:
     }
   destinations: |
     [
-      { "name": "user-story-agent", "url": "http://user-story-agent.s4pc.svc.cluster.local:8000", "timeout": 900000 }
+      { "name": "user-story-agent", "url": "http://user-story-agent.s4pc.svc.cluster.local:8000", "timeout": 900000, "forwardAuthToken": true }
     ]
 ---
 # One XSUAA instance for the whole approuter. Same pattern as ricefw-builder-xsuaa / platform-admin-xsuaa.

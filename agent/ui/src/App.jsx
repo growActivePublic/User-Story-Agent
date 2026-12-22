@@ -58,6 +58,53 @@ function Slot({ slot, info, accept, onChange, setError, hint }) {
   );
 }
 
+const num = (n) => (n ?? 0).toLocaleString();
+const mmss = (s) => (s == null ? '–' : s >= 60 ? `${Math.floor(s / 60)} min ${Math.round(s % 60)} s` : `${Math.round(s)} s`);
+const th = { textAlign: 'left', padding: '6px 10px', borderBottom: '2px solid #d9d9d9', whiteSpace: 'nowrap', color: '#6a6d70', fontWeight: 600 };
+const td = { padding: '6px 10px', borderBottom: '1px solid #eee', whiteSpace: 'nowrap' };
+
+function AuditLog({ refreshKey }) {
+  const [rows, setRows] = useState(null);
+  const [err, setErr] = useState('');
+  const load = useCallback(() => api('/audit').then((d) => { setRows(d.rows); setErr(''); }).catch((e) => setErr(e.message)), []);
+  useEffect(() => { load(); }, [load, refreshKey]);
+  const tokens = (rows || []).reduce((a, r) => a + (r.total_tokens || 0), 0);
+  return (
+    <Section title="Audit log" subtitle={rows ? `${rows.length} runs · ${num(tokens)} tokens in total` : 'Every generation: who, when, which model, tokens used'}>
+      <FlexBox alignItems="Center" style={{ gap: '0.5rem', marginBottom: 8 }}>
+        <Button icon="refresh" onClick={load}>Refresh</Button>
+        <Button icon="download" onClick={() => (window.location.href = 'api/audit.csv')}>Download CSV</Button>
+      </FlexBox>
+      {err && <MessageStrip hideCloseButton design="Negative">{err}</MessageStrip>}
+      {rows && rows.length === 0 && <Text style={grey}>No runs yet.</Text>}
+      {rows && rows.length > 0 && (
+        <div style={{ overflowX: 'auto', maxHeight: 360, overflowY: 'auto' }}>
+          <table style={{ borderCollapse: 'collapse', width: '100%', fontFamily: 'var(--sapFontFamily)', fontSize: 'var(--sapFontSize)' }}>
+            <thead><tr style={{ position: 'sticky', top: 0, background: 'var(--sapBaseColor, #fff)' }}>
+              {['Time', 'User', 'Model', 'Input tokens', 'Output tokens', 'Total tokens', 'Duration', 'Status'].map((h, i) => <th key={h} style={{ ...th, textAlign: i >= 3 && i <= 5 ? 'right' : 'left' }}>{h}</th>)}
+            </tr></thead>
+            <tbody>
+              {rows.map((r) => (
+                <tr key={r.id} title={`Scope items: ${r.scope_items || '–'}\nCountries: ${r.countries || '–'}\nLLM calls: ${r.llm_calls}${r.output_file ? '\nFile: ' + r.output_file : ''}${r.error ? '\nError: ' + r.error : ''}`}>
+                  <td style={td}>{new Date(r.started_at).toLocaleString()}</td>
+                  <td style={td}>{r.user_name}{r.user_email && r.user_email !== r.user_name ? ` (${r.user_email})` : ''}</td>
+                  <td style={td}>{r.model || (r.used_llm ? '–' : 'none (template wording)')}</td>
+                  <td style={{ ...td, textAlign: 'right' }}>{num(r.input_tokens)}</td>
+                  <td style={{ ...td, textAlign: 'right' }}>{num(r.output_tokens)}</td>
+                  <td style={{ ...td, textAlign: 'right' }}>{num(r.total_tokens)}</td>
+                  <td style={td}>{mmss(r.duration_s)}</td>
+                  <td style={{ ...td, color: r.status === 'done' ? '#107e3e' : r.status === 'running' ? '#0a6ed1' : '#bb0000' }}>{r.status}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      <Text style={{ ...grey, display: 'block', marginTop: 6 }}>Hover a row for scope items, countries, number of model calls and any error.</Text>
+    </Section>
+  );
+}
+
 export default function App() {
   const [st, setSt] = useState(null);
   const [error, setError] = useState('');
@@ -244,6 +291,8 @@ export default function App() {
             </div>
           )}
         </Section>
+
+        <AuditLog refreshKey={job.state} />
       </FlexBox>
     </Page>
   );

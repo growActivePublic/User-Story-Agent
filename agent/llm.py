@@ -10,6 +10,7 @@ import os
 import re
 import subprocess
 import sys
+import threading
 import time
 import urllib.parse
 import urllib.error
@@ -42,6 +43,46 @@ _load_key_file()
 AICORE = bool(os.environ.get("AICORE_CLIENT_ID") and os.environ.get("AICORE_BASE_URL"))
 _tok = {"v": None, "exp": 0.0}
 SYSTEM = "You are a precise SAP S/4HANA implementation assistant. Output only what is asked, with no preamble."
+
+# ---- Token/model accounting for the audit log. One generation runs at a time, so a process-wide counter is enough:
+# the server calls usage_reset() when a run starts and usage_snapshot() when it ends.
+_ulock = threading.Lock()
+_usage = {"input_tokens": 0, "output_tokens": 0, "calls": 0, "models": {}}
+
+
+def usage_reset() -> None:
+    with _ulock:
+        _usage.update(input_tokens=0, output_tokens=0, calls=0, models={})
+
+
+def _record(model: str | None, inp: int, out: int) -> None:
+    with _ulock:
+        _usage["input_tokens"] += int(inp or 0)
+        _usage["output_tokens"] += int(out or 0)
+        _usage["calls"] += 1
+        if model:
+            _usage["models"][model] = _usage["models"].get(model, 0) + 1
+
+
+def usage_snapshot() -> dict:
+    """{'input_tokens','output_tokens','calls','model'} - model = the one(s) actually used, most-used first."""
+    with _ulock:
+        ms = sorted(_usage["models"].items(), key=lambda kv: -kv[1])
+        return dict(input_tokens=_usage["input_tokens"], output_tokens=_usage["output_tokens"], calls=_usage["calls"],
+                    model=", ".join(m for m, _ in ms))
+
+
+_labels = {"t": 0.0, "v": {}}
+
+
+def _aicore_label(dep: str) -> str:
+    """Model name of an AI Core deployment id (cached for 10 min); falls back to the id."""
+    if time.time() - _labels["t"] > 600:
+        try:
+            _labels.update(t=time.time(), v={m["value"]: m["label"] for m in _aicore_models()})
+        except Exception:
+            _labels["t"] = time.time() - 540   # retry in a minute
+    return _labels["v"].get(dep, dep)
 
 
 def _aicore_call(method: str, path: str, body: dict | None = None, timeout: int = 60) -> dict:
@@ -84,6 +125,9 @@ def _aicore_ask(prompt: str, model: str | None, timeout: int) -> str:
     r = _aicore_call("POST", f"/v2/inference/deployments/{dep}/invoke", {
         "anthropic_version": "bedrock-2023-05-31", "max_tokens": int(os.environ.get("AICORE_MAX_TOKENS", 16000)),
         "system": SYSTEM, "messages": [{"role": "user", "content": prompt}]}, timeout)
+    u = r.get("usage") or {}
+    _record(_aicore_label(dep), u.get("input_tokens", 0) + u.get("cache_read_input_tokens", 0) + u.get("cache_creation_input_tokens", 0),
+            u.get("output_tokens", 0))
     return "".join(b.get("text", "") for b in r.get("content", []) if b.get("type") == "text")
 
 
@@ -157,12 +201,17 @@ async def _ask(prompt: str, model: str | None) -> str:
     opts = ClaudeAgentOptions(
         max_turns=1, tools=[], allowed_tools=[], setting_sources=[], model=model,
         system_prompt=SYSTEM)
-    text, err = [], None
+    text, err, used_model = [], None, model
     async for m in query(prompt=prompt, options=opts):
         if isinstance(m, AssistantMessage):
             text += [b.text for b in m.content if isinstance(b, TextBlock)]
-        elif isinstance(m, ResultMessage) and m.is_error:
-            err = getattr(m, "result", None) or "Claude returned an error"
+            used_model = getattr(m, "model", None) or used_model
+        elif isinstance(m, ResultMessage):
+            u = getattr(m, "usage", None) or {}
+            _record(used_model or "default", u.get("input_tokens", 0) + u.get("cache_read_input_tokens", 0)
+                    + u.get("cache_creation_input_tokens", 0), u.get("output_tokens", 0))
+            if m.is_error:
+                err = getattr(m, "result", None) or "Claude returned an error"
     if err and not text:
         raise RuntimeError(err)
     return "".join(text)

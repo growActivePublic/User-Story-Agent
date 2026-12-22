@@ -36,10 +36,11 @@ if DATA and _SEED.is_dir() and not (CACHE / "scope_items").exists():
     shutil.copytree(_SEED, CACHE, dirs_exist_ok=True)
 
 import uvicorn
-from fastapi import FastAPI, File, HTTPException, UploadFile
-from fastapi.responses import FileResponse
+from fastapi import FastAPI, File, HTTPException, Request, UploadFile
+from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 
+import audit
 import build_plan
 import llm
 import scope_detect
@@ -290,19 +291,39 @@ def refresh():
 
 
 # ---------------------------------------------------------------- generate
-def run_job(cfg_run):
+def run_job(cfg_run, audit_id):
     def say(m):
         JOB["message"] = m
+    llm.usage_reset()
     try:
         res = build_plan.generate(cfg_run, say)
         res["file"] = Path(cfg_run["out"]).name
         JOB.update(state="done", message="Done", result=res)
+        _audit_finish(audit_id, "done", output_file=res["file"], used_llm=res.get("used_llm"))
     except Exception as e:
         JOB.update(state="error", message=f"{type(e).__name__}: {e}", result=dict(trace=traceback.format_exc()[-1500:]))
+        _audit_finish(audit_id, "error", error=f"{type(e).__name__}: {e}")
+
+
+def _audit_finish(audit_id, status, **kw):
+    try:   # the audit log must never break a run
+        audit.finish(audit_id, status, llm.usage_snapshot(), **kw)
+    except Exception:
+        traceback.print_exc()
+
+
+@app.get("/api/audit")
+def audit_rows(limit: int = 500):
+    return dict(rows=audit.rows(min(max(limit, 1), 5000)))
+
+
+@app.get("/api/audit.csv")
+def audit_csv():
+    return Response(audit.csv_text(), media_type="text/csv", headers={"Content-Disposition": 'attachment; filename="agent_audit_log.csv"'})
 
 
 @app.post("/api/generate")
-def generate(payload: dict | None = None):
+def generate(request: Request, payload: dict | None = None):
     payload = payload or {}
     cfg = config()
     ids = effective_ids(cfg)
@@ -335,7 +356,12 @@ def generate(payload: dict | None = None):
         if JOB["state"] == "running":
             raise HTTPException(409, "A generation is already running.")
         JOB.update(state="running", message="Starting", result=None)
-    threading.Thread(target=run_job, args=(run,), daemon=True).start()
+    try:
+        audit_id = audit.start(audit.user_from_auth(request.headers.get("authorization")), ids, countries, run["use_llm"])
+    except Exception:
+        traceback.print_exc()
+        audit_id = 0
+    threading.Thread(target=run_job, args=(run, audit_id), daemon=True).start()
     return {"started": True}
 
 
@@ -367,6 +393,7 @@ def reset_workspace():
 
 if __name__ == "__main__":
     reset_workspace()
+    audit.init()
     port = int(sys.argv[1]) if len(sys.argv) > 1 else int(os.environ.get("PORT", 8000))
     host = os.environ.get("HOST", "127.0.0.1")
     print(f"User Story Agent running at http://{host}:{port}  (Ctrl+C to stop)")
