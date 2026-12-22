@@ -18,7 +18,8 @@
 | 4 | **Login once** | Users sign in once (XSUAA via the approuter), and every Work Zone tile reuses that session. |
 | 5 | **Every LLM call is metered, every run is audited** | Token usage is measured centrally (LLM gateway) and written per run to one central audit table in HDI. |
 | 6 | **Language-neutral contract** | Python and Node.js agents follow the same small runtime contract (§6), so platform tooling treats them the same way. |
-| 7 | **Onboarding is configuration, not code** | Adding agent #51 means one image, one manifest from the template, one approuter route and one Work Zone tile. |
+| 7 | **No unscanned file is ever processed** | Every file a user uploads is sent to the **SAP Malware Scanning service** first. Only files that come back clean are parsed, stored or sent to an LLM (§8A). |
+| 8 | **Onboarding is configuration, not code** | Adding agent #51 means one image, one manifest from the template, one approuter route and one Work Zone tile. |
 
 ---
 
@@ -36,6 +37,7 @@ flowchart TB
     AIC["SAP AI Core<br/>Generative AI Hub<br/>Claude Opus / Sonnet / Haiku<br/>Titan embeddings"]
     HANA[("SAP HANA Cloud<br/>HDI container<br/>agent-platform-hdi")]
     CL["SAP Cloud Logging<br/>(optional, technical logs)"]
+    MWS["SAP Malware Scanning<br/>service<br/>(1 instance)"]
   end
 
   subgraph KYMA["Kyma runtime · namespace s4pc"]
@@ -53,7 +55,7 @@ flowchart TB
     LLMGW["llm-gateway<br/>Anthropic-compatible API<br/>budgets + usage metering"]
     BRAIN["brain<br/>SAP knowledge base<br/>MCP :3002"]
     REG[("Internal registry<br/>docker-registry")]
-    SEC{{"Shared secrets<br/>agent-platform-xsuaa · aicore-key<br/>agent-platform-hdi · llm-gateway-token"}}
+    SEC{{"Shared secrets<br/>agent-platform-xsuaa · aicore-key · agent-platform-hdi<br/>agent-platform-malware · llm-gateway-token"}}
   end
 
   U -->|HTTPS| WZ
@@ -64,6 +66,7 @@ flowchart TB
   AGENTS -->|LLM calls| LLMGW
   AGENTS -->|knowledge lookup| BRAIN
   AGENTS -->|audit + agent logs| HANA
+  AGENTS -->|"scan every upload<br/>(mTLS)"| MWS
   LLMGW -->|invoke| AIC
   BRAIN -->|embeddings| AIC
   AGENTS -.->|stdout| CL
@@ -82,12 +85,15 @@ flowchart TB
 | `llm-gateway` | Deployment + Service | 1 | Platform | Single path to Claude: model aliasing, daily budgets, per-call usage metering. |
 | `brain` | Deployment + Service | 1 | Platform | Shared SAP knowledge (MCP over HTTP), hybrid search with Titan embeddings. |
 | `agent-platform-hdi` | BTP ServiceInstance (`hana` / `hdi-shared`) + binding | 1 | Platform | Central audit table and agent-specific log tables. |
+| `agent-platform-malware` | BTP ServiceInstance (SAP Malware Scanning service) + binding | 1 | Platform | Scans every uploaded file before an agent reads it (§8A). |
 | Agent `<name>` | Deployment + Service + NetworkPolicy (+ optional PVC) | 50 | Agent team | The agent itself (UI + API), Python or Node.js. |
 | Internal registry | Kyma Docker Registry module | 1 | Platform | Stores agent images. Built inside the cluster with kaniko (`k8s/build-image.ps1`). |
 
 ---
 
 ## 3. Request flow (one agent run)
+
+**Why the audit row is written by the agent and not the gateway:** only the agent knows the business event (one *run*, its outcome and a meaningful message). The gateway still meters every call per client for budgets, so token totals can be reconciled between the two (§7.4).
 
 ```mermaid
 sequenceDiagram
@@ -101,6 +107,7 @@ sequenceDiagram
   participant AI as SAP AI Core
   participant BR as brain (MCP)
   participant DB as HDI container
+  participant MS as Malware Scanning
 
   User->>WZ: open tile "User Story Agent"
   WZ->>AR: GET /user-story-agent/ (iframe)
@@ -108,6 +115,17 @@ sequenceDiagram
   X-->>AR: auth code → JWT (scopes, user, email)
   AR->>AG: GET / (prefix stripped) + Authorization: Bearer JWT
   AG-->>User: agent UI
+  User->>AR: POST /user-story-agent/api/files/kdd (upload)
+  AR->>AG: file + JWT
+  AG->>MS: POST /scan (raw bytes, mTLS)
+  MS-->>AG: malwareDetected, encryptedContentDetected, SHA256
+  alt clean
+    AG->>AG: store file (quarantine → accepted)
+  else malware or unscannable
+    AG->>AG: delete file
+    AG->>DB: AGENT_LOG + AGENT_AUDIT_LOG "Upload rejected: …"
+    AG-->>User: 422 file rejected
+  end
   User->>AR: POST /user-story-agent/api/generate
   AR->>AG: POST /api/generate + JWT
   AG->>AG: validate JWT (xssec), read user, start run (correlation id)
@@ -122,8 +140,6 @@ sequenceDiagram
   AG->>DB: INSERT AGENT_AUDIT_LOG (1 row per run: user, agent, model, tokens, message)
   AG-->>User: result
 ```
-
-**Why the audit row is written by the agent and not the gateway:** only the agent knows the business event (one *run*, its outcome and a meaningful message). The gateway still meters every call per client for budgets, so token totals can be reconciled between the two (§7.4).
 
 ---
 
@@ -201,6 +217,7 @@ Every agent, in any language, must meet this contract. Platform tooling (build s
 | C9 | **Non-root** | Run as UID 1000, read-only secrets, no privilege escalation. |
 | C10 | **State** | Stateless if possible. If state is needed, use a PVC mounted at `/data` with `replicas: 1` and `strategy: Recreate`. |
 | C11 | **Labels** | Pod label `app: <agent-name>` **and** `platform.s4pc/agent: "true"`. Network policies select on the second label (§8). |
+| C12 | **Malware scan on upload** | Every uploaded file goes to quarantine and is scanned with `scan_file()` / `scanFile()` (agent-kit) **before** it is parsed, stored, indexed or sent to an LLM. Only `CLEAN` files are accepted (§8A). |
 
 ### 6.1 Standard environment (injected by the manifest template)
 
@@ -214,6 +231,7 @@ Every agent, in any language, must meet this contract. Platform tooling (build s
 | `SERVICE_BINDING_ROOT` | `/bindings` | literal |
 | `/bindings/xsuaa/*` | XSUAA credentials (for JWT validation) | secret `agent-platform-xsuaa` |
 | `/bindings/hdi/*` | HDI credentials | secret `agent-platform-hdi` |
+| `/bindings/malware/*` | Malware Scanning credentials (`uri`, `certificate`, `key`) | secret `agent-platform-malware` |
 | `AICORE_KEY_FILE` (only if calling AI Core directly) | `/etc/aicore/key.json` | secret `aicore-key` |
 
 ### 6.2 Shared client library ("agent-kit")
@@ -227,6 +245,7 @@ To keep 50 agents consistent, the platform publishes a thin library for each lan
 | Start / finish a run, write audit | `with audit.run(user, ...) as r:` | `await audit.run(user, async r => ...)` |
 | Agent log to HDI + stdout | `log.info(msg, **ctx)` | `log.info(msg, ctx)` |
 | Brain search | `brain.search(query)` | `brain.search(query)` |
+| Malware scan of an upload (mTLS, retry on 429, shared limit) | `scan_file(path) -> ScanResult` | `await scanFile(stream)` |
 | HDI connection pool | `hdbcli` | `@sap/hana-client` |
 
 ---
@@ -362,6 +381,7 @@ flowchart LR
   AG --> GW["llm-gateway :8080"]
   AG --> BR["brain :3002"]
   AG -->|"egress 443/30015"| HANA[("HANA Cloud")]
+  AG -->|"egress 443 (mTLS)"| MWS["Malware Scanning"]
   X(("anything else")) -.->|"blocked: default-deny-ingress"| AG
 ```
 
@@ -381,9 +401,62 @@ flowchart LR
 | `aicore-key` | existing | llm-gateway, brain, agents with direct AI Core use | new AI Core service key, then update the secret |
 | `agent-platform-hdi` | ServiceBinding (BTP operator) | all agents (`/bindings/hdi`), HDI deploy Job | `credRotationPolicy` |
 | `llm-gateway-token` | existing | all agents (`ANTHROPIC_AUTH_TOKEN`) | gateway token list (`GATEWAY_TOKENS`) |
+| `agent-platform-malware` | ServiceBinding (BTP operator), X.509 credentials | all agents that accept uploads (`/bindings/malware`) | **The certificate expires yearly.** Rotate the binding before expiry. agent-kit warns 30 days ahead. |
 | `dockerregistry-config` | Docker Registry module | all Deployments (`imagePullSecrets`), kaniko build | module-managed |
 
 Additional controls: `runAsNonRoot`, `seccompProfile: RuntimeDefault`, read-only secret mounts (mode 0440), and a `ResourceQuota` and `LimitRange` on the namespace so one agent cannot starve the others.
+
+---
+
+## 8A. Attachment security: SAP Malware Scanning service
+
+Agents take user uploads (Word, PDF, Excel, PowerPoint, CSV and more) and parse them, store them, or pass their text to an LLM. **Each upload must be scanned for malware before any of that happens.** The platform uses **one** SAP Malware Scanning service instance, shared by all agents through one binding, the same as XSUAA, AI Core and HDI.
+
+### 8A.1 Upload flow
+
+```mermaid
+flowchart TB
+  U["User uploads file"] --> AR["agent-approuter"]
+  AR --> AG["Agent<br/>POST /api/files/..."]
+  AG --> Q[("Quarantine<br/>/data/quarantine<br/>(not readable by the agent logic)")]
+  Q --> SC["agent-kit scan_file()<br/>size + type pre-check"]
+  SC -->|"POST /scan<br/>raw bytes, mTLS"| MWS["SAP Malware<br/>Scanning service"]
+  MWS -->|"malwareDetected=false<br/>encryptedContentDetected=false"| OK["CLEAN<br/>move to accepted store<br/>→ parse / LLM / Brain"]
+  MWS -->|"malwareDetected=true"| BAD["INFECTED<br/>delete file, 422 to user"]
+  MWS -->|"encryptedContentDetected=true"| ENC["UNSCANNABLE<br/>reject (default policy)"]
+  MWS -->|"error / 429 after retries"| ERR["SCAN_FAILED<br/>reject: fail closed"]
+  BAD & ENC & ERR --> LOG[("AGENT_LOG +<br/>AGENT_AUDIT_LOG<br/>LEVEL=WARN/ERROR")]
+  OK --> LOG
+```
+
+### 8A.2 Service usage
+
+The details below are taken from SAP's own integration code: the CAP Attachments plugin, `cap-js/attachments`, `srv/malware-scanner/malwareScanner.js`.
+
+| Item | Value |
+|------|-------|
+| Service | SAP Malware Scanning service (BTP). One `ServiceInstance` + one `ServiceBinding` named `agent-platform-malware`. |
+| Offering / plan name | **To confirm** in the BTP cockpit Service Marketplace for the subaccount (commonly `malware-scanner` / `clamav`). Not verified for this document. |
+| Scan call | `POST https://<uri>/scan`, body = **raw file bytes** (streamed, not multipart), synchronous response |
+| Authentication | **mTLS**: client `certificate` + `key` from the binding. The certificate is valid for 1 year and must be renewed. Basic auth (`username`/`password`) is **deprecated**, so don't use it. |
+| Response fields | `malwareDetected` (bool), `encryptedContentDetected` (bool: parts could not be scanned), `scanSize` (bytes), `finding` (signature name), `mimeType` (detected type), `SHA256` |
+| Success / errors | HTTP 2xx = scanned. Anything else = scan failed. **HTTP 429** = rate limit: retry and honour `Retry-After`. |
+| Rate limit | **30 concurrent scan requests per subaccount** (SAP CAP plugin README). **All 50 agents share this limit.** |
+| Max file size / timeout | **To confirm** in the service documentation. Agents also enforce their own upload limit (proposal: 50 MB per file) before scanning. |
+
+### 8A.3 Platform rules (enforced by agent-kit)
+
+| # | Rule |
+|---|------|
+| M1 | **Scan before use.** Uploads land in a quarantine folder. Agent logic can only read the *accepted* folder, and a file moves there only with status `CLEAN`. |
+| M2 | **Fail closed.** If the scan fails (error, timeout, or 429 after retries), the upload is rejected. It is never accepted unscanned. |
+| M3 | **Encrypted or password-protected content is rejected by default** (`encryptedContentDetected=true`), because it could not be scanned. A per-agent exception needs security approval (D5). |
+| M4 | **Check type and size before scanning.** Agents allow-list file extensions and MIME types, and compare `mimeType` from the scan with the extension. A mismatch is rejected. |
+| M5 | **Share the 30-concurrent limit.** agent-kit allows at most **3 concurrent scans per pod** and retries 429 with backoff (5 attempts, 1 s → 30 s, honouring `Retry-After`), so 50 agents stay under the subaccount limit. If upload volume grows, add a central `scan-proxy` Deployment with one global queue. |
+| M6 | **Record every result.** Write an `AGENT_LOG` row per file (status, `finding`, `SHA256`, `scanSize`). A rejected upload also writes an `AGENT_AUDIT_LOG` row with `LEVEL=WARN` and `MESSAGE` like `Upload rejected: malware detected (Win.Test.EICAR) in KDD.xlsx`. |
+| M7 | **Keep the hash.** Store `SHA256` with the accepted file, so the same file can be recognised later and incidents can be traced. |
+| M8 | **Rescan stored files.** Files kept longer than 3 days are rescanned before reuse (the same default as SAP's CAP plugin). |
+| M9 | **Test with EICAR.** The onboarding smoke test (§10.3) uploads the EICAR test file and expects a rejection. |
 
 ---
 
@@ -470,7 +543,7 @@ flowchart LR
 | 4 | Platform | Add 1 route and 1 destination to `agent-approuter-config`, then `kubectl apply` and `rollout restart deploy/agent-approuter`. |
 | 5 | Platform | Insert a row in `AGENT_REGISTRY`. Optional: add a per-agent scope and role collection to `agent-platform-xsuaa`. |
 | 6 | Platform | Work Zone: create the URL app and tile, assign it to a group and role. |
-| 7 | Both | Smoke test: open the tile, run once, check the `AGENT_AUDIT_LOG` row and the `AGENT_LOG` rows by `CORRELATION_ID`. |
+| 7 | Both | Smoke test: open the tile, run once, check the `AGENT_AUDIT_LOG` row and the `AGENT_LOG` rows by `CORRELATION_ID`. Upload the **EICAR** test file and confirm it is rejected and logged. |
 
 No new secrets, XSUAA instances, APIRules or HDI containers are created at any step.
 
@@ -499,6 +572,7 @@ Size the Kyma worker pool from these numbers, plus headroom for brain, the gatew
 | JWT handling | decoded, not validated | validated with xssec | via agent-kit |
 | Images | `:latest` tag | git-SHA tags | update `build-image.ps1` + manifests |
 | HDI container | none for agents (`growactive-tools-hdi` belongs to another app) | `agent-platform-hdi` (shared) | create ServiceInstance + binding |
+| Malware scanning | **none**: the User Story Agent stores and parses uploads (`POST /api/files/{slot}`) **without scanning** | every upload scanned by `agent-platform-malware` before use (§8A) | create the ServiceInstance + binding; add quarantine + `scan_file()` to the upload endpoint. **High priority.** |
 
 ---
 
@@ -510,7 +584,22 @@ Size the Kyma worker pool from these numbers, plus headroom for brain, the gatew
 | D2 | Separate log table per agent? | **No.** One `AGENT_LOG` table with `AGENT_NAME`, plus optional views. |
 | D3 | Can agents call AI Core directly? | Only by exception (e.g. embeddings outside Brain). Default is the gateway, for budgets and one metering point. |
 | D4 | Who can read audit data? | `Admin` scope sees all. Users see only their own runs (filtered by `USER_ID`). |
+| D5 | Accept encrypted or password-protected uploads? | **No** by default (they can't be scanned). Exceptions only per agent, with security approval. |
+| O5 | Malware Scanning service details | Confirm the offering and plan name in the subaccount's Service Marketplace, the maximum file size and timeout, and the commercial model. |
 | O1 | HANA Cloud instance for `agent-platform-hdi` | Confirm which HANA Cloud instance and its allowed-connections setting. |
 | O2 | Audit retention period | Confirm with compliance (proposal: 13 months audit, 90 days logs). |
 | O3 | Approuter high availability | Decide whether two replicas plus an external session store are needed. |
 | O4 | Agent-kit ownership | Platform team owns and versions it. Agents pin a version. |
+
+---
+
+## 13. References
+
+| Topic | Source |
+|-------|--------|
+| SAP Malware Scanning service, developer guide | https://help.sap.com/docs/malware-scanning-service/sap-malware-scanning-service/developing-applications-with-sap-malware-scanning-service |
+| SAP Malware Scanning service, catalog | https://discovery-center.cloud.sap/serviceCatalog/malware-scanning-service |
+| Scan call, mTLS, response fields, 30-concurrent limit (SAP reference code) | https://github.com/cap-js/attachments (`srv/malware-scanner/malwareScanner.js`, `README.md`) |
+| SAP Application Router (`xs-app.json`, `httpHeaders`, `COOKIES`) | `@sap/approuter` README (npm) |
+| SAP BTP service operator (ServiceInstance / ServiceBinding on Kyma) | https://github.com/SAP/sap-btp-service-operator |
+| Kyma APIRule v2, Docker Registry, Telemetry modules | https://kyma-project.io |
