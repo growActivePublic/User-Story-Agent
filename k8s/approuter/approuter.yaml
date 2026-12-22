@@ -13,14 +13,16 @@ data:
     {
       "authenticationMethod": "route",
       "sessionTimeout": 60,
-      "httpHeaders": [
-        { "Content-Security-Policy": "frame-ancestors 'self' https://*.cloud.sap https://*.hana.ondemand.com https://*.build.cloud.sap" }
-      ],
       "routes": [
         { "source": "^/user-story-agent/(.*)$", "target": "$1", "destination": "user-story-agent",
           "authenticationType": "xsuaa", "scope": "$XSAPPNAME.User", "csrfProtection": false }
       ]
     }
+  # Extra response headers. The approuter reads these from the "httpHeaders" ENVIRONMENT variable, not from xs-app.json.
+  httpHeaders: |
+    [
+      { "Content-Security-Policy": "frame-ancestors 'self' https://*.cloud.sap https://*.hana.ondemand.com https://*.build.cloud.sap" }
+    ]
   destinations: |
     [
       { "name": "user-story-agent", "url": "http://user-story-agent.s4pc.svc.cluster.local:8000", "timeout": 900000, "forwardAuthToken": true }
@@ -76,6 +78,7 @@ spec:
             # Allow embedding in Build Work Zone: cookie must be sent in a cross-site iframe; framing is governed by the CSP above.
             - { name: SEND_XFRAMEOPTIONS, value: "false" }
             - { name: COOKIES, value: '{"SameSite":"None"}' }
+            - { name: httpHeaders, valueFrom: { configMapKeyRef: { name: agent-approuter-config, key: httpHeaders } } }
             - { name: destinations, valueFrom: { configMapKeyRef: { name: agent-approuter-config, key: destinations } } }
           volumeMounts:
             - { name: config, mountPath: /app/xs-app.json, subPath: xs-app.json, readOnly: true }
