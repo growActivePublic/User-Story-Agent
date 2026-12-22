@@ -75,7 +75,7 @@ spec:
             - { name: SERVICE_BINDING_ROOT, value: /bindings }
             # Allow embedding in Build Work Zone: cookie must be sent in a cross-site iframe; framing is governed by the CSP above.
             - { name: SEND_XFRAMEOPTIONS, value: "false" }
-            - { name: COOKIES, value: '{"SameSite":"None","Secure":true}' }
+            - { name: COOKIES, value: '{"SameSite":"None"}' }
             - { name: destinations, valueFrom: { configMapKeyRef: { name: agent-approuter-config, key: destinations } } }
           volumeMounts:
             - { name: config, mountPath: /app/xs-app.json, subPath: xs-app.json, readOnly: true }
