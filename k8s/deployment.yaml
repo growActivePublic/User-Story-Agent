@@ -28,8 +28,8 @@ spec:
           env:
             # AI Core service key comes from the existing "aicore-key" secret, mounted below (no new secret needed).
             - { name: AICORE_KEY_FILE, value: /etc/aicore/key.json }
-            - { name: AICORE_DEPLOYMENT_ID, value: d25841aedd9ac881 }
             - { name: AICORE_RESOURCE_GROUP, value: default }
+            # No AICORE_DEPLOYMENT_ID: the app lists the running Claude deployments (haiku/sonnet/opus) and offers them in the UI.
           volumeMounts:
             - { name: data, mountPath: /data }
             - { name: aicore-key, mountPath: /etc/aicore, readOnly: true }

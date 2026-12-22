@@ -13,6 +13,9 @@ data:
     {
       "authenticationMethod": "route",
       "sessionTimeout": 60,
+      "httpHeaders": [
+        { "Content-Security-Policy": "frame-ancestors 'self' https://*.cloud.sap https://*.hana.ondemand.com https://*.build.cloud.sap" }
+      ],
       "routes": [
         { "source": "^/user-story-agent/(.*)$", "target": "$1", "destination": "user-story-agent",
           "authenticationType": "xsuaa", "scope": "$XSAPPNAME.User", "csrfProtection": false }
@@ -70,6 +73,9 @@ spec:
           env:
             - { name: PORT, value: "5000" }
             - { name: SERVICE_BINDING_ROOT, value: /bindings }
+            # Allow embedding in Build Work Zone: cookie must be sent in a cross-site iframe; framing is governed by the CSP above.
+            - { name: SEND_XFRAMEOPTIONS, value: "false" }
+            - { name: COOKIES, value: '{"SameSite":"None","Secure":true}' }
             - { name: destinations, valueFrom: { configMapKeyRef: { name: agent-approuter-config, key: destinations } } }
           volumeMounts:
             - { name: config, mountPath: /app/xs-app.json, subPath: xs-app.json, readOnly: true }
