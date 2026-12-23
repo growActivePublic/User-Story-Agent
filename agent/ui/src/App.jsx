@@ -333,7 +333,7 @@ function GeneratePage({ st, load, setError, setInfo }) {
               <FlexBox alignItems="Center" style={{ gap: '1rem', marginTop: 10 }} wrap="Wrap">
                 <Label showColon>Model</Label>
                 {models.list.length === 0 ? <Text className="muted">Loading the available models…</Text> : (
-                  <Select style={{ minWidth: 320 }} onChange={(e) => post('/config', { model: e.detail.selectedOption.dataset.value }).then(load)}>
+                  <Select style={{ width: 460, maxWidth: '100%' }} onChange={(e) => post('/config', { model: e.detail.selectedOption.dataset.value }).then(load)}>
                     {models.list.map((m) => (
                       <Option key={m.value} data-value={m.value} selected={(config.model || models.best || 'default') === m.value}>
                         {m.label}{m.value === models.best && !config.model ? ' – strongest (default)' : ''}
@@ -462,14 +462,16 @@ export default function App() {
   const [error, setError] = useState('');
   const [info, setInfo] = useState('');
   const [help, setHelp] = useState(false);
-  const [page, setPage] = useState(() => { try { return localStorage.getItem('usa.page') || 'generate'; } catch { return 'generate'; } });
+  const fromHash = () => { const h = window.location.hash.slice(1); return PAGES.some((p) => p.key === h) ? h : null; };
+  const [page, setPage] = useState(() => { try { return fromHash() || localStorage.getItem('usa.page') || 'generate'; } catch { return fromHash() || 'generate'; } });
+  useEffect(() => { const f = () => { const h = fromHash(); if (h) setPage(h); }; window.addEventListener('hashchange', f); return () => window.removeEventListener('hashchange', f); }, []); // eslint-disable-line
   const [collapsed, setCollapsed] = useState(false);
   const [me, setMe] = useState(null);
 
   const load = useCallback(() => api('/state').then(setSt).catch((e) => setError('Backend not reachable: ' + e.message)), []);
   useEffect(() => { load(); const t = setInterval(load, 2000); return () => clearInterval(t); }, [load]);
   useEffect(() => { api('/me').then(setMe).catch(() => {}); }, []);
-  const go = (k) => { setPage(k); try { localStorage.setItem('usa.page', k); } catch { /* ignore */ } };
+  const go = (k) => { setPage(k); window.history.replaceState(null, '', '#' + k); try { localStorage.setItem('usa.page', k); } catch { /* ignore */ } };
   const running = st?.job?.state === 'running';
 
   return (
