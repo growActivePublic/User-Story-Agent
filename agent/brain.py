@@ -86,6 +86,8 @@ def _record(sid, item, proc):
     flows = list(dict.fromkeys(s for s in steps if _FLOW.match(s)))       # process diagrams, e.g. "03 - ... Parallel Ledger"
     acts = list(dict.fromkeys(s for s in steps if not _FLOW.match(s)))
     name = p.get("name") or f"{item.get('description') or sid} ({sid})"
+    if not flows:   # Brain names process flows for only some scope items; use the process itself as the one flow
+        flows = [re.sub(r"\s*\(%s\)\s*$" % sid, "", name)]
     caps = [c.get("business_capability") for c in (p.get("capabilities") or []) if c.get("business_capability")]
     roles = [r for r in (p.get("roles") or []) if r and not r.startswith(f"{sid} - ")]
     parts = [
