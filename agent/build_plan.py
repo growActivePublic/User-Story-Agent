@@ -96,9 +96,37 @@ def load_sscui(path):
                               approach=r[6], shared=len(ids)))
     return release, by
 
+_RECORDS = {}   # scope item records from Brain for the current run (never written to disk)
+
 def load_scope_cache(sid):
+    """Scope item record: from Brain when this run looked it up there, else the local Process Navigator cache."""
+    if sid in _RECORDS:
+        return _RECORDS[sid]
     f = CACHE / "scope_items" / f"{sid}.json"
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+def load_from_brain(sids, log, say):
+    """Kyma: scope item + process data come from Brain. Stops the run if Brain is down or does not know a scope item."""
+    import brain
+    _RECORDS.clear()
+    if not brain.ENABLED:
+        return False
+    say(f"Looking up {len(sids)} scope items in Brain")
+    try:
+        recs = brain.scope_items(sids)
+    except brain.BrainError as e:
+        raise RuntimeError(f"{e}. The run was stopped - scope item and process data come from Brain. Try again later.") from None
+    missing = [s for s, r in recs.items() if not r.get("found")]
+    if missing:
+        raise RuntimeError(f"Not found in Brain: {', '.join(missing)}. Remove or correct these scope item IDs and run again.")
+    for s, r in recs.items():
+        say(f"{s}: from Brain - {r['step_count']} process steps, {len(r['applications'])} Fiori apps, release {r['release'] or '?'}")
+        if r.get("retired"):
+            log.append(f"{s}: marked RETIRED in Brain - do not use for new implementations.")
+    _RECORDS.update(recs)
+    log.append(f"Scope item and process data: Brain ({len(recs)} scope items). Test steps: local SAP test scripts.")
+    return True
 
 def load_script(sid, countries):
     """Return (steps_by_activity, [(label_countries, country_used, fallback_flag)]). One script per resolved country."""
@@ -239,7 +267,7 @@ def build(inp, l4, sscui, use_llm, model, log, progress=None):
         c = load_scope_cache(sid)
         countries = inp["override"].get(sid, inp["countries"])
         if not c or not c.get("found"):
-            log.append(f"{sid}: not found in cached Process Navigator data - story skipped.")
+            log.append(f"{sid}: not found in {'Brain' if sid in _RECORDS else 'cached Process Navigator data'} - story skipped.")
             continue
         avail = [x.strip() for x in (c.get("countries") or "").split(",") if x.strip()]
         if avail and any(x not in avail for x in countries):
@@ -414,7 +442,8 @@ def write(path, rows, meta, ctxs, inp, release, log, used_llm):
     reg.append(["Scope Item ID", "Name", "Release", "Countries per SAP", "Test script used (country)", "SSCUI count", "KDD count"])
     for sid, c in ctxs.items():
         m = meta[sid]
-        reg.append([sid, c["name"], c["release"], m["c"].get("countries"),
+        cc = m["c"].get("country_count")
+        reg.append([sid, c["name"], c["release"], m["c"].get("countries") or (f"{cc} countries (list not provided by Brain)" if cc else ""),
                     "; ".join(f"{','.join(s['countries'])}→{s['used'] or 'MISSING'}" for s in m["scripts"]),
                     len(m["sscui"]) + m["sscui_more"], len(m["kdd"])])
     for i, w in enumerate([14, 50, 10, 60, 34, 12, 10], 1): reg.column_dimensions[get_column_letter(i)].width = w
@@ -487,6 +516,7 @@ def generate(cfg, progress=None):
     model = cfg.get("model")
     import requirements as rq
     import readers
+    load_from_brain(inp["scope"], log, say)
     names = {}
     for sid in inp["scope"]:
         c = load_scope_cache(sid)

@@ -1,6 +1,7 @@
 # User Story Agent. Reachable ONLY through the shared approuter (k8s/approuter/approuter.yaml) at
 #   https://agents.a0967b4.kyma.ondemand.com/user-story-agent/
-# Secrets: none to create - uses the existing "aicore-key", "growactive-tools-hdi-binding" (both mounted) and the cluster registry pull secret.
+# Secrets: none to create - uses the existing "aicore-key", "growactive-tools-hdi-binding" (both mounted), "brain-access" (env)
+# and the cluster registry pull secret.
 # Build + deploy: see k8s/build-image.ps1
 apiVersion: v1
 kind: PersistentVolumeClaim
@@ -33,6 +34,9 @@ spec:
             # Run logs to HDI (growactive-tools-hdi): AGENT_AUDIT_LOG + AGENT_LOG_USER_STORY_AGENT. See agent/hdi_log.py.
             - { name: AGENT_NAME, value: user-story-agent }
             - { name: HDI_CREDENTIALS_FILE, value: /etc/hdi/credentials }
+            # Scope item + process data from the S4PC Brain (existing secret). Test scripts stay on the /data volume.
+            - { name: BRAIN_MCP_URL, valueFrom: { secretKeyRef: { name: brain-access, key: BRAIN_MCP_URL } } }
+            - { name: BRAIN_API_KEY, valueFrom: { secretKeyRef: { name: brain-access, key: BRAIN_API_KEY } } }
           volumeMounts:
             - { name: data, mountPath: /data }
             - { name: aicore-key, mountPath: /etc/aicore, readOnly: true }
