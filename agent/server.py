@@ -171,7 +171,8 @@ def extract_status():
     running = bool(p and p.poll() is None)
     if st.get("state") in ("waiting_login", "fetching", "downloading") and not running:
         st = dict(st, state="error", message="The extract process stopped unexpectedly.")
-    return dict(status=st, meta=read_json(CACHE / "extract_meta.json"), running=running)
+    return dict(status=st, meta=read_json(CACHE / "extract_meta.json"), running=running,
+                disabled=bool(os.environ.get("DISABLE_EXTRACT")))   # Kyma: no interactive SAP refresh, hide the card
 
 
 @app.get("/healthz")
@@ -334,6 +335,12 @@ def audit_rows(limit: int = 500):
 @app.get("/api/audit.csv")
 def audit_csv():
     return Response(audit.csv_text(), media_type="text/csv", headers={"Content-Disposition": 'attachment; filename="agent_audit_log.csv"'})
+
+
+@app.get("/api/me")
+def me(request: Request):
+    """Signed-in user from the forwarded login token (shown in the shell bar)."""
+    return audit.user_from_auth(request.headers.get("authorization"))
 
 
 @app.get("/api/logs/runs")
