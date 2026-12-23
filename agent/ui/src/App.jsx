@@ -105,6 +105,73 @@ function AuditLog({ refreshKey }) {
   );
 }
 
+const levelColor = (l) => (l === 'ERROR' ? '#bb0000' : l === 'WARN' ? '#e9730c' : '#32363a');
+const statusColor = (s) => (s === 'done' ? '#107e3e' : s === 'error' ? '#bb0000' : '#0a6ed1');
+
+function RunLogs({ refreshKey }) {
+  const [data, setData] = useState(null);
+  const [err, setErr] = useState('');
+  const [open, setOpen] = useState(null);       // run id being shown
+  const [lines, setLines] = useState(null);
+  const load = useCallback(() => api('/logs/runs').then((d) => { setData(d); setErr(''); }).catch((e) => setErr(e.message)), []);
+  useEffect(() => { load(); }, [load, refreshKey]);
+  const show = (id) => {
+    if (open === id) { setOpen(null); return; }
+    setOpen(id); setLines(null);
+    api(`/logs/runs/${id}`).then((d) => setLines(d.rows)).catch((e) => setErr(e.message));
+  };
+  const rows = data?.rows || [];
+  return (
+    <Section title="Run logs" subtitle={data?.enabled === false ? 'Not connected to HDI (only available on Kyma)' : `${rows.length} runs · stored in HDI (AGENT_LOG_USER_STORY_AGENT)`}>
+      <FlexBox alignItems="Center" style={{ gap: '0.5rem', marginBottom: 8 }}>
+        <Button icon="refresh" onClick={() => { load(); if (open) { const id = open; setOpen(null); show(id); } }}>Refresh</Button>
+      </FlexBox>
+      {err && <MessageStrip hideCloseButton design="Negative">{err}</MessageStrip>}
+      {data?.enabled && rows.length === 0 && <Text style={grey}>No runs logged yet.</Text>}
+      {rows.length > 0 && (
+        <div style={{ overflowX: 'auto', maxHeight: 520, overflowY: 'auto' }}>
+          <table style={{ borderCollapse: 'collapse', width: '100%', fontFamily: 'var(--sapFontFamily)', fontSize: 'var(--sapFontSize)' }}>
+            <thead><tr style={{ position: 'sticky', top: 0, background: 'var(--sapBaseColor, #fff)' }}>
+              {['', 'Started', 'User', 'Status', 'Lines', 'Result'].map((h) => <th key={h} style={th}>{h}</th>)}
+            </tr></thead>
+            <tbody>
+              {rows.map((r) => (
+                <React.Fragment key={r.run_id}>
+                  <tr onClick={() => show(r.run_id)} style={{ cursor: 'pointer', background: open === r.run_id ? '#f5faff' : undefined }} title={`Run ID: ${r.run_id}\n${r.start_msg || ''}`}>
+                    <td style={td}>{open === r.run_id ? '▾' : '▸'}</td>
+                    <td style={td}>{new Date(r.started).toLocaleString()}</td>
+                    <td style={td}>{r.user_id}</td>
+                    <td style={{ ...td, color: statusColor(r.status) }}>{r.status}</td>
+                    <td style={{ ...td, textAlign: 'right' }}>{r.lines}</td>
+                    <td style={{ ...td, whiteSpace: 'normal', maxWidth: 420 }}>{r.finish_msg || r.start_msg || '–'}</td>
+                  </tr>
+                  {open === r.run_id && (
+                    <tr><td colSpan={6} style={{ padding: '4px 10px 12px 34px', borderBottom: '1px solid #eee' }}>
+                      {!lines && <BusyIndicator active size="S" />}
+                      {lines && lines.map((l) => (
+                        <div key={l.id} style={{ display: 'flex', gap: '0.75rem', padding: '2px 0', fontFamily: 'monospace', fontSize: 12 }}>
+                          <span style={grey}>{new Date(l.ts).toLocaleTimeString()}</span>
+                          <span style={{ color: levelColor(l.level), minWidth: 44 }}>{l.level}</span>
+                          <span style={{ ...grey, minWidth: 64 }}>{l.step}</span>
+                          <span style={{ whiteSpace: 'pre-wrap', flex: 1 }}>
+                            {l.message}
+                            {l.details && <details><summary style={grey}>details</summary><pre style={{ margin: 0, whiteSpace: 'pre-wrap' }}>{(() => { try { return JSON.stringify(JSON.parse(l.details), null, 2); } catch { return l.details; } })()}</pre></details>}
+                          </span>
+                        </div>
+                      ))}
+                    </td></tr>
+                  )}
+                </React.Fragment>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      <Text style={{ ...grey, display: 'block', marginTop: 6 }}>Click a run to see its steps. The run ID also appears in the admin table AGENT_AUDIT_LOG.</Text>
+    </Section>
+  );
+}
+
 export default function App() {
   const [st, setSt] = useState(null);
   const [error, setError] = useState('');
@@ -293,6 +360,8 @@ export default function App() {
         </Section>
 
         <AuditLog refreshKey={job.state} />
+
+        <RunLogs refreshKey={job.state} />
       </FlexBox>
     </Page>
   );

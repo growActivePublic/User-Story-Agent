@@ -15,6 +15,7 @@ import sys
 import threading
 import time
 import traceback
+import uuid
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -42,6 +43,7 @@ from fastapi.staticfiles import StaticFiles
 
 import audit
 import build_plan
+import hdi_log
 import llm
 import scope_detect
 
@@ -291,18 +293,30 @@ def refresh():
 
 
 # ---------------------------------------------------------------- generate
-def run_job(cfg_run, audit_id):
+def run_job(cfg_run, audit_id, hrun):
+    rid, user = hrun["run_id"], hrun["user"]
+
     def say(m):
         JOB["message"] = m
+        hdi_log.log(rid, user, "progress", str(m))
     llm.usage_reset()
     try:
         res = build_plan.generate(cfg_run, say)
         res["file"] = Path(cfg_run["out"]).name
         JOB.update(state="done", message="Done", result=res)
         _audit_finish(audit_id, "done", output_file=res["file"], used_llm=res.get("used_llm"))
+        usage = llm.usage_snapshot()
+        summary = (f"{res.get('stories', 0)} user stories, {res.get('rows', 0)} rows for {res.get('scope_items', 0)} scope items "
+                   f"({', '.join(cfg_run['countries'])})")
+        hdi_log.log(rid, user, "finish", "Done: " + summary, details=dict(file=res["file"], usage=usage, used_llm=res.get("used_llm")))
+        hdi_log.audit(rid, user, hrun["started"], "success", usage, summary)
     except Exception as e:
-        JOB.update(state="error", message=f"{type(e).__name__}: {e}", result=dict(trace=traceback.format_exc()[-1500:]))
-        _audit_finish(audit_id, "error", error=f"{type(e).__name__}: {e}")
+        err = f"{type(e).__name__}: {e}"
+        JOB.update(state="error", message=err, result=dict(trace=traceback.format_exc()[-1500:]))
+        _audit_finish(audit_id, "error", error=err)
+        usage = llm.usage_snapshot()
+        hdi_log.log(rid, user, "finish", err, level="ERROR", details=dict(trace=traceback.format_exc()[-3000:], usage=usage))
+        hdi_log.audit(rid, user, hrun["started"], "error", usage, err)
 
 
 def _audit_finish(audit_id, status, **kw):
@@ -320,6 +334,28 @@ def audit_rows(limit: int = 500):
 @app.get("/api/audit.csv")
 def audit_csv():
     return Response(audit.csv_text(), media_type="text/csv", headers={"Content-Disposition": 'attachment; filename="agent_audit_log.csv"'})
+
+
+@app.get("/api/logs/runs")
+def log_runs(limit: int = 100):
+    if not hdi_log.ENABLED:
+        return dict(enabled=False, rows=[])
+    try:
+        return dict(enabled=True, rows=hdi_log.runs(min(max(limit, 1), 1000)))
+    except Exception as e:
+        raise HTTPException(502, f"Could not read the run logs from HDI: {type(e).__name__}")
+
+
+@app.get("/api/logs/runs/{run_id}")
+def log_lines(run_id: str):
+    if not hdi_log.ENABLED:
+        return dict(enabled=False, rows=[])
+    if not re.fullmatch(r"[0-9a-fA-F-]{36}", run_id):
+        raise HTTPException(400, "invalid run id")
+    try:
+        return dict(enabled=True, rows=hdi_log.lines(run_id))
+    except Exception as e:
+        raise HTTPException(502, f"Could not read the run log from HDI: {type(e).__name__}")
 
 
 @app.post("/api/generate")
@@ -356,12 +392,18 @@ def generate(request: Request, payload: dict | None = None):
         if JOB["state"] == "running":
             raise HTTPException(409, "A generation is already running.")
         JOB.update(state="running", message="Starting", result=None)
+    user = audit.user_from_auth(request.headers.get("authorization"))
     try:
-        audit_id = audit.start(audit.user_from_auth(request.headers.get("authorization")), ids, countries, run["use_llm"])
+        audit_id = audit.start(user, ids, countries, run["use_llm"])
     except Exception:
         traceback.print_exc()
         audit_id = 0
-    threading.Thread(target=run_job, args=(run, audit_id), daemon=True).start()
+    hrun = dict(run_id=str(uuid.uuid4()), user=user, started=dt.datetime.now(dt.timezone.utc).replace(tzinfo=None))
+    hdi_log.log(hrun["run_id"], user, "start", f"Run started: {len(ids)} scope items, countries {', '.join(countries)}",
+                details=dict(scope_items=ids, countries=countries, model=model, use_llm=run["use_llm"],
+                             output_mode=run["output"]["mode"],
+                             files={k: [Path(p).name for p in v] for k, v in run["files"].items()}))
+    threading.Thread(target=run_job, args=(run, audit_id, hrun), daemon=True).start()
     return {"started": True}
 
 

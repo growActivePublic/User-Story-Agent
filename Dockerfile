@@ -13,6 +13,7 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY agent/ agent/
+COPY db/ db/
 COPY SAP_S4HANA_Public_Cloud_L4_Plan_and_User_Stories_Sample.xlsx .
 COPY --from=ui /ui/dist agent/ui/dist
 RUN useradd -u 1000 -m -d /home/app app && mkdir -p /data && chown -R app /data /home/app

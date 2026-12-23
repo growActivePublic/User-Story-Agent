@@ -1,0 +1,24 @@
+# Creates/updates this agent's HDI tables (db/src/*) in the shared container growactive-tools-hdi.
+# Uses the app image (it contains db/ and hdbcli). Only our files are written; nothing else is touched or undeployed.
+#   kubectl -n s4pc delete job user-story-agent-hdi-deploy --ignore-not-found
+#   kubectl apply -f k8s/hdi-deploy-job.yaml
+#   kubectl -n s4pc logs -f job/user-story-agent-hdi-deploy        # ends with "OK"
+apiVersion: batch/v1
+kind: Job
+metadata: { namespace: s4pc, name: user-story-agent-hdi-deploy }
+spec:
+  backoffLimit: 0
+  ttlSecondsAfterFinished: 86400
+  template:
+    spec:
+      restartPolicy: Never
+      imagePullSecrets: [{ name: dockerregistry-config }]
+      securityContext: { runAsNonRoot: true, runAsUser: 1000, fsGroup: 1000 }
+      containers:
+        - name: deploy
+          image: localhost:32137/user-story-agent:latest
+          command: ["python", "db/hdi_deploy.py"]
+          env: [{ name: HDI_CREDENTIALS_FILE, value: /etc/hdi/credentials }]
+          volumeMounts: [{ name: hdi, mountPath: /etc/hdi, readOnly: true }]
+          resources: { requests: { cpu: 100m, memory: 256Mi }, limits: { cpu: 500m, memory: 512Mi } }
+      volumes: [{ name: hdi, secret: { secretName: growactive-tools-hdi-binding, defaultMode: 288 } }]
