@@ -96,7 +96,7 @@ def _aicore_call(method: str, path: str, body: dict | None = None, timeout: int 
     req = urllib.request.Request(os.environ["AICORE_BASE_URL"].rstrip("/") + path, method=method,
                                  data=json.dumps(body).encode() if body is not None else None,
                                  headers={"Authorization": "Bearer " + _tok["v"], "Content-Type": "application/json",
-                                          "AI-Resource-Group": os.environ.get("AICORE_RESOURCE_GROUP", "default")})
+                                          "AI-Resource-Group": os.environ.get("AICORE_RESOURCE_GROUP", "growactivaite")})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return json.load(r)
