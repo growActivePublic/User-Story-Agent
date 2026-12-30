@@ -1,6 +1,7 @@
 """Write run logs to the shared HDI container (growactive-tools-hdi).
 
   AGENT_AUDIT_LOG              - shared admin table (owned by another deployer): ONE row per run, written when it ends.
+  LLM_GATEWAY_CALLS            - shared central table (owned by another deployer): ONE row per LLM call, ok or failed.
   AGENT_LOG_USER_STORY_AGENT   - this agent's own table: the steps of each run (db/src/*.hdbtable).
 
 Enabled only when the HDI binding is mounted (HDI_CREDENTIALS_FILE, default /etc/hdi/credentials); locally it does
@@ -12,6 +13,7 @@ import os
 import queue
 import threading
 import traceback
+import uuid
 from pathlib import Path
 
 AGENT_NAME = os.environ.get("AGENT_NAME", "user-story-agent")
@@ -136,3 +138,29 @@ def audit(run_id: str, user: dict, started: dt.datetime, status: str, usage: dic
     msg = f"[{run_id}] {status.upper()}: {summary}"[:200]
     _put('INSERT INTO "{S}"."AGENT_AUDIT_LOG" ("USER","AGENT_NAME","LLM_MODEL","TOKEN_CONSUMPTION","TIMESTAMP","MESSAGE") VALUES (?,?,?,?,?,?)',
          (user_id(user), AGENT_NAME[:128], (usage.get("model") or "")[:64], tokens, started, msg))
+
+
+# Token weights relative to one input token (Anthropic price ratios): output 5x, cache write 1.25x, cache read 0.1x.
+_W_OUT, _W_CW, _W_CR = 5.0, 1.25, 0.1
+
+
+def _s(v, n):
+    return str(v)[:n] if v not in (None, "") else None
+
+
+def gateway_call(rec: dict) -> None:
+    """One row in the shared LLM_GATEWAY_CALLS table per LLM call (set as llm.on_call by the server).
+
+    CLIENT = the signed-in user; ORIGIN = aicore | anthropic-api | claude-login; STATUS = HTTP status
+    (200 ok, AI Core's code on errors, 504 timeout, 500 other, 0 no response)."""
+    u = rec.get("usage") or {}
+    inp, out = int(u.get("input_tokens") or 0), int(u.get("output_tokens") or 0)
+    cw, cr = int(u.get("cache_creation_input_tokens") or 0), int(u.get("cache_read_input_tokens") or 0)
+    weighted = round(inp + _W_OUT * out + _W_CW * cw + _W_CR * cr)
+    _put('INSERT INTO "{S}"."LLM_GATEWAY_CALLS" ("CALL_KEY","CALLED_AT","CLIENT","AGENT","MODEL_FAMILY","STATUS","ORIGIN",'
+         '"ERROR_TYPE","INPUT_TOKENS","OUTPUT_TOKENS","CACHE_WRITE_TOKENS","CACHE_READ_TOKENS","WEIGHTED_TOKENS",'
+         '"DURATION_MS","RESOURCE_GROUP","DEPLOYMENT_ID") VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',
+         (str(uuid.uuid4()), rec.get("called_at") or _now(), _s(user_id(rec.get("user") or {}), 64), AGENT_NAME[:64],
+          _s(rec.get("model_family"), 16), int(rec.get("status") or 0), _s(rec.get("origin"), 16),
+          _s(rec.get("error_type"), 128), inp, out, cw, cr, weighted, int(rec.get("duration_ms") or 0),
+          _s(rec.get("resource_group"), 64), _s(rec.get("deployment_id"), 32)))

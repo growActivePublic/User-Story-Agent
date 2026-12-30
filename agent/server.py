@@ -47,6 +47,22 @@ import hdi_log
 import llm
 import scope_detect
 
+def _on_llm_call(rec: dict) -> None:
+    """Every LLM call -> one row in the central LLM_GATEWAY_CALLS table and one line in this agent's run log (no-op without HDI)."""
+    hdi_log.gateway_call(rec)
+    if rec.get("run_id"):
+        u = rec.get("usage") or {}
+        ok = rec.get("status") == 200
+        msg = (f"LLM call {'ok' if ok else 'failed'}: {rec.get('model') or 'default'} via {rec.get('origin')}, "
+               f"{rec.get('duration_ms', 0)} ms, {u.get('input_tokens', 0)} in / {u.get('output_tokens', 0)} out tokens"
+               + ("" if ok else f" (status {rec.get('status')}, {rec.get('error_type')})"))
+        hdi_log.log(rec["run_id"], rec.get("user") or {}, "llm_call", msg, level="INFO" if ok else "WARN",
+                    details={k: rec.get(k) for k in ("model", "model_family", "origin", "status", "error_type", "duration_ms",
+                                                      "deployment_id", "resource_group", "usage")})
+
+
+llm.on_call = _on_llm_call
+
 app = FastAPI(title="User Story Agent")
 JOB = {"state": "idle", "message": "", "result": None}
 _lock = threading.Lock()
@@ -300,7 +316,7 @@ def run_job(cfg_run, audit_id, hrun):
     def say(m):
         JOB["message"] = m
         hdi_log.log(rid, user, "progress", str(m))
-    llm.usage_reset()
+    llm.usage_reset(dict(user=user, run_id=rid))
     try:
         res = build_plan.generate(cfg_run, say)
         res["file"] = Path(cfg_run["out"]).name

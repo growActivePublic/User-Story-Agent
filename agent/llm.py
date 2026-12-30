@@ -49,10 +49,32 @@ SYSTEM = "You are a precise SAP S/4HANA implementation assistant. Output only wh
 _ulock = threading.Lock()
 _usage = {"input_tokens": 0, "output_tokens": 0, "calls": 0, "models": {}}
 
+# ---- Per-call hook (central LLM_GATEWAY_CALLS table). The server sets on_call; it gets one dict per LLM call,
+# successful or failed. call_context carries the run's user and is set by usage_reset().
+on_call = None
+call_context: dict = {}
 
-def usage_reset() -> None:
+
+def usage_reset(context: dict | None = None) -> None:
     with _ulock:
         _usage.update(input_tokens=0, output_tokens=0, calls=0, models={})
+        call_context.clear()
+        call_context.update(context or {})
+
+
+def _family(model: str | None) -> str | None:
+    m = (model or "").lower()
+    return next((f for f in ("opus", "sonnet", "haiku") if f in m), None)
+
+
+def _emit(**rec) -> None:
+    """Hand one call record to on_call; never lets logging break the LLM call."""
+    if on_call is None:
+        return
+    try:
+        on_call(dict(call_context, **rec))
+    except Exception:
+        pass
 
 
 def _record(model: str | None, inp: int, out: int) -> None:
@@ -101,7 +123,13 @@ def _aicore_call(method: str, path: str, body: dict | None = None, timeout: int 
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return json.load(r)
     except urllib.error.HTTPError as e:
-        raise RuntimeError(f"AI Core {e.code}: {e.read().decode(errors='replace')[:500]}")
+        raise AICoreError(e.code, f"AI Core {e.code}: {e.read().decode(errors='replace')[:500]}")
+
+
+class AICoreError(RuntimeError):
+    def __init__(self, status: int, msg: str):
+        super().__init__(msg)
+        self.status = status
 
 
 def _aicore_models() -> list:
@@ -121,14 +149,32 @@ def _aicore_ask(prompt: str, model: str | None, timeout: int) -> str:
         if not ms:
             raise RuntimeError("No running Claude deployment found in AI Core - set AICORE_DEPLOYMENT_ID.")
         dep = (strongest(ms) or ms[0]["value"])
+    label = _aicore_label(dep)
+    base = dict(origin="aicore", model=label, model_family=_family(label), deployment_id=dep,
+                resource_group=os.environ.get("AICORE_RESOURCE_GROUP", "growactivaite"))
+    t0, called_at = time.monotonic(), _utcnow()
     # Anthropic models in AI Core use the Bedrock "invoke" payload.
-    r = _aicore_call("POST", f"/v2/inference/deployments/{dep}/invoke", {
-        "anthropic_version": "bedrock-2023-05-31", "max_tokens": int(os.environ.get("AICORE_MAX_TOKENS", 16000)),
-        "system": SYSTEM, "messages": [{"role": "user", "content": prompt}]}, timeout)
+    try:
+        r = _aicore_call("POST", f"/v2/inference/deployments/{dep}/invoke", {
+            "anthropic_version": "bedrock-2023-05-31", "max_tokens": int(os.environ.get("AICORE_MAX_TOKENS", 16000)),
+            "system": SYSTEM, "messages": [{"role": "user", "content": prompt}]}, timeout)
+    except Exception as e:
+        _emit(**base, called_at=called_at, duration_ms=_ms(t0), status=getattr(e, "status", 0), error_type=type(e).__name__)
+        raise
     u = r.get("usage") or {}
-    _record(_aicore_label(dep), u.get("input_tokens", 0) + u.get("cache_read_input_tokens", 0) + u.get("cache_creation_input_tokens", 0),
+    _record(label, u.get("input_tokens", 0) + u.get("cache_read_input_tokens", 0) + u.get("cache_creation_input_tokens", 0),
             u.get("output_tokens", 0))
+    _emit(**base, called_at=called_at, duration_ms=_ms(t0), status=200, usage=u)
     return "".join(b.get("text", "") for b in r.get("content", []) if b.get("type") == "text")
+
+
+def _utcnow():
+    import datetime as dt
+    return dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
+
+
+def _ms(t0: float) -> int:
+    return int((time.monotonic() - t0) * 1000)
 
 
 API_KEY = bool(os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN"))   # headless / Kyma mode
@@ -197,7 +243,8 @@ def login() -> None:
                      stderr=subprocess.DEVNULL, creationflags=NOFLAGS)
 
 
-async def _ask(prompt: str, model: str | None) -> str:
+async def _ask(prompt: str, model: str | None, info: dict | None = None) -> str:
+    info = {} if info is None else info
     opts = ClaudeAgentOptions(
         max_turns=1, tools=[], allowed_tools=[], setting_sources=[], model=model,
         system_prompt=SYSTEM)
@@ -206,8 +253,10 @@ async def _ask(prompt: str, model: str | None) -> str:
         if isinstance(m, AssistantMessage):
             text += [b.text for b in m.content if isinstance(b, TextBlock)]
             used_model = getattr(m, "model", None) or used_model
+            info["model"] = used_model
         elif isinstance(m, ResultMessage):
             u = getattr(m, "usage", None) or {}
+            info["usage"] = u
             _record(used_model or "default", u.get("input_tokens", 0) + u.get("cache_read_input_tokens", 0)
                     + u.get("cache_creation_input_tokens", 0), u.get("output_tokens", 0))
             if m.is_error:
@@ -219,8 +268,21 @@ async def _ask(prompt: str, model: str | None) -> str:
 
 def ask(prompt: str, model: str | None = None, timeout: int = 240) -> str:
     if AICORE:
-        return _aicore_ask(prompt, model, timeout)
-    return asyncio.run(asyncio.wait_for(_ask(prompt, model), timeout))
+        return _aicore_ask(prompt, model, timeout)   # emits its own call record
+    t0, called_at, info = time.monotonic(), _utcnow(), {}
+    origin = "anthropic-api" if API_KEY else "claude-login"
+    try:
+        out = asyncio.run(asyncio.wait_for(_ask(prompt, model, info), timeout))
+    except Exception as e:
+        m = info.get("model") or model
+        _emit(origin=origin, model=m, model_family=_family(m), called_at=called_at, duration_ms=_ms(t0),
+              status=504 if isinstance(e, (asyncio.TimeoutError, TimeoutError)) else 500, error_type=type(e).__name__,
+              usage=info.get("usage") or {})
+        raise
+    m = info.get("model") or model
+    _emit(origin=origin, model=m, model_family=_family(m), called_at=called_at, duration_ms=_ms(t0), status=200,
+          usage=info.get("usage") or {})
+    return out
 
 
 def _parse_json(t: str) -> dict:
