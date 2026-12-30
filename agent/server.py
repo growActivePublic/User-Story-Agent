@@ -4,6 +4,10 @@
 
 Each user signs in to Claude (Claude Code login) and to SAP Process Navigator (Edge window) on their own
 machine; nothing is shared between users.
+
+TENANT_MODE=multi (GrowActive SaaS): one deployment serves many customers. Every /api/* request is checked by
+growactive_agent_kit (token, company entitled, user has the role); each user of each customer gets their own
+workspace (tenancy.py), run logs go to the customer's own HDI container, LLM usage to the provider's table.
 """
 import datetime as dt
 import json
@@ -22,14 +26,10 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 ROOT = HERE.parent
 DATA = Path(os.environ["DATA_DIR"]) if os.environ.get("DATA_DIR") else None   # set in Kyma: one mounted volume
-WORK = DATA / "workspace" if DATA else HERE / "workspace"
-FILES = WORK / "files"
-OUT = DATA / "Output" if DATA else ROOT / "Output"
-CACHE = DATA / "cache" if DATA else HERE / "cache"
+CACHE = DATA / "cache" if DATA else HERE / "cache"   # SAP reference content, shared by everybody
 REF = HERE / "reference"
 UI_DIST = HERE / "ui" / "dist"
-for d in (WORK, FILES, OUT, CACHE):
-    d.mkdir(parents=True, exist_ok=True)
+CACHE.mkdir(parents=True, exist_ok=True)
 
 # Kyma: the image ships the Process Navigator extract as a seed; copy it onto the (empty) volume once.
 _SEED = HERE / "cache"
@@ -41,15 +41,17 @@ from fastapi import FastAPI, File, HTTPException, Request, UploadFile
 from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 
+import growactive_agent_kit as kit
 import audit
 import build_plan
 import hdi_log
 import llm
 import scope_detect
+import tenancy
 
 def _on_llm_call(rec: dict) -> None:
     """Every LLM call -> one row in the central LLM_GATEWAY_CALLS table and one line in this agent's run log (no-op without HDI)."""
-    hdi_log.gateway_call(rec)
+    hdi_log.gateway_call(rec)   # single: shared LLM_GATEWAY_CALLS; multi: the provider's table, with the tenant
     if rec.get("run_id"):
         u = rec.get("usage") or {}
         ok = rec.get("status") == 200
@@ -64,10 +66,11 @@ def _on_llm_call(rec: dict) -> None:
 llm.on_call = _on_llm_call
 
 app = FastAPI(title="User Story Agent")
-JOB = {"state": "idle", "message": "", "result": None}
-_lock = threading.Lock()
+if kit.MULTI:
+    from growactive_agent_kit.fastapi import install
+    install(app)   # /api/*: 401 without a valid token, 403 if the company is not entitled or the user lacks the role
 EXTRACT_PROC = {"p": None}
-CONFIG_FILE = WORK / "config.json"
+ws = tenancy.current   # the caller's workspace: files, settings, outputs, running job
 
 # slot -> (label, mandatory, multiple files)
 SLOTS = {
@@ -92,7 +95,7 @@ def read_json(p, default=None):
 
 
 def config():
-    return {**DEFAULT_CONFIG, **(read_json(CONFIG_FILE, {}) or {})}
+    return {**DEFAULT_CONFIG, **(read_json(ws().config_file, {}) or {})}
 
 
 def parse_ids(text):
@@ -100,7 +103,7 @@ def parse_ids(text):
 
 
 def slot_files(slot):
-    d = FILES / slot
+    d = ws().files / slot
     return sorted([p for p in d.iterdir() if p.is_file()], key=lambda p: p.stat().st_mtime) if d.exists() else []
 
 
@@ -138,9 +141,6 @@ def models_cached():
     return dict(list=ms, best=llm.strongest(ms), loading=_models["loading"])
 
 
-_det = {"sig": None, "items": [], "countries": [], "loading": False}
-
-
 def _files_sig():
     return tuple((k, p.name, p.stat().st_size, int(p.stat().st_mtime)) for k in SLOTS if k != "template" for p in slot_files(k))
 
@@ -148,28 +148,29 @@ def _files_sig():
 def detect_cached():
     """Scope items found in the uploaded files. Re-runs in the background whenever the uploads change."""
     sig = _files_sig()
-    if sig != _det["sig"] and not _det["loading"]:
-        _det["loading"] = True
+    det, files = ws().det, {k: slot_files(k) for k in SLOTS}
+    if sig != det["sig"] and not det["loading"]:
+        det["loading"] = True
 
         def work():
             try:
-                r = scope_detect.detect({k: slot_files(k) for k in SLOTS}, REF / "SSCUI_List.xlsm", CACHE, REF / "countries.json") if sig else {}
+                r = scope_detect.detect(files, REF / "SSCUI_List.xlsm", CACHE, REF / "countries.json") if sig else {}
             except Exception:
                 r = {}
-            _det.update(items=r.get("scope", []), countries=r.get("countries", []), sig=sig, loading=False)
+            det.update(items=r.get("scope", []), countries=r.get("countries", []), sig=sig, loading=False)
         threading.Thread(target=work, daemon=True).start()
-    return dict(items=_det["items"], countries=_det["countries"], loading=_det["loading"] or sig != _det["sig"])
+    return dict(items=det["items"], countries=det["countries"], loading=det["loading"] or sig != det["sig"])
 
 
 def effective_ids(cfg):
     """Detected scope item IDs the user has not deselected + IDs the user added."""
     off = set(cfg.get("scope_excluded") or [])
-    return list(dict.fromkeys([d["id"] for d in _det["items"] if d["id"] not in off] + list(cfg.get("scope_added") or [])))
+    return list(dict.fromkeys([d["id"] for d in ws().det["items"] if d["id"] not in off] + list(cfg.get("scope_added") or [])))
 
 
 def effective_countries(cfg):
     off = set(cfg.get("country_excluded") or [])
-    return list(dict.fromkeys([d["code"] for d in _det["countries"] if d["code"] not in off] + list(cfg.get("country_added") or [])))
+    return list(dict.fromkeys([d["code"] for d in ws().det["countries"] if d["code"] not in off] + list(cfg.get("country_added") or [])))
 
 
 _known = {"v": None}
@@ -200,7 +201,7 @@ def healthz():
 def state():
     cfg = config()
     return dict(config=cfg, scope_ids=effective_ids(cfg), country_ids=effective_countries(cfg), known_scope=known_scope(), detected=detect_cached(), files=files_info(), claude=claude_cached(), models=models_cached(), extract=extract_status(),
-                job=JOB, countries=read_json(REF / "countries.json", []))
+                job=ws().job, countries=read_json(REF / "countries.json", []))
 
 
 # ---------------------------------------------------------------- Claude login
@@ -225,7 +226,7 @@ def set_config(payload: dict):
     for k in DEFAULT_CONFIG:
         if k in payload:
             cfg[k] = payload[k]
-    CONFIG_FILE.write_text(json.dumps(cfg), encoding="utf-8")
+    ws().config_file.write_text(json.dumps(cfg), encoding="utf-8")
     return cfg
 
 
@@ -233,7 +234,7 @@ def set_config(payload: dict):
 async def upload(slot: str, file: UploadFile = File(...)):
     if slot not in SLOTS:
         raise HTTPException(404, "unknown slot")
-    d = FILES / slot
+    d = ws().files / slot
     d.mkdir(exist_ok=True)
     if not SLOTS[slot][2]:
         for p in d.iterdir():
@@ -245,8 +246,9 @@ async def upload(slot: str, file: UploadFile = File(...)):
 
 @app.delete("/api/files/{slot}/{name}")
 def delete_file(slot: str, name: str):
-    p = (FILES / slot / name).resolve()
-    if slot not in SLOTS or p.parent != (FILES / slot).resolve() or not p.exists():
+    files = ws().files
+    p = (files / slot / name).resolve()
+    if slot not in SLOTS or p.parent != (files / slot).resolve() or not p.exists():
         raise HTTPException(404, "not found")
     for _ in range(20):   # a background read may still hold the file for a moment (Windows)
         try:
@@ -300,7 +302,7 @@ def refresh():
     ids = effective_ids(cfg)
     if not ids:
         raise HTTPException(400, "Select or enter scope item IDs first (the refresh covers the IDs you entered).")
-    idf = WORK / "extract_ids.json"
+    idf = ws().work / "extract_ids.json"
     idf.write_text(json.dumps(ids))
     cmd = [sys.executable, "-I", str(HERE / "extract_process_navigator.py"), "--ids-file", str(idf),
            "--countries", ",".join(effective_countries(cfg) or ["US"]), "--force"]
@@ -310,17 +312,17 @@ def refresh():
 
 
 # ---------------------------------------------------------------- generate
-def run_job(cfg_run, audit_id, hrun):
+def run_job(cfg_run, audit_id, hrun, job):
     rid, user = hrun["run_id"], hrun["user"]
 
     def say(m):
-        JOB["message"] = m
+        job["message"] = m
         hdi_log.log(rid, user, "progress", str(m))
     llm.usage_reset(dict(user=user, run_id=rid))
     try:
         res = build_plan.generate(cfg_run, say)
         res["file"] = Path(cfg_run["out"]).name
-        JOB.update(state="done", message="Done", result=res)
+        job.update(state="done", message="Done", result=res)
         _audit_finish(audit_id, "done", output_file=res["file"], used_llm=res.get("used_llm"))
         usage = llm.usage_snapshot()
         summary = (f"{res.get('stories', 0)} user stories, {res.get('rows', 0)} rows for {res.get('scope_items', 0)} scope items "
@@ -329,7 +331,7 @@ def run_job(cfg_run, audit_id, hrun):
         hdi_log.audit(rid, user, hrun["started"], "success", usage, summary)
     except Exception as e:
         err = f"{type(e).__name__}: {e}"
-        JOB.update(state="error", message=err, result=dict(trace=traceback.format_exc()[-1500:]))
+        job.update(state="error", message=err, result=dict(trace=traceback.format_exc()[-1500:]))
         _audit_finish(audit_id, "error", error=err)
         usage = llm.usage_snapshot()
         hdi_log.log(rid, user, "finish", err, level="ERROR", details=dict(trace=traceback.format_exc()[-3000:], usage=usage))
@@ -356,6 +358,9 @@ def audit_csv():
 @app.get("/api/me")
 def me(request: Request):
     """Signed-in user from the forwarded login token (shown in the shell bar)."""
+    if kit.MULTI and kit.caller_or_none() is not None:
+        c = kit.caller()
+        return dict(audit.user_from_auth(request.headers.get("authorization")), tenant=c.subdomain or c.tenant_id)
     return audit.user_from_auth(request.headers.get("authorization"))
 
 
@@ -409,12 +414,13 @@ def generate(request: Request, payload: dict | None = None):
     name = f"SAP_S4HANA_Public_Cloud_L4_Plan_and_User_Stories_{dt.datetime.now():%Y%m%d_%H%M%S}{ext}"
     run = dict(scope_ids=ids, countries=countries, free_text=cfg["free_text"], use_llm=payload.get("use_claude", True), model=model,
                files={k: [str(p) for p in slot_files(k)] for k in SLOTS if k != "template"},
-               l4=str(slot_files("l4")[0]), sscui=str(REF / "SSCUI_List.xlsm"), out=str(OUT / name),
+               l4=str(slot_files("l4")[0]), sscui=str(REF / "SSCUI_List.xlsm"), out=str(ws().out / name),
                output=dict(mode="template", template=str(tmpl)) if tmpl else dict(mode="default"))
-    with _lock:
-        if JOB["state"] == "running":
+    w = ws()
+    with w.lock:
+        if w.job["state"] == "running":
             raise HTTPException(409, "A generation is already running.")
-        JOB.update(state="running", message="Starting", result=None)
+        w.job.update(state="running", message="Starting", result=None)
     user = audit.user_from_auth(request.headers.get("authorization"))
     try:
         audit_id = audit.start(user, ids, countries, run["use_llm"])
@@ -426,19 +432,20 @@ def generate(request: Request, payload: dict | None = None):
                 details=dict(scope_items=ids, countries=countries, model=model, use_llm=run["use_llm"],
                              output_mode=run["output"]["mode"],
                              files={k: [Path(p).name for p in v] for k, v in run["files"].items()}))
-    threading.Thread(target=run_job, args=(run, audit_id, hrun), daemon=True).start()
+    kit.run_in_thread(run_job, run, audit_id, hrun, w.job, name="generate")   # keeps the tenant/user in the worker
     return {"started": True}
 
 
 @app.get("/api/generate/status")
 def generate_status():
-    return JOB
+    return ws().job
 
 
 @app.get("/api/download/{name}")
 def download(name: str):
-    p = (OUT / name).resolve()
-    if p.parent != OUT.resolve() or not p.exists():
+    out = ws().out
+    p = (out / name).resolve()
+    if p.parent != out.resolve() or not p.exists():
         raise HTTPException(404, "not found")
     return FileResponse(p, filename=p.name)
 
@@ -447,13 +454,11 @@ if UI_DIST.exists():
     app.mount("/", StaticFiles(directory=UI_DIST, html=True), name="ui")
 
 def reset_workspace():
-    """Every launch starts blank: no scope IDs, countries, uploads, free text or stale status messages."""
-    CONFIG_FILE.unlink(missing_ok=True)
-    shutil.rmtree(FILES, ignore_errors=True)
-    FILES.mkdir(exist_ok=True)
-    for f in ("extract_status.json", "extract_ids.json"):
-        (CACHE / f).unlink(missing_ok=True)
-        (WORK / f).unlink(missing_ok=True)
+    """Every launch starts blank: no scope IDs, countries, uploads, free text or stale status messages.
+    Multi: each user's workspace is reset when it is first used after the start (tenancy.current)."""
+    if not kit.MULTI:
+        tenancy.single().reset()
+    (CACHE / "extract_status.json").unlink(missing_ok=True)
 
 
 if __name__ == "__main__":

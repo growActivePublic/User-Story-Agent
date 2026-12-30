@@ -8,3 +8,4 @@ pypdf
 # playwright  (only needed for the interactive Process Navigator refresh; not installed in the container)
 claude-agent-sdk
 hdbcli          # SAP HANA client: run logs to the HDI container (agent/hdi_log.py, db/hdi_deploy.py)
+pyjwt[crypto]>=2.8   # growactive_agent_kit: XSUAA token check in the SaaS deployment (TENANT_MODE=multi)

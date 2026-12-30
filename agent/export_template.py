@@ -17,7 +17,12 @@ import openpyxl
 from openpyxl.utils import column_index_from_string, get_column_letter
 
 import os
-PROFILES = (Path(os.environ["DATA_DIR"]) if os.environ.get("DATA_DIR") else Path(__file__).resolve().parent) / "profiles"
+
+
+def _profiles() -> Path:
+    """Template mappings: agent/profiles (single) or the customer's own folder (multi: a mapping describes a customer's template)."""
+    import tenancy
+    return tenancy.tenant_dir() / "profiles"
 
 # neutral field -> key in our row dicts
 FIELDS = {
@@ -202,8 +207,9 @@ def _check_mapping(m, summary):
 
 
 def get_mapping(template, use_llm, model, log, say=None, force=False):
-    PROFILES.mkdir(parents=True, exist_ok=True)
-    pf = PROFILES / f"{file_hash(template)}.json"
+    profiles = _profiles()
+    profiles.mkdir(parents=True, exist_ok=True)
+    pf = profiles / f"{file_hash(template)}.json"
     summary = analyze(template)
     if pf.exists() and not force:
         d = json.loads(pf.read_text(encoding="utf-8"))

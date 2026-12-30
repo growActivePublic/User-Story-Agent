@@ -11,6 +11,7 @@ Writes : a NEW Excel file in the sample layout (L4 Activity > User Story > Task 
 Claude : uses the signed-in Claude Code login (see llm.py); if not signed in, template wording is used.
 """
 import argparse, collections, datetime as dt, html, json, math, os, re, sys
+import contextvars
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -19,6 +20,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))   # so `import llm` works under python -I
+from growactive_agent_kit import carry   # worker threads keep the run's tenant/user and LLM counter
 import os
 CACHE = Path(os.environ["DATA_DIR"]) / "cache" if os.environ.get("DATA_DIR") else Path(__file__).resolve().parent / "cache"
 
@@ -96,12 +98,23 @@ def load_sscui(path):
                               approach=r[6], shared=len(ids)))
     return release, by
 
-_RECORDS = {}   # scope item records from Brain for the current run (never written to disk)
+# Scope item records from Brain for the current run (never written to disk). Per run (contextvars): runs of
+# different users and customers run at the same time in the SaaS deployment.
+_RUN_RECORDS = contextvars.ContextVar("brain_records", default=None)
+
+
+def _records() -> dict:
+    r = _RUN_RECORDS.get()
+    if r is None:
+        r = {}
+        _RUN_RECORDS.set(r)
+    return r
+
 
 def load_scope_cache(sid):
     """Scope item record: from Brain when this run looked it up there, else the local Process Navigator cache."""
-    if sid in _RECORDS:
-        return _RECORDS[sid]
+    if sid in _records():
+        return _records()[sid]
     f = CACHE / "scope_items" / f"{sid}.json"
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
 
@@ -109,7 +122,7 @@ def load_scope_cache(sid):
 def load_from_brain(sids, log, say):
     """Kyma: scope item + process data come from Brain. Stops the run if Brain is down or does not know a scope item."""
     import brain
-    _RECORDS.clear()
+    _RUN_RECORDS.set({})
     if not brain.ENABLED:
         return False
     say(f"Looking up {len(sids)} scope items in Brain")
@@ -124,7 +137,7 @@ def load_from_brain(sids, log, say):
         say(f"{s}: from Brain - {r['step_count']} process steps, {len(r['applications'])} Fiori apps, release {r['release'] or '?'}")
         if r.get("retired"):
             log.append(f"{s}: marked RETIRED in Brain - do not use for new implementations.")
-    _RECORDS.update(recs)
+    _records().update(recs)
     log.append(f"Scope item and process data: Brain ({len(recs)} scope items). Test steps: local SAP test scripts.")
     return True
 
@@ -267,7 +280,7 @@ def build(inp, l4, sscui, use_llm, model, log, progress=None):
         c = load_scope_cache(sid)
         countries = inp["override"].get(sid, inp["countries"])
         if not c or not c.get("found"):
-            log.append(f"{sid}: not found in {'Brain' if sid in _RECORDS else 'cached Process Navigator data'} - story skipped.")
+            log.append(f"{sid}: not found in {'Brain' if sid in _records() else 'cached Process Navigator data'} - story skipped.")
             continue
         avail = [x.strip() for x in (c.get("countries") or "").split(",") if x.strip()]
         if avail and any(x not in avail for x in countries):
@@ -295,7 +308,7 @@ def build(inp, l4, sscui, use_llm, model, log, progress=None):
             if progress: progress(f"Writing stories {done[0]}/{len(ctxs)}")
         return template_story(ctxs[sid])
     with ThreadPoolExecutor(4) as ex:
-        stories = dict(zip(ctxs, ex.map(gen, ctxs)))
+        stories = dict(zip(ctxs, ex.map(carry(gen), ctxs)))
 
     def gen_reqs(sid):
         its = inp.get("reqs", {}).get(sid, [])
@@ -307,7 +320,7 @@ def build(inp, l4, sscui, use_llm, model, log, progress=None):
         return sid, template_reqs(ctxs[sid], its)
     if progress: progress("Writing requirement stories")
     with ThreadPoolExecutor(4) as ex:
-        inp["_req_texts"] = dict(ex.map(gen_reqs, list(ctxs)))
+        inp["_req_texts"] = dict(ex.map(carry(gen_reqs), list(ctxs)))
     for sid in list(inp.get("reqs", {})):
         if sid not in ctxs:
             log.append(f"{sid}: {len(inp['reqs'][sid])} requirement(s) belong to a scope item with no cached data - added as unmapped.")

@@ -3,6 +3,8 @@
 Stored in SQLite (audit.db) next to the other runtime data: on the mounted /data volume in Kyma (DATA_DIR), else in agent/.
 The user comes from the XSUAA token the shared approuter forwards ("Authorization: Bearer <jwt>"). The token is only DECODED
 here, not verified: the app is reachable only through the approuter (network policy), which has already validated it.
+In TENANT_MODE=multi the agent-kit middleware has verified it before any /api/* handler runs, and every customer
+has its own audit.db in its own folder (tenancy.tenant_dir()).
 """
 import base64
 import csv
@@ -14,21 +16,33 @@ import sqlite3
 import threading
 from pathlib import Path
 
-DB = (Path(os.environ["DATA_DIR"]) if os.environ.get("DATA_DIR") else Path(__file__).resolve().parent) / "audit.db"
+import tenancy
+
 _lock = threading.Lock()
+_ready: set = set()
 COLUMNS = ["id", "started_at", "finished_at", "duration_s", "user_name", "user_email", "status", "model",
            "input_tokens", "output_tokens", "total_tokens", "llm_calls", "used_llm", "scope_items", "countries", "output_file", "error"]
 
 
 def _conn() -> sqlite3.Connection:
-    c = sqlite3.connect(DB, timeout=15)
+    db = tenancy.tenant_dir() / "audit.db"
+    if db not in _ready:   # each customer's database is created on first use
+        _ready.add(db)
+        _init(db)
+    c = sqlite3.connect(db, timeout=15)
     c.row_factory = sqlite3.Row
     return c
 
 
 def init() -> None:
-    DB.parent.mkdir(parents=True, exist_ok=True)
-    with _lock, _conn() as c:
+    """Single mode: open the database at start (multi: on each customer's first use)."""
+    if not tenancy.kit.MULTI:
+        _conn().close()
+
+
+def _init(db: Path) -> None:
+    db.parent.mkdir(parents=True, exist_ok=True)
+    with sqlite3.connect(db, timeout=15) as c:
         c.execute("""CREATE TABLE IF NOT EXISTS runs (
             id INTEGER PRIMARY KEY AUTOINCREMENT, started_at TEXT, finished_at TEXT, duration_s REAL,
             user_name TEXT, user_email TEXT, status TEXT, model TEXT,

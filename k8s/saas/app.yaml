@@ -1,0 +1,72 @@
+# User Story Agent as part of the GrowActive Agents SaaS (namespace growactivesaas, repo GrowActiveSaaS).
+# One deployment for every customer (TENANT_MODE=multi): agent-kit checks the token, the customer's entitlement and
+# the user's role on /api/*; every user of every customer has their own workspace on the volume
+# (/data/tenants/<tenant>/...); the run log goes to the CUSTOMER's own HDI container, LLM usage to the provider's
+# LLM_GATEWAY_CALLS. Nothing from s4pc is used (no growactive-tools-hdi, no s4pc aicore-key / brain-access).
+#
+# No approuter, APIRule or NetworkPolicy of its own: the SaaS approuter routes /user-story-agent/ here, and the
+# namespace policy "agents-from-approuter" admits it because of the label tier=agent.
+# Image: a SaaS-only name, so the s4pc deployment (user-story-agent:latest) is never affected.
+#   (from this repo root, SaaS branch, committed)  ..\GrowActiveSaaS\scripts\build-image.ps1 -Name user-story-agent-saas
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: { namespace: growactivesaas, name: user-story-agent-data }
+spec:
+  accessModes: [ReadWriteOnce]
+  resources: { requests: { storage: 5Gi } }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { namespace: growactivesaas, name: user-story-agent, labels: { app: user-story-agent, tier: agent } }
+spec:
+  replicas: 1            # workspaces and running jobs are in-process and on one volume - do not scale out
+  strategy: { type: Recreate }
+  selector: { matchLabels: { app: user-story-agent } }
+  template:
+    metadata:
+      labels: { app: user-story-agent, tier: agent }
+      annotations: { proxy.istio.io/config: '{ "holdApplicationUntilProxyStarts": true }' }
+    spec:
+      automountServiceAccountToken: false
+      imagePullSecrets: [{ name: dockerregistry-config }]
+      securityContext: { runAsNonRoot: true, runAsUser: 1000, fsGroup: 1000, seccompProfile: { type: RuntimeDefault } }
+      containers:
+        - name: app
+          image: localhost:32137/user-story-agent-saas:latest
+          imagePullPolicy: Always
+          ports: [{ containerPort: 8000 }]
+          env:
+            - { name: TENANT_MODE, value: multi }
+            - { name: AGENT_ID, value: user-story-agent }
+            - { name: AGENT_NAME, value: user-story-agent }
+            - { name: SERVICE_BINDING_ROOT, value: /bindings }
+            - { name: AICORE_KEY_FILE, value: /etc/aicore/key.json }
+            - { name: AICORE_RESOURCE_GROUP, value: growactivaite }
+            # Brain (scope item + process data) will be deployed in this namespace later. Until the secret
+            # "brain-access" exists here, the agent uses the Process Navigator extract shipped in the image.
+            - { name: BRAIN_MCP_URL, valueFrom: { secretKeyRef: { name: brain-access, key: BRAIN_MCP_URL, optional: true } } }
+            - { name: BRAIN_API_KEY, valueFrom: { secretKeyRef: { name: brain-access, key: BRAIN_API_KEY, optional: true } } }
+          volumeMounts:
+            - { name: data, mountPath: /data }
+            - { name: xsuaa, mountPath: /bindings/growactive-xsuaa, readOnly: true }
+            - { name: sm, mountPath: /bindings/growactive-sm, readOnly: true }
+            - { name: provider-hdi, mountPath: /bindings/growactive-provider-hdi, readOnly: true }
+            - { name: aicore-key, mountPath: /etc/aicore, readOnly: true }
+          readinessProbe: { httpGet: { path: /healthz, port: 8000 }, initialDelaySeconds: 5 }
+          livenessProbe: { httpGet: { path: /healthz, port: 8000 }, initialDelaySeconds: 15, periodSeconds: 20 }
+          resources:
+            requests: { cpu: 250m, memory: 512Mi }
+            limits: { cpu: "1", memory: 2Gi }
+      volumes:
+        - { name: data, persistentVolumeClaim: { claimName: user-story-agent-data } }
+        - { name: xsuaa, secret: { secretName: growactive-xsuaa } }
+        - { name: sm, secret: { secretName: growactive-sm } }
+        - { name: provider-hdi, secret: { secretName: growactive-provider-hdi } }
+        # AI Core service key for the SaaS (created in the BTP cockpit, stored as secret aicore-key in THIS namespace).
+        # optional: without it the agent runs with template wording only (no Claude).
+        - { name: aicore-key, secret: { secretName: aicore-key, defaultMode: 288, optional: true } }
+---
+apiVersion: v1
+kind: Service
+metadata: { namespace: growactivesaas, name: user-story-agent }
+spec: { selector: { app: user-story-agent }, ports: [{ port: 8000, targetPort: 8000 }] }

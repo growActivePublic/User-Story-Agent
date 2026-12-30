@@ -5,6 +5,7 @@ Uses the Claude Agent SDK, which drives the Claude Code CLI bundled with it. Eac
 Tools are disabled: Claude is only used as a text/JSON generator.
 """
 import asyncio
+import contextvars
 import json
 import os
 import re
@@ -44,22 +45,24 @@ AICORE = bool(os.environ.get("AICORE_CLIENT_ID") and os.environ.get("AICORE_BASE
 _tok = {"v": None, "exp": 0.0}
 SYSTEM = "You are a precise SAP S/4HANA implementation assistant. Output only what is asked, with no preamble."
 
-# ---- Token/model accounting for the audit log. One generation runs at a time, so a process-wide counter is enough:
-# the server calls usage_reset() when a run starts and usage_snapshot() when it ends.
+# ---- Token/model accounting for the audit log, per run: usage_reset() starts a run's counter in the current context
+# (contextvars), usage_snapshot() reads it. Runs of different users/customers run in parallel and never share one.
+# Worker threads see the run's counter when started with growactive_agent_kit.carry / run_in_thread.
 _ulock = threading.Lock()
-_usage = {"input_tokens": 0, "output_tokens": 0, "calls": 0, "models": {}}
+_run = contextvars.ContextVar("llm_run", default=None)
+_default = {"usage": {"input_tokens": 0, "output_tokens": 0, "calls": 0, "models": {}}, "context": {}}
 
 # ---- Per-call hook (central LLM_GATEWAY_CALLS table). The server sets on_call; it gets one dict per LLM call,
-# successful or failed. call_context carries the run's user and is set by usage_reset().
+# successful or failed, with the run's context (user, run id) set by usage_reset().
 on_call = None
-call_context: dict = {}
+
+
+def _cur() -> dict:
+    return _run.get() or _default
 
 
 def usage_reset(context: dict | None = None) -> None:
-    with _ulock:
-        _usage.update(input_tokens=0, output_tokens=0, calls=0, models={})
-        call_context.clear()
-        call_context.update(context or {})
+    _run.set({"usage": {"input_tokens": 0, "output_tokens": 0, "calls": 0, "models": {}}, "context": dict(context or {})})
 
 
 def _family(model: str | None) -> str | None:
@@ -72,25 +75,27 @@ def _emit(**rec) -> None:
     if on_call is None:
         return
     try:
-        on_call(dict(call_context, **rec))
+        on_call(dict(_cur()["context"], **rec))
     except Exception:
         pass
 
 
 def _record(model: str | None, inp: int, out: int) -> None:
+    u = _cur()["usage"]
     with _ulock:
-        _usage["input_tokens"] += int(inp or 0)
-        _usage["output_tokens"] += int(out or 0)
-        _usage["calls"] += 1
+        u["input_tokens"] += int(inp or 0)
+        u["output_tokens"] += int(out or 0)
+        u["calls"] += 1
         if model:
-            _usage["models"][model] = _usage["models"].get(model, 0) + 1
+            u["models"][model] = u["models"].get(model, 0) + 1
 
 
 def usage_snapshot() -> dict:
     """{'input_tokens','output_tokens','calls','model'} - model = the one(s) actually used, most-used first."""
+    u = _cur()["usage"]
     with _ulock:
-        ms = sorted(_usage["models"].items(), key=lambda kv: -kv[1])
-        return dict(input_tokens=_usage["input_tokens"], output_tokens=_usage["output_tokens"], calls=_usage["calls"],
+        ms = sorted(u["models"].items(), key=lambda kv: -kv[1])
+        return dict(input_tokens=u["input_tokens"], output_tokens=u["output_tokens"], calls=u["calls"],
                     model=", ".join(m for m, _ in ms))
 
 
@@ -150,7 +155,7 @@ def _aicore_ask(prompt: str, model: str | None, timeout: int) -> str:
             raise RuntimeError("No running Claude deployment found in AI Core - set AICORE_DEPLOYMENT_ID.")
         dep = (strongest(ms) or ms[0]["value"])
     label = _aicore_label(dep)
-    base = dict(origin="aicore", model=label, model_family=_family(label), deployment_id=dep,
+    base = dict(origin="aicore-direct", model=label, model_family=_family(label), deployment_id=dep,
                 resource_group=os.environ.get("AICORE_RESOURCE_GROUP", "growactivaite"))
     t0, called_at = time.monotonic(), _utcnow()
     # Anthropic models in AI Core use the Bedrock "invoke" payload.
