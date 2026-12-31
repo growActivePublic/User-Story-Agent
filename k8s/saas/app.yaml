@@ -2,7 +2,8 @@
 # One deployment for every customer (TENANT_MODE=multi): agent-kit checks the token, the customer's entitlement and
 # the user's role on /api/*; every user of every customer has their own workspace on the volume
 # (/data/tenants/<tenant>/...); the run log goes to the CUSTOMER's own HDI container, LLM usage to the provider's
-# LLM_GATEWAY_CALLS. Nothing from s4pc is used (no growactive-tools-hdi, no s4pc aicore-key / brain-access).
+# LLM_GATEWAY_CALLS. From s4pc only the AI Core key is reused (copied secret, own resource group AgentHub);
+# no growactive-tools-hdi, no s4pc brain-access.
 #
 # No approuter, APIRule or NetworkPolicy of its own: the SaaS approuter routes /user-story-agent/ here, and the
 # namespace policy "agents-from-approuter" admits it because of the label tier=agent.
@@ -41,7 +42,7 @@ spec:
             - { name: AGENT_NAME, value: user-story-agent }
             - { name: SERVICE_BINDING_ROOT, value: /bindings }
             - { name: AICORE_KEY_FILE, value: /etc/aicore/key.json }
-            - { name: AICORE_RESOURCE_GROUP, value: growactivaite }
+            - { name: AICORE_RESOURCE_GROUP, value: AgentHub }   # SaaS has its own AI Core resource group (separate monitoring from s4pc)
             # Brain (scope item + process data) will be deployed in this namespace later. Until the secret
             # "brain-access" exists here, the agent uses the Process Navigator extract shipped in the image.
             - { name: BRAIN_MCP_URL, valueFrom: { secretKeyRef: { name: brain-access, key: BRAIN_MCP_URL, optional: true } } }
@@ -62,7 +63,8 @@ spec:
         - { name: xsuaa, secret: { secretName: growactive-xsuaa } }
         - { name: sm, secret: { secretName: growactive-sm } }
         - { name: provider-hdi, secret: { secretName: growactive-provider-hdi } }
-        # AI Core service key for the SaaS (created in the BTP cockpit, stored as secret aicore-key in THIS namespace).
+        # AI Core service key: secret aicore-key in THIS namespace, copied in-cluster from s4pc (same AI Core instance);
+        # the SaaS calls run in their own resource group AgentHub, so they are monitored apart from s4pc.
         # optional: without it the agent runs with template wording only (no Claude).
         - { name: aicore-key, secret: { secretName: aicore-key, defaultMode: 288, optional: true } }
 ---
