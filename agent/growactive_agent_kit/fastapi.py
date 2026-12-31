@@ -11,7 +11,9 @@ from starlette.concurrency import run_in_threadpool
 
 from . import entitlements, tenant_db
 from .auth import AuthError, Caller, verify
-from .config import AGENT_ID, TENANT_MODE, role_of
+import re
+
+from .config import AGENT_ID, AGENT_ROLE, ROLE_PATTERN, TENANT_MODE
 from .context import _current, set_caller
 
 SINGLE = Caller(tenant_id="single", subdomain=None, user="unknown")
@@ -23,8 +25,10 @@ def check(authorization: str | None) -> Caller:
         return SINGLE
     if not AGENT_ID:
         raise RuntimeError("AGENT_ID is not set")
+    if not re.fullmatch(ROLE_PATTERN, AGENT_ROLE):
+        raise RuntimeError("AGENT_ROLE is not set (e.g. Y_User_Story_Agent, see srv/agents.json)")
     c = verify(authorization)
-    if not c.has_role(role_of(AGENT_ID)):
+    if not c.has_role(AGENT_ROLE):
         raise AuthError(403, "You do not have the role for this agent. Ask your administrator.")
     try:
         if not entitlements.is_entitled(c.tenant_id, AGENT_ID):

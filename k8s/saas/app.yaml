@@ -39,6 +39,7 @@ spec:
           env:
             - { name: TENANT_MODE, value: multi }
             - { name: AGENT_ID, value: user-story-agent }
+            - { name: AGENT_ROLE, value: Y_User_Story_Agent }   # = "role" in GrowActiveSaaS srv/agents.json
             - { name: AGENT_NAME, value: user-story-agent }
             - { name: SERVICE_BINDING_ROOT, value: /bindings }
             - { name: AICORE_KEY_FILE, value: /etc/aicore/key.json }

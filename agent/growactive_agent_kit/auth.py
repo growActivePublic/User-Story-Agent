@@ -31,7 +31,7 @@ class Caller:
     token: str = ""
 
     def has_role(self, role: str) -> bool:
-        """role without the xsappname prefix, e.g. 'Agent_user_story_agent'."""
+        """role without the xsappname prefix, e.g. 'Y_User_Story_Agent'."""
         xsapp = binding(XSUAA_BINDING)["xsappname"]
         return f"{xsapp}.{role}" in self.scopes
 

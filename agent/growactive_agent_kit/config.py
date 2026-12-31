@@ -2,6 +2,9 @@
 import os
 
 AGENT_ID = os.environ.get("AGENT_ID", "")                       # catalogue id, e.g. user-story-agent
+# The XSUAA role that lets a user open this agent: "role" of the agent in GrowActiveSaaS srv/agents.json,
+# e.g. Y_User_Story_Agent. Set in the agent's SaaS manifest. Not set = nobody gets in (multi mode).
+AGENT_ROLE = os.environ.get("AGENT_ROLE", "")
 TENANT_MODE = os.environ.get("TENANT_MODE", "single")           # single (default: s4pc lift-and-shift) | multi (SaaS manifests set it)
 
 XSUAA_BINDING = os.environ.get("XSUAA_BINDING", "growactive-xsuaa")
@@ -11,7 +14,4 @@ PROVIDER_HDI_BINDING = os.environ.get("PROVIDER_HDI_BINDING", "growactive-provid
 # single mode only: the one HDI container, as today (file with the binding JSON)
 SINGLE_HDI_FILE = os.environ.get("HDI_CREDENTIALS_FILE", "/etc/hdi/credentials")
 
-
-def role_of(agent_id: str) -> str:
-    """Same rule as srv/catalog.js: user-story-agent -> Agent_user_story_agent"""
-    return "Agent_" + "".join(c if c.isalnum() else "_" for c in agent_id)
+ROLE_PATTERN = r"Y_[A-Za-z0-9_]{1,60}"   # same rule as srv/catalog.js
