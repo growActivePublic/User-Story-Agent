@@ -329,6 +329,7 @@ def run_job(cfg_run, audit_id, hrun, job):
                    f"({', '.join(cfg_run['countries'])})")
         hdi_log.log(rid, user, "finish", "Done: " + summary, details=dict(file=res["file"], usage=usage, used_llm=res.get("used_llm")))
         hdi_log.audit(rid, user, hrun["started"], "success", usage, summary)
+        kit.run_end(rid, "success")
     except Exception as e:
         err = f"{type(e).__name__}: {e}"
         job.update(state="error", message=err, result=dict(trace=traceback.format_exc()[-1500:]))
@@ -336,6 +337,7 @@ def run_job(cfg_run, audit_id, hrun, job):
         usage = llm.usage_snapshot()
         hdi_log.log(rid, user, "finish", err, level="ERROR", details=dict(trace=traceback.format_exc()[-3000:], usage=usage))
         hdi_log.audit(rid, user, hrun["started"], "error", usage, err)
+        kit.run_end(rid, "error", error_type=type(e).__name__, error_message=err)
 
 
 def _audit_finish(audit_id, status, **kw):
@@ -422,6 +424,13 @@ def generate(request: Request, payload: dict | None = None):
             raise HTTPException(409, "A generation is already running.")
         w.job.update(state="running", message="Starting", result=None)
     user = audit.user_from_auth(request.headers.get("authorization"))
+    if kit.MULTI:
+        try:
+            kit.quota_check()   # the company's monthly AI budget (block mode)
+        except kit.QuotaExceeded as e:
+            with w.lock:
+                w.job.update(state="idle", message="")
+            raise HTTPException(429, str(e))
     try:
         audit_id = audit.start(user, ids, countries, run["use_llm"])
     except Exception:
@@ -432,6 +441,7 @@ def generate(request: Request, payload: dict | None = None):
                 details=dict(scope_items=ids, countries=countries, model=model, use_llm=run["use_llm"],
                              output_mode=run["output"]["mode"],
                              files={k: [Path(p).name for p in v] for k, v in run["files"].items()}))
+    kit.run_start(hrun["run_id"])   # launchpad run history (customer) + content-free metering (provider)
     kit.run_in_thread(run_job, run, audit_id, hrun, w.job, name="generate")   # keeps the tenant/user in the worker
     return {"started": True}
 
@@ -464,6 +474,7 @@ def reset_workspace():
 if __name__ == "__main__":
     reset_workspace()
     audit.init()
+    tenancy.start_sweeper()   # SaaS: delete the files of unsubscribed customers
     port = int(sys.argv[1]) if len(sys.argv) > 1 else int(os.environ.get("PORT", 8000))
     host = os.environ.get("HOST", "127.0.0.1")
     print(f"User Story Agent running at http://{host}:{port}  (Ctrl+C to stop)")

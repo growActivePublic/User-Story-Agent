@@ -83,3 +83,55 @@ def current() -> Workspace:
             ws.reset()
         return ws
 
+
+
+# ---- Unsubscribed customers: their files are deleted (SaaS). Once a day every tenant folder is checked against
+# Service Manager; a customer whose database is gone (TenantNotFound) for more than a day is removed from the volume.
+# Only that exact answer counts: any other error (network, Service Manager down) deletes nothing.
+SWEEP_EVERY = int(os.environ.get("TENANT_SWEEP_SECONDS", "86400"))
+GRACE = int(os.environ.get("TENANT_SWEEP_GRACE_SECONDS", "86400"))
+
+
+def sweep_once() -> list[str]:
+    import time
+    from growactive_agent_kit.tenant_db import TenantNotFound, credentials
+    removed = []
+    if not TENANTS.is_dir():
+        return removed
+    for d in TENANTS.iterdir():
+        if not d.is_dir() or not re.fullmatch(r"[A-Za-z0-9-]{1,64}", d.name):
+            continue
+        mark = d / ".missing_since"
+        try:
+            credentials(d.name)
+            mark.unlink(missing_ok=True)   # subscribed (again)
+        except TenantNotFound:
+            if not mark.exists():
+                mark.write_text(str(time.time()))
+            elif time.time() - float(mark.read_text() or 0) > GRACE:
+                with _lock:
+                    for k in [k for k in _spaces if k[0] == d.name]:
+                        _spaces.pop(k, None)
+                shutil.rmtree(d, ignore_errors=True)
+                removed.append(d.name)
+                print(f"tenancy: removed the files of unsubscribed tenant {d.name}")
+        except Exception as e:
+            print(f"tenancy: could not check tenant {d.name} ({type(e).__name__}); kept")
+    return removed
+
+
+def start_sweeper() -> None:
+    if not kit.MULTI:
+        return
+
+    def loop():
+        import time
+        time.sleep(600)
+        while True:
+            try:
+                sweep_once()
+            except Exception as e:
+                print(f"tenancy: sweep failed ({type(e).__name__})")
+            time.sleep(SWEEP_EVERY)
+
+    threading.Thread(target=loop, name="tenant-sweep", daemon=True).start()

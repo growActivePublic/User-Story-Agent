@@ -15,3 +15,4 @@ PROVIDER_HDI_BINDING = os.environ.get("PROVIDER_HDI_BINDING", "growactive-provid
 SINGLE_HDI_FILE = os.environ.get("HDI_CREDENTIALS_FILE", "/etc/hdi/credentials")
 
 ROLE_PATTERN = r"Y_[A-Za-z0-9_]{1,60}"   # same rule as srv/catalog.js
+TENANT_ADMIN_ROLE = "SaaS_TenantAdmin"     # = TENANT_ADMIN in srv/catalog.js

@@ -19,6 +19,7 @@ import urllib.request
 from pathlib import Path
 
 import claude_agent_sdk as sdk
+import growactive_agent_kit as kit
 from claude_agent_sdk import AssistantMessage, ClaudeAgentOptions, ResultMessage, TextBlock, query
 
 _BUNDLED = Path(sdk.__file__).parent / "_bundled"
@@ -272,6 +273,7 @@ async def _ask(prompt: str, model: str | None, info: dict | None = None) -> str:
 
 
 def ask(prompt: str, model: str | None = None, timeout: int = 240) -> str:
+    kit.quota_check()   # SaaS: raises QuotaExceeded when the company's budget is used up (block mode); no-op otherwise
     if AICORE:
         return _aicore_ask(prompt, model, timeout)   # emits its own call record
     t0, called_at, info = time.monotonic(), _utcnow(), {}

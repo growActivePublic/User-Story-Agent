@@ -89,7 +89,12 @@ def finish(run_id: int, status: str, usage: dict, output_file: str = "", error: 
 
 
 def rows(limit: int = 500) -> list:
+    """Multi: a normal user sees only their own runs; the company's admin (SaaS_TenantAdmin) sees all of them."""
+    kit = tenancy.kit
     with _lock, _conn() as c:
+        if kit.MULTI and not kit.is_tenant_admin():
+            return [dict(r) for r in c.execute("SELECT * FROM runs WHERE lower(trim(user_email)) = ? ORDER BY id DESC LIMIT ?",
+                                               (kit.caller().user, limit))]
         return [dict(r) for r in c.execute("SELECT * FROM runs ORDER BY id DESC LIMIT ?", (limit,))]
 
 

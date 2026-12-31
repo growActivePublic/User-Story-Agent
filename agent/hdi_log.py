@@ -104,7 +104,18 @@ if ENABLED:
 
 
 def user_id(user: dict) -> str:
+    """Multi: the verified caller (lower-case e-mail, as the launchpad and agent-kit use it)."""
+    c = kit.caller_or_none() if MULTI else None
+    if c is not None:
+        return c.user[:256]
     return (user.get("email") or user.get("name") or "unknown")[:256]
+
+
+def _own_filter() -> tuple[str, tuple]:
+    """Multi: a normal user sees only their own runs; the company's admin (SaaS_TenantAdmin) sees all of them."""
+    if MULTI and not kit.is_tenant_admin():
+        return ' WHERE LOWER("USER") = ?', (kit.caller().user[:256],)
+    return "", ()
 
 
 def log(run_id: str, user: dict, step: str, message: str, level: str = "INFO", details: dict | None = None) -> None:
@@ -136,14 +147,15 @@ def _iso(v):
 
 
 def runs(limit: int = 100) -> list[dict]:
-    """Recent runs from the agent log table, newest first."""
+    """Recent runs from the agent log table, newest first (multi: own runs, or all for the company admin)."""
+    own, own_p = _own_filter()
     rows = _query(f'''SELECT "RUN_ID" AS run_id, MIN("TIMESTAMP") AS started, MAX("TIMESTAMP") AS last_ts, MAX("USER") AS user_id,
                              COUNT(*) AS lines,
                              MAX(CASE WHEN "LEVEL" = 'ERROR' THEN 1 ELSE 0 END) AS has_error,
                              MAX(CASE WHEN "STEP" = 'finish' THEN 1 ELSE 0 END) AS finished,
                              MAX(CASE WHEN "STEP" = 'start' THEN "MESSAGE" END) AS start_msg,
                              MAX(CASE WHEN "STEP" = 'finish' THEN "MESSAGE" END) AS finish_msg
-                      FROM "{{S}}"."{LOG_TABLE}" GROUP BY "RUN_ID" ORDER BY MIN("TIMESTAMP") DESC LIMIT ?''', (int(limit),))
+                      FROM "{{S}}"."{LOG_TABLE}"{own} GROUP BY "RUN_ID" ORDER BY MIN("TIMESTAMP") DESC LIMIT ?''', own_p + (int(limit),))
     for r in rows:
         r["started"], r["last_ts"] = _iso(r["started"]), _iso(r["last_ts"])
         r["status"] = "error" if r["has_error"] else "done" if r["finished"] else "running / interrupted"
@@ -151,10 +163,12 @@ def runs(limit: int = 100) -> list[dict]:
 
 
 def lines(run_id: str) -> list[dict]:
-    """All log lines of one run, in order."""
+    """All log lines of one run, in order (multi: only if it is the caller's run, or the caller is the company admin)."""
+    own, own_p = _own_filter()
     rows = _query(f'''SELECT "ID" AS id, "TIMESTAMP" AS ts, "USER" AS user_id, "LEVEL" AS level, "STEP" AS step,
                              "MESSAGE" AS message, TO_NVARCHAR("DETAILS") AS details
-                      FROM "{{S}}"."{LOG_TABLE}" WHERE "RUN_ID" = ? ORDER BY "ID"''', (run_id,))
+                      FROM "{{S}}"."{LOG_TABLE}"{own + " AND" if own else " WHERE"} "RUN_ID" = ? ORDER BY "ID"''',
+                  own_p + (run_id,))
     for r in rows:
         r["ts"] = _iso(r["ts"])
     return rows

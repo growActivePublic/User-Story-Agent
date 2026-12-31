@@ -73,5 +73,5 @@ def verify(authorization: str | None) -> Caller:
     if not tenant:
         raise AuthError(401, "Token has no tenant")
     return Caller(tenant_id=tenant, subdomain=(claims.get("ext_attr") or {}).get("zdn"),
-                  user=claims.get("email") or claims.get("user_name") or claims.get("sub") or "unknown",
+                  user=str(claims.get("email") or claims.get("user_name") or claims.get("sub") or "unknown").strip().lower(),
                   scopes=scopes, token=token)
